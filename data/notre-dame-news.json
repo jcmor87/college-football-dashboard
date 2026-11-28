@@ -1,8 +1,20 @@
 {
-  "last_success_at": "2026-11-28T19:03:42.924614+00:00",
+  "last_success_at": "2026-11-28T21:56:43.179666+00:00",
   "status": "current",
   "failed_sources": [],
   "articles": [
+    {
+      "title": "Has Notre Dame locked up a top-four seed in CFP field? Scenarios favor Irish holding firm after 11th win",
+      "url": "https://www.cbssports.com/college-football/news/notre-dame-college-football-playoff-seed-bye-2026-bracket/",
+      "source": "CBS Sports",
+      "published_at": "2026-11-28T20:21:50+00:00"
+    },
+    {
+      "title": "Irish Blow By Syracuse In Regular-Season Finale",
+      "url": "https://fightingirish.com/news/2026/11/28/irish-blow-by-syracuse-in-regular-season-finale",
+      "source": "Notre Dame Athletics",
+      "published_at": "2026-11-28T19:44:48+00:00"
+    },
     {
       "title": "Irish Travel to Syracuse to Square Off Against Orange",
       "url": "https://fightingirish.com/news/2026/11/27/irish-travel-to-syracuse-to-square-off-against-orange",
@@ -74,12 +86,6 @@
       "url": "https://fightingirish.com/news/2026/11/19/moore-named-nagurski-trophy-finalist-for-second-straight-year",
       "source": "Notre Dame Athletics",
       "published_at": "2026-11-19T15:00:00+00:00"
-    },
-    {
-      "title": "Carr Selected As Davey O’Brien Award Semifinalist",
-      "url": "https://fightingirish.com/news/2026/11/17/carr-selected-as-davey-obrien-award-semifinalist",
-      "source": "Notre Dame Athletics",
-      "published_at": "2026-11-17T21:02:00+00:00"
     },
     {
       "title": "Taking Care of Business",
