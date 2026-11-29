@@ -19482,7 +19482,7 @@
         },
         {
           "id": "401869535",
-          "date": "2026-12-05T00:00Z",
+          "date": "2026-12-04T23:00Z",
           "time_tbd": false,
           "opponent_id": "2335",
           "opponent": "Liberty Flames",
@@ -22955,7 +22955,7 @@
         },
         {
           "id": "401869535",
-          "date": "2026-12-05T00:00Z",
+          "date": "2026-12-04T23:00Z",
           "time_tbd": false,
           "opponent_id": "55",
           "opponent": "Jacksonville State Gamecocks",
@@ -32064,8 +32064,8 @@
           "id": "401874049",
           "date": "2026-12-05T02:00Z",
           "time_tbd": false,
-          "opponent_id": "-2",
-          "opponent": "TBD",
+          "opponent_id": "2449",
+          "opponent": "North Dakota State Bison",
           "site": "Home",
           "status": "Scheduled",
           "final": false,
@@ -32073,7 +32073,7 @@
           "allowed": null,
           "result": null,
           "opponent_rank_now": null,
-          "current_poll_available": false,
+          "current_poll_available": true,
           "game_poll_date": null,
           "opponent_rank_at_game": null
         }
@@ -33372,6 +33372,23 @@
             "third_made": 7,
             "third_attempts": 17
           }
+        },
+        {
+          "id": "401874049",
+          "date": "2026-12-05T02:00Z",
+          "time_tbd": false,
+          "opponent_id": "167",
+          "opponent": "New Mexico Lobos",
+          "site": "Away",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
