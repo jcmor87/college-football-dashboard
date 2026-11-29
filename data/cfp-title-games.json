@@ -17,7 +17,10 @@
     "Sun Belt Conference": {
       "id": "401869546",
       "date": "2026-12-05T00:00Z",
-      "teams": [],
+      "teams": [
+        "2348",
+        "290"
+      ],
       "status": "Scheduled",
       "winner": null,
       "source_date": "20261204"
@@ -91,6 +94,7 @@
       "id": "401869532",
       "date": "2026-12-06T01:00Z",
       "teams": [
+        "249",
         "2636"
       ],
       "status": "Scheduled",
