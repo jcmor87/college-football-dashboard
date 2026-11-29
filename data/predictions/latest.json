@@ -6569,8 +6569,11 @@
       "first": "2",
       "second": "333",
       "venue": -1,
-      "status": "In Progress",
-      "actual": null,
+      "status": "Final",
+      "actual": {
+        "first": 30,
+        "second": 23
+      },
       "prediction": {
         "id": "401856757",
         "first": "2",
@@ -6780,8 +6783,11 @@
       "first": "2483",
       "second": "264",
       "venue": 1,
-      "status": "In Progress",
-      "actual": null,
+      "status": "Final",
+      "actual": {
+        "first": 27,
+        "second": 33
+      },
       "prediction": {
         "id": "401858541",
         "first": "2483",
@@ -6884,8 +6890,11 @@
       "first": "12",
       "second": "9",
       "venue": 1,
-      "status": "Halftime",
-      "actual": null,
+      "status": "Final",
+      "actual": {
+        "first": 42,
+        "second": 21
+      },
       "prediction": {
         "id": "401856873",
         "first": "12",
@@ -6996,8 +7005,11 @@
       "first": "2439",
       "second": "2440",
       "venue": 1,
-      "status": "In Progress",
-      "actual": null,
+      "status": "Final",
+      "actual": {
+        "first": 34,
+        "second": 14
+      },
       "prediction": {
         "id": "401864548",
         "first": "2439",
@@ -7108,8 +7120,11 @@
       "first": "239",
       "second": "248",
       "venue": -1,
-      "status": "Halftime",
-      "actual": null,
+      "status": "Final",
+      "actual": {
+        "first": 27,
+        "second": 30
+      },
       "prediction": {
         "id": "401856874",
         "first": "239",
@@ -7220,8 +7235,11 @@
       "first": "326",
       "second": "328",
       "venue": -1,
-      "status": "In Progress",
-      "actual": null,
+      "status": "Final",
+      "actual": {
+        "first": 31,
+        "second": 37
+      },
       "prediction": {
         "id": "401860928",
         "first": "326",
@@ -7332,8 +7350,11 @@
       "first": "204",
       "second": "278",
       "venue": -1,
-      "status": "In Progress",
-      "actual": null,
+      "status": "Final",
+      "actual": {
+        "first": 38,
+        "second": 10
+      },
       "prediction": {
         "id": "401860927",
         "first": "204",
@@ -7444,8 +7465,11 @@
       "first": "16",
       "second": "62",
       "venue": -1,
-      "status": "In Progress",
-      "actual": null,
+      "status": "Final",
+      "actual": {
+        "first": 13,
+        "second": 16
+      },
       "prediction": {
         "id": "401864547",
         "first": "16",
@@ -8206,6 +8230,62 @@
       ]
     },
     {
+      "id": "401869534",
+      "kickoff": "2026-12-06T01:00:00+00:00",
+      "week": "2026-12-01",
+      "first": "26",
+      "second": "84",
+      "venue": 0,
+      "status": "Scheduled",
+      "actual": null,
+      "prediction": {
+        "id": "401869534",
+        "first": "26",
+        "second": "84",
+        "kickoff": "2026-12-06T01:00:00+00:00",
+        "input_cutoff": "2026-11-29T00:00:00+00:00",
+        "model": "prediction-v1-7cc6429ce3314b79",
+        "power_model": "v1-d3da59079def",
+        "parameters": {
+          "rating_points": 0.31957211,
+          "home_points": 4.33755515,
+          "scale": 10
+        },
+        "rating_first": 73.586957,
+        "rating_second": 77.681159,
+        "venue": 0,
+        "margin": -1.308,
+        "probability": 0.467347,
+        "confidence": "low",
+        "rating_points": -1.308,
+        "venue_points": 0.0,
+        "baselines": {
+          "home": {
+            "margin": 0,
+            "probability": 0.5
+          },
+          "raw_margin": {
+            "margin": 1.4272727272727268,
+            "probability": 0.5296998441368644
+          }
+        },
+        "generated_at": "2026-11-29T07:26:26.004148+00:00",
+        "revision": "95151664d39c1420"
+      },
+      "revisions": 1,
+      "is_preview": false,
+      "history": [
+        {
+          "at": "2026-11-29T07:26:26.004148+00:00",
+          "model": "prediction-v1-7cc6429ce3314b79",
+          "id": "95151664d39c1420",
+          "margin": -1.308,
+          "probability": 0.467347,
+          "selected": true
+        }
+      ]
+    },
+    {
       "id": "401862844",
       "kickoff": "2026-12-12T20:00:00+00:00",
       "week": "2026-12-08",
@@ -8320,11 +8400,11 @@
   ],
   "live": {
     "engine": {
-      "games": 66,
-      "decisive": 66,
-      "accuracy": 0.803,
-      "mae": 11.587,
-      "brier": 0.17795,
+      "games": 74,
+      "decisive": 74,
+      "accuracy": 0.7703,
+      "mae": 11.922,
+      "brier": 0.1904,
       "calibration": [
         {
           "bin": "0–20%",
@@ -8334,21 +8414,21 @@
         },
         {
           "bin": "20–40%",
-          "games": 25,
-          "expected": 0.2899,
-          "observed": 0.16
+          "games": 28,
+          "expected": 0.2868,
+          "observed": 0.1786
         },
         {
           "bin": "40–60%",
-          "games": 21,
-          "expected": 0.4828,
-          "observed": 0.3333
+          "games": 22,
+          "expected": 0.4806,
+          "observed": 0.3636
         },
         {
           "bin": "60–80%",
-          "games": 13,
-          "expected": 0.6696,
-          "observed": 0.9231
+          "games": 17,
+          "expected": 0.6843,
+          "observed": 0.8235
         },
         {
           "bin": "80–100%",
@@ -8359,26 +8439,26 @@
       ]
     },
     "home": {
-      "games": 66,
-      "decisive": 66,
-      "accuracy": 0.5303,
-      "mae": 15.758,
-      "brier": 0.2501,
+      "games": 74,
+      "decisive": 74,
+      "accuracy": 0.5405,
+      "mae": 15.243,
+      "brier": 0.24882,
       "calibration": [
         {
           "bin": "40–60%",
-          "games": 66,
-          "expected": 0.5019,
-          "observed": 0.4091
+          "games": 74,
+          "expected": 0.5,
+          "observed": 0.4189
         }
       ]
     },
     "raw_margin": {
-      "games": 66,
-      "decisive": 66,
-      "accuracy": 0.7424,
-      "mae": 12.471,
-      "brier": 0.1946,
+      "games": 74,
+      "decisive": 74,
+      "accuracy": 0.7162,
+      "mae": 12.536,
+      "brier": 0.20141,
       "calibration": [
         {
           "bin": "0–20%",
@@ -8388,21 +8468,21 @@
         },
         {
           "bin": "20–40%",
-          "games": 22,
-          "expected": 0.3226,
-          "observed": 0.1818
+          "games": 24,
+          "expected": 0.3198,
+          "observed": 0.2083
         },
         {
           "bin": "40–60%",
-          "games": 29,
-          "expected": 0.4947,
-          "observed": 0.3793
+          "games": 33,
+          "expected": 0.495,
+          "observed": 0.3939
         },
         {
           "bin": "60–80%",
-          "games": 14,
-          "expected": 0.6611,
-          "observed": 0.8571
+          "games": 16,
+          "expected": 0.662,
+          "observed": 0.8125
         }
       ]
     },
@@ -8437,11 +8517,11 @@
       },
       {
         "week": "2026-11-24",
-        "games": 61,
-        "decisive": 61,
-        "accuracy": 0.8033,
-        "mae": 11.867,
-        "brier": 0.17189,
+        "games": 69,
+        "decisive": 69,
+        "accuracy": 0.7681,
+        "mae": 12.193,
+        "brier": 0.18595,
         "calibration": [
           {
             "bin": "0–20%",
@@ -8451,21 +8531,21 @@
           },
           {
             "bin": "20–40%",
-            "games": 24,
-            "expected": 0.2932,
-            "observed": 0.125
+            "games": 27,
+            "expected": 0.2895,
+            "observed": 0.1481
           },
           {
             "bin": "40–60%",
-            "games": 19,
-            "expected": 0.4743,
-            "observed": 0.2632
+            "games": 20,
+            "expected": 0.4723,
+            "observed": 0.3
           },
           {
             "bin": "60–80%",
-            "games": 11,
-            "expected": 0.6743,
-            "observed": 0.9091
+            "games": 15,
+            "expected": 0.6897,
+            "observed": 0.8
           },
           {
             "bin": "80–100%",

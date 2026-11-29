@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T04:06:19+00:00",
+  "updated_at": "2026-11-29T07:25:13+00:00",
   "status": "ok",
   "season": 2026,
   "week": 13,
@@ -80,7 +80,7 @@
       "name": "Alabama Crimson Tide",
       "abbreviation": "ALA",
       "conference": "Southeastern Conference",
-      "record": "9-2",
+      "record": "9-3",
       "rank": 6,
       "url": "https://www.espn.com/college-football/team/_/id/333/alabama-crimson-tide"
     },
@@ -98,7 +98,7 @@
       "name": "Arizona State Sun Devils",
       "abbreviation": "ASU",
       "conference": "Big 12 Conference",
-      "record": "6-5",
+      "record": "6-6",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/9/arizona-state-sun-devils"
     },
@@ -107,7 +107,7 @@
       "name": "Arizona Wildcats",
       "abbreviation": "ARIZ",
       "conference": "Big 12 Conference",
-      "record": "8-3",
+      "record": "9-3",
       "rank": 16,
       "url": "https://www.espn.com/college-football/team/_/id/12/arizona-wildcats"
     },
@@ -143,7 +143,7 @@
       "name": "Auburn Tigers",
       "abbreviation": "AUB",
       "conference": "Southeastern Conference",
-      "record": "7-4",
+      "record": "8-4",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/2/auburn-tigers"
     },
@@ -170,7 +170,7 @@
       "name": "Baylor Bears",
       "abbreviation": "BAY",
       "conference": "Big 12 Conference",
-      "record": "6-5",
+      "record": "6-6",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/239/baylor-bears"
     },
@@ -359,7 +359,7 @@
       "name": "Fresno State Bulldogs",
       "abbreviation": "FRES",
       "conference": "Pac-12 Conference",
-      "record": "6-5",
+      "record": "6-6",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/278/fresno-state-bulldogs"
     },
@@ -404,7 +404,7 @@
       "name": "Hawai'i Rainbow Warriors",
       "abbreviation": "HAW",
       "conference": "Mountain West Conference",
-      "record": "3-8",
+      "record": "4-8",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/62/hawaii-rainbow-warriors"
     },
@@ -413,7 +413,7 @@
       "name": "Houston Cougars",
       "abbreviation": "HOU",
       "conference": "Big 12 Conference",
-      "record": "8-3",
+      "record": "9-3",
       "rank": 17,
       "url": "https://www.espn.com/college-football/team/_/id/248/houston-cougars"
     },
@@ -710,7 +710,7 @@
       "name": "Nevada Wolf Pack",
       "abbreviation": "NEV",
       "conference": "Mountain West Conference",
-      "record": "5-6",
+      "record": "5-7",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/2440/nevada-wolf-pack"
     },
@@ -845,7 +845,7 @@
       "name": "Oregon Ducks",
       "abbreviation": "ORE",
       "conference": "Big Ten Conference",
-      "record": "8-3",
+      "record": "8-4",
       "rank": 14,
       "url": "https://www.espn.com/college-football/team/_/id/2483/oregon-ducks"
     },
@@ -854,7 +854,7 @@
       "name": "Oregon State Beavers",
       "abbreviation": "ORST",
       "conference": "Pac-12 Conference",
-      "record": "6-5",
+      "record": "7-5",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/204/oregon-state-beavers"
     },
@@ -917,7 +917,7 @@
       "name": "Sacramento State Hornets",
       "abbreviation": "SAC",
       "conference": "Mid-American Conference",
-      "record": "2-9",
+      "record": "2-10",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/16/sacramento-state-hornets"
     },
@@ -1052,7 +1052,7 @@
       "name": "Texas State Bobcats",
       "abbreviation": "TXST",
       "conference": "Pac-12 Conference",
-      "record": "7-4",
+      "record": "7-5",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/326/texas-state-bobcats"
     },
@@ -1151,7 +1151,7 @@
       "name": "UNLV Rebels",
       "abbreviation": "UNLV",
       "conference": "Mountain West Conference",
-      "record": "7-4",
+      "record": "8-4",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/2439/unlv-rebels"
     },
@@ -1187,7 +1187,7 @@
       "name": "Utah State Aggies",
       "abbreviation": "USU",
       "conference": "Pac-12 Conference",
-      "record": "4-7",
+      "record": "5-7",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/328/utah-state-aggies"
     },
@@ -1241,7 +1241,7 @@
       "name": "Washington Huskies",
       "abbreviation": "WASH",
       "conference": "Big Ten Conference",
-      "record": "7-4",
+      "record": "8-4",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/264/washington-huskies"
     },
@@ -2146,7 +2146,7 @@
       "date": "2026-11-29T00:30Z",
       "week": 13,
       "time_tbd": false,
-      "status": "3:06 - 4th",
+      "status": "Final",
       "scheduled": false,
       "away_id": "2",
       "home_id": "333",
@@ -2174,13 +2174,13 @@
       "date": "2026-11-29T00:30Z",
       "week": 13,
       "time_tbd": false,
-      "status": "1:09 - 4th",
+      "status": "Final/2OT",
       "scheduled": false,
       "away_id": "264",
       "home_id": "2483",
       "away": "Washington Huskies",
       "home": "Oregon Ducks",
-      "away_score": "27",
+      "away_score": "33",
       "home_score": "27"
     },
     {
@@ -2188,13 +2188,13 @@
       "date": "2026-11-29T02:00Z",
       "week": 13,
       "time_tbd": false,
-      "status": "Halftime",
+      "status": "Final",
       "scheduled": false,
       "away_id": "9",
       "home_id": "12",
       "away": "Arizona State Sun Devils",
       "home": "Arizona Wildcats",
-      "away_score": "7",
+      "away_score": "21",
       "home_score": "42"
     },
     {
@@ -2202,70 +2202,70 @@
       "date": "2026-11-29T02:00Z",
       "week": 13,
       "time_tbd": false,
-      "status": "5:27 - 3rd",
+      "status": "Final",
       "scheduled": false,
       "away_id": "2440",
       "home_id": "2439",
       "away": "Nevada Wolf Pack",
       "home": "UNLV Rebels",
       "away_score": "14",
-      "home_score": "17"
+      "home_score": "34"
     },
     {
       "id": "401856874",
       "date": "2026-11-29T02:30Z",
       "week": 13,
       "time_tbd": false,
-      "status": "Halftime",
+      "status": "Final",
       "scheduled": false,
       "away_id": "239",
       "home_id": "248",
       "away": "Baylor Bears",
       "home": "Houston Cougars",
-      "away_score": "13",
-      "home_score": "14"
+      "away_score": "27",
+      "home_score": "30"
     },
     {
       "id": "401860928",
       "date": "2026-11-29T02:30Z",
       "week": 13,
       "time_tbd": false,
-      "status": "1:46 - 2nd",
+      "status": "Final",
       "scheduled": false,
       "away_id": "326",
       "home_id": "328",
       "away": "Texas State Bobcats",
       "home": "Utah State Aggies",
-      "away_score": "3",
-      "home_score": "3"
+      "away_score": "31",
+      "home_score": "37"
     },
     {
       "id": "401860927",
       "date": "2026-11-29T03:00Z",
       "week": 13,
       "time_tbd": false,
-      "status": "10:10 - 2nd",
+      "status": "Final",
       "scheduled": false,
       "away_id": "204",
       "home_id": "278",
       "away": "Oregon State Beavers",
       "home": "Fresno State Bulldogs",
-      "away_score": "7",
-      "home_score": "7"
+      "away_score": "38",
+      "home_score": "10"
     },
     {
       "id": "401864547",
       "date": "2026-11-29T04:00Z",
       "week": 13,
       "time_tbd": false,
-      "status": "11/28 - 11:00 PM EST",
-      "scheduled": true,
+      "status": "Final",
+      "scheduled": false,
       "away_id": "16",
       "home_id": "62",
       "away": "Sacramento State Hornets",
       "home": "Hawai'i Rainbow Warriors",
-      "away_score": null,
-      "home_score": null
+      "away_score": "13",
+      "home_score": "16"
     }
   ]
 }
