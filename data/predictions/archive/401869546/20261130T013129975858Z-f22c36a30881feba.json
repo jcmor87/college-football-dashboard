@@ -1,0 +1,34 @@
+{
+  "id": "401869546",
+  "first": "2348",
+  "second": "290",
+  "kickoff": "2026-12-05T00:00:00+00:00",
+  "input_cutoff": "2026-11-30T00:00:00+00:00",
+  "model": "prediction-v1-7cc6429ce3314b79",
+  "power_model": "v1-d3da59079def",
+  "parameters": {
+    "rating_points": 0.31957211,
+    "home_points": 4.33755515,
+    "scale": 10
+  },
+  "rating_first": 59.528986,
+  "rating_second": 78.369565,
+  "venue": -1,
+  "margin": -10.358,
+  "probability": 0.261961,
+  "confidence": "moderate",
+  "rating_points": -6.021,
+  "venue_points": -4.338,
+  "baselines": {
+    "home": {
+      "margin": -3,
+      "probability": 0.43782349911420193
+    },
+    "raw_margin": {
+      "margin": -4.863636363636363,
+      "probability": 0.4000388993036184
+    }
+  },
+  "generated_at": "2026-11-30T01:31:29.975858+00:00",
+  "revision": "f22c36a30881feba"
+}
