@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T07:47:30+00:00",
+  "updated_at": "2026-12-01T22:52:25+00:00",
   "status": "ok",
   "season": 2026,
   "week": 14,
@@ -1434,10 +1434,10 @@
       "time_tbd": false,
       "status": "12/5 - 8:00 PM EST",
       "scheduled": true,
-      "away_id": "84",
-      "home_id": "26",
-      "away": "Indiana Hoosiers",
-      "home": "UCLA Bruins",
+      "away_id": "26",
+      "home_id": "84",
+      "away": "UCLA Bruins",
+      "home": "Indiana Hoosiers",
       "away_score": null,
       "home_score": null
     }
