@@ -1,8 +1,14 @@
 {
-  "last_success_at": "2026-12-02T17:12:07.472091+00:00",
+  "last_success_at": "2026-12-02T20:06:40.791885+00:00",
   "status": "current",
   "failed_sources": [],
   "articles": [
+    {
+      "title": "Carr Named Walter Camp Player Of The Year Finalist",
+      "url": "https://fightingirish.com/news/2026/12/02/carr-named-walter-camp-player-of-the-year-finalist",
+      "source": "Notre Dame Athletics",
+      "published_at": "2026-12-02T17:59:11+00:00"
+    },
     {
       "title": "Irish Remain the Fourth Seed",
       "url": "https://ndnation.com/irish-remain-the-fourth-seed/",
@@ -92,18 +98,6 @@
       "url": "https://fightingirish.com/news/2026/11/21/irish-defense-stifles-mustangs-in-24-3-victory",
       "source": "Notre Dame Athletics",
       "published_at": "2026-11-22T03:55:58+00:00"
-    },
-    {
-      "title": "Carr Named To Johnny Unitas Golden Arm Award Top 5",
-      "url": "https://fightingirish.com/news/2026/11/20/carr-named-to-johnny-unitas-golden-arm-award-top-5",
-      "source": "Notre Dame Athletics",
-      "published_at": "2026-11-20T15:32:00+00:00"
-    },
-    {
-      "title": "Senior Night on the Horizon for Irish Against Mustangs",
-      "url": "https://fightingirish.com/news/2026/11/20/senior-night-on-the-horizon-for-irish-against-mustangs",
-      "source": "Notre Dame Athletics",
-      "published_at": "2026-11-20T15:00:00+00:00"
     },
     {
       "title": "SMU Hopes to Surprise Irish",
