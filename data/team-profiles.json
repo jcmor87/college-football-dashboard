@@ -52998,6 +52998,23 @@
             "third_made": 6,
             "third_attempts": 14
           }
+        },
+        {
+          "id": "401874416",
+          "date": "2026-12-25T00:00Z",
+          "time_tbd": false,
+          "opponent_id": "-2",
+          "opponent": "TBD",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": false,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
