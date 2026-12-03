@@ -11220,6 +11220,23 @@
             "third_made": 5,
             "third_attempts": 12
           }
+        },
+        {
+          "id": "401874409",
+          "date": "2026-12-22T18:30Z",
+          "time_tbd": false,
+          "opponent_id": "193",
+          "opponent": "Miami (OH) RedHawks",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
@@ -26442,6 +26459,23 @@
             "third_made": 10,
             "third_attempts": 17
           }
+        },
+        {
+          "id": "401874409",
+          "date": "2026-12-22T18:30Z",
+          "time_tbd": false,
+          "opponent_id": "48",
+          "opponent": "Delaware Blue Hens",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,

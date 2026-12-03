@@ -19,7 +19,7 @@
     "recent_games": 3,
     "result_delay_hours": 24
   },
-  "cutoff": "2026-12-02T00:00:00+00:00",
+  "cutoff": "2026-12-03T00:00:00+00:00",
   "eligible": 138,
   "completed_fbs_games": 764,
   "conflicting_games_excluded": 0,
