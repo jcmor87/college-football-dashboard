@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T07:25:39+00:00",
+  "updated_at": "2026-12-05T19:03:53+00:00",
   "status": "ok",
   "season": 2026,
   "week": 14,
@@ -1376,28 +1376,28 @@
       "date": "2026-12-05T17:00Z",
       "week": 14,
       "time_tbd": false,
-      "status": "12/5 - 12:00 PM EST",
-      "scheduled": true,
+      "status": "10:57 - 3rd",
+      "scheduled": false,
       "away_id": "154",
       "home_id": "2390",
       "away": "Wake Forest Demon Deacons",
       "home": "Miami Hurricanes",
-      "away_score": null,
-      "home_score": null
+      "away_score": "24",
+      "home_score": "24"
     },
     {
       "id": "401869536",
       "date": "2026-12-05T17:00Z",
       "week": 14,
       "time_tbd": false,
-      "status": "12/5 - 12:00 PM EST",
-      "scheduled": true,
+      "status": "Halftime",
+      "scheduled": false,
       "away_id": "2649",
       "home_id": "2084",
       "away": "Toledo Rockets",
       "home": "Buffalo Bulls",
-      "away_score": null,
-      "home_score": null
+      "away_score": "7",
+      "home_score": "0"
     },
     {
       "id": "401869545",

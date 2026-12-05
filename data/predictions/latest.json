@@ -8219,7 +8219,7 @@
       "first": "154",
       "second": "2390",
       "venue": 0,
-      "status": "Scheduled",
+      "status": "In Progress",
       "actual": null,
       "prediction": {
         "id": "401858318",
@@ -8379,7 +8379,7 @@
       "first": "2084",
       "second": "2649",
       "venue": 0,
-      "status": "Scheduled",
+      "status": "Halftime",
       "actual": null,
       "prediction": {
         "id": "401869536",
