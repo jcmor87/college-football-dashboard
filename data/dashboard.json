@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T01:37:29+00:00",
+  "updated_at": "2026-12-05T04:16:05+00:00",
   "status": "ok",
   "season": 2026,
   "week": 14,
@@ -377,7 +377,7 @@
       "name": "Georgia Southern Eagles",
       "abbreviation": "GASO",
       "conference": "Sun Belt Conference",
-      "record": "8-4",
+      "record": "9-4",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/290/georgia-southern-eagles"
     },
@@ -458,7 +458,7 @@
       "name": "Jacksonville State Gamecocks",
       "abbreviation": "JXST",
       "conference": "Conference USA",
-      "record": "9-3",
+      "record": "10-3",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/55/jacksonville-state-gamecocks"
     },
@@ -530,7 +530,7 @@
       "name": "Liberty Flames",
       "abbreviation": "LIB",
       "conference": "Conference USA",
-      "record": "11-1",
+      "record": "11-2",
       "rank": 22,
       "url": "https://www.espn.com/college-football/team/_/id/2335/liberty-flames"
     },
@@ -548,7 +548,7 @@
       "name": "Louisiana Tech Bulldogs",
       "abbreviation": "LT",
       "conference": "Sun Belt Conference",
-      "record": "9-3",
+      "record": "9-4",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/2348/louisiana-tech-bulldogs"
     },
@@ -1306,13 +1306,13 @@
       "date": "2026-12-04T23:00Z",
       "week": 14,
       "time_tbd": false,
-      "status": "14:54 - 4th",
+      "status": "Final",
       "scheduled": false,
       "away_id": "55",
       "home_id": "2335",
       "away": "Jacksonville State Gamecocks",
       "home": "Liberty Flames",
-      "away_score": "10",
+      "away_score": "20",
       "home_score": "17"
     },
     {
@@ -1320,56 +1320,56 @@
       "date": "2026-12-05T00:00Z",
       "week": 14,
       "time_tbd": false,
-      "status": "1:12 - 2nd",
+      "status": "Final",
       "scheduled": false,
       "away_id": "2348",
       "home_id": "290",
       "away": "Louisiana Tech Bulldogs",
       "home": "Georgia Southern Eagles",
-      "away_score": "14",
-      "home_score": "21"
+      "away_score": "17",
+      "home_score": "41"
     },
     {
       "id": "401869533",
       "date": "2026-12-05T01:00Z",
       "week": 14,
       "time_tbd": false,
-      "status": "9:07 - 1st",
+      "status": "9:34 - 4th",
       "scheduled": false,
       "away_id": "2641",
       "home_id": "254",
       "away": "Texas Tech Red Raiders",
       "home": "Utah Utes",
-      "away_score": "3",
-      "home_score": "0"
+      "away_score": "33",
+      "home_score": "21"
     },
     {
       "id": "401869542",
       "date": "2026-12-05T01:00Z",
       "week": 14,
       "time_tbd": false,
-      "status": "3:42 - 1st",
+      "status": "2:31 - 4th",
       "scheduled": false,
       "away_id": "21",
       "home_id": "68",
       "away": "San Diego State Aztecs",
       "home": "Boise State Broncos",
-      "away_score": "0",
-      "home_score": "8"
+      "away_score": "17",
+      "home_score": "28"
     },
     {
       "id": "401874049",
       "date": "2026-12-05T02:00Z",
       "week": 14,
       "time_tbd": false,
-      "status": "12/4 - 9:00 PM EST",
-      "scheduled": true,
+      "status": "Halftime",
+      "scheduled": false,
       "away_id": "2449",
       "home_id": "167",
       "away": "North Dakota State Bison",
       "home": "New Mexico Lobos",
-      "away_score": null,
-      "home_score": null
+      "away_score": "13",
+      "home_score": "13"
     },
     {
       "id": "401858318",

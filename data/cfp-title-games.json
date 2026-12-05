@@ -3,28 +3,6 @@
   "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard",
   "unavailable_dates": [],
   "games": {
-    "Conference USA": {
-      "id": "401869535",
-      "date": "2026-12-04T23:00Z",
-      "teams": [
-        "2335",
-        "55"
-      ],
-      "status": "In Progress",
-      "winner": null,
-      "source_date": "20261204"
-    },
-    "Sun Belt Conference": {
-      "id": "401869546",
-      "date": "2026-12-05T00:00Z",
-      "teams": [
-        "2348",
-        "290"
-      ],
-      "status": "In Progress",
-      "winner": null,
-      "source_date": "20261204"
-    },
     "Big 12 Conference": {
       "id": "401869533",
       "date": "2026-12-05T01:00Z",
@@ -54,8 +32,30 @@
         "167",
         "2449"
       ],
-      "status": "Scheduled",
+      "status": "Halftime",
       "winner": null,
+      "source_date": "20261204"
+    },
+    "Conference USA": {
+      "id": "401869535",
+      "date": "2026-12-04T23:00Z",
+      "teams": [
+        "2335",
+        "55"
+      ],
+      "status": "Final",
+      "winner": "55",
+      "source_date": "20261204"
+    },
+    "Sun Belt Conference": {
+      "id": "401869546",
+      "date": "2026-12-05T00:00Z",
+      "teams": [
+        "2348",
+        "290"
+      ],
+      "status": "Final",
+      "winner": "290",
       "source_date": "20261204"
     },
     "Atlantic Coast Conference": {
