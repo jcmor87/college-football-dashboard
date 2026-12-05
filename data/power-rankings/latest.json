@@ -24,8 +24,8 @@
   "completed_fbs_games": 764,
   "conflicting_games_excluded": 0,
   "profile_coverage": {
-    "available": 138,
-    "stale": 0,
+    "available": 135,
+    "stale": 3,
     "unavailable": 0
   },
   "polls": {

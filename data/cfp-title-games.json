@@ -58,6 +58,17 @@
       "winner": "167",
       "source_date": "20261204"
     },
+    "Southeastern Conference": {
+      "id": "401869545",
+      "date": "2026-12-05T21:00Z",
+      "teams": [
+        "251",
+        "61"
+      ],
+      "status": "In Progress",
+      "winner": null,
+      "source_date": "20261205"
+    },
     "Atlantic Coast Conference": {
       "id": "401858318",
       "date": "2026-12-05T17:00Z",
@@ -65,8 +76,8 @@
         "154",
         "2390"
       ],
-      "status": "In Progress",
-      "winner": null,
+      "status": "Final",
+      "winner": "154",
       "source_date": "20261205"
     },
     "Mid-American Conference": {
@@ -76,19 +87,8 @@
         "2084",
         "2649"
       ],
-      "status": "Halftime",
-      "winner": null,
-      "source_date": "20261205"
-    },
-    "Southeastern Conference": {
-      "id": "401869545",
-      "date": "2026-12-05T21:00Z",
-      "teams": [
-        "251",
-        "61"
-      ],
-      "status": "Scheduled",
-      "winner": null,
+      "status": "Final",
+      "winner": "2649",
       "source_date": "20261205"
     },
     "Big Ten Conference": {
