@@ -3,39 +3,6 @@
   "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard",
   "unavailable_dates": [],
   "games": {
-    "Big 12 Conference": {
-      "id": "401869533",
-      "date": "2026-12-05T01:00Z",
-      "teams": [
-        "254",
-        "2641"
-      ],
-      "status": "In Progress",
-      "winner": null,
-      "source_date": "20261204"
-    },
-    "Pac-12 Conference": {
-      "id": "401869542",
-      "date": "2026-12-05T01:00Z",
-      "teams": [
-        "21",
-        "68"
-      ],
-      "status": "In Progress",
-      "winner": null,
-      "source_date": "20261204"
-    },
-    "Mountain West Conference": {
-      "id": "401874049",
-      "date": "2026-12-05T02:00Z",
-      "teams": [
-        "167",
-        "2449"
-      ],
-      "status": "Halftime",
-      "winner": null,
-      "source_date": "20261204"
-    },
     "Conference USA": {
       "id": "401869535",
       "date": "2026-12-04T23:00Z",
@@ -56,6 +23,39 @@
       ],
       "status": "Final",
       "winner": "290",
+      "source_date": "20261204"
+    },
+    "Big 12 Conference": {
+      "id": "401869533",
+      "date": "2026-12-05T01:00Z",
+      "teams": [
+        "254",
+        "2641"
+      ],
+      "status": "Final",
+      "winner": "254",
+      "source_date": "20261204"
+    },
+    "Pac-12 Conference": {
+      "id": "401869542",
+      "date": "2026-12-05T01:00Z",
+      "teams": [
+        "21",
+        "68"
+      ],
+      "status": "Final",
+      "winner": "68",
+      "source_date": "20261204"
+    },
+    "Mountain West Conference": {
+      "id": "401874049",
+      "date": "2026-12-05T02:00Z",
+      "teams": [
+        "167",
+        "2449"
+      ],
+      "status": "Final",
+      "winner": "167",
       "source_date": "20261204"
     },
     "Atlantic Coast Conference": {

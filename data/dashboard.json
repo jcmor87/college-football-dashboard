@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T04:16:05+00:00",
+  "updated_at": "2026-12-05T07:25:39+00:00",
   "status": "ok",
   "season": 2026,
   "week": 14,
@@ -179,7 +179,7 @@
       "name": "Boise State Broncos",
       "abbreviation": "BOIS",
       "conference": "Pac-12 Conference",
-      "record": "10-2",
+      "record": "11-2",
       "rank": 23,
       "url": "https://www.espn.com/college-football/team/_/id/68/boise-state-broncos"
     },
@@ -719,7 +719,7 @@
       "name": "New Mexico Lobos",
       "abbreviation": "UNM",
       "conference": "Mountain West Conference",
-      "record": "10-2",
+      "record": "11-2",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/167/new-mexico-lobos"
     },
@@ -746,7 +746,7 @@
       "name": "North Dakota State Bison",
       "abbreviation": "NDSU",
       "conference": "Mountain West Conference",
-      "record": "10-2",
+      "record": "10-3",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/2449/north-dakota-state-bison"
     },
@@ -935,7 +935,7 @@
       "name": "San Diego State Aztecs",
       "abbreviation": "SDSU",
       "conference": "Pac-12 Conference",
-      "record": "6-6",
+      "record": "6-7",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/21/san-diego-state-aztecs"
     },
@@ -1061,7 +1061,7 @@
       "name": "Texas Tech Red Raiders",
       "abbreviation": "TTU",
       "conference": "Big 12 Conference",
-      "record": "11-1",
+      "record": "11-2",
       "rank": 8,
       "url": "https://www.espn.com/college-football/team/_/id/2641/texas-tech-red-raiders"
     },
@@ -1196,7 +1196,7 @@
       "name": "Utah Utes",
       "abbreviation": "UTAH",
       "conference": "Big 12 Conference",
-      "record": "12-0",
+      "record": "13-0",
       "rank": 2,
       "url": "https://www.espn.com/college-football/team/_/id/254/utah-utes"
     },
@@ -1334,21 +1334,21 @@
       "date": "2026-12-05T01:00Z",
       "week": 14,
       "time_tbd": false,
-      "status": "9:34 - 4th",
+      "status": "Final",
       "scheduled": false,
       "away_id": "2641",
       "home_id": "254",
       "away": "Texas Tech Red Raiders",
       "home": "Utah Utes",
       "away_score": "33",
-      "home_score": "21"
+      "home_score": "34"
     },
     {
       "id": "401869542",
       "date": "2026-12-05T01:00Z",
       "week": 14,
       "time_tbd": false,
-      "status": "2:31 - 4th",
+      "status": "Final",
       "scheduled": false,
       "away_id": "21",
       "home_id": "68",
@@ -1362,14 +1362,14 @@
       "date": "2026-12-05T02:00Z",
       "week": 14,
       "time_tbd": false,
-      "status": "Halftime",
+      "status": "Final",
       "scheduled": false,
       "away_id": "2449",
       "home_id": "167",
       "away": "North Dakota State Bison",
       "home": "New Mexico Lobos",
-      "away_score": "13",
-      "home_score": "13"
+      "away_score": "27",
+      "home_score": "30"
     },
     {
       "id": "401858318",
