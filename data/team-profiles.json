@@ -402,6 +402,23 @@
             "third_made": 7,
             "third_attempts": 12
           }
+        },
+        {
+          "id": "401874413",
+          "date": "2026-12-23T22:30Z",
+          "time_tbd": false,
+          "opponent_id": "2636",
+          "opponent": "UTSA Roadrunners",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
@@ -1266,6 +1283,23 @@
             "third_made": 5,
             "third_attempts": 11
           }
+        },
+        {
+          "id": "401874406",
+          "date": "2026-12-18T19:30Z",
+          "time_tbd": false,
+          "opponent_id": "2132",
+          "opponent": "Cincinnati Bearcats",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": 13,
@@ -1698,6 +1732,23 @@
             "third_made": 6,
             "third_attempts": 16
           }
+        },
+        {
+          "id": "401874407",
+          "date": "2026-12-21T16:00Z",
+          "time_tbd": false,
+          "opponent_id": "2393",
+          "opponent": "Middle Tennessee Blue Raiders",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
@@ -2130,6 +2181,23 @@
             "third_made": 1,
             "third_attempts": 8
           }
+        },
+        {
+          "id": "401874411",
+          "date": "2026-12-23T01:30Z",
+          "time_tbd": false,
+          "opponent_id": "264",
+          "opponent": "Washington Huskies",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": 19,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
@@ -2562,6 +2630,23 @@
             "third_made": 5,
             "third_attempts": 19
           }
+        },
+        {
+          "id": "401915453",
+          "date": "2026-12-28T22:00Z",
+          "time_tbd": false,
+          "opponent_id": "150",
+          "opponent": "Duke Blue Devils",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": 14,
@@ -3842,6 +3927,23 @@
           "current_poll_available": true,
           "game_poll_date": null,
           "opponent_rank_at_game": null
+        },
+        {
+          "id": "401874423",
+          "date": "2026-12-28T19:00Z",
+          "time_tbd": false,
+          "opponent_id": "259",
+          "opponent": "Virginia Tech Hokies",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
@@ -4274,6 +4376,23 @@
             "third_made": 7,
             "third_attempts": 15
           }
+        },
+        {
+          "id": "401874427",
+          "date": "2026-12-30T16:30Z",
+          "time_tbd": false,
+          "opponent_id": "97",
+          "opponent": "Louisville Cardinals",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": 25,
@@ -4706,6 +4825,23 @@
             "third_made": 8,
             "third_attempts": 17
           }
+        },
+        {
+          "id": "401874295",
+          "date": "2026-12-19T01:00Z",
+          "time_tbd": false,
+          "opponent_id": "84",
+          "opponent": "Indiana Hoosiers",
+          "site": "Home",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": 8,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": 9,
@@ -5570,6 +5706,23 @@
             "third_made": 7,
             "third_attempts": 16
           }
+        },
+        {
+          "id": "401874431",
+          "date": "2027-01-01T00:30Z",
+          "time_tbd": false,
+          "opponent_id": "142",
+          "opponent": "Missouri Tigers",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
@@ -6035,6 +6188,23 @@
             "third_made": 4,
             "third_attempts": 13
           }
+        },
+        {
+          "id": "401874297",
+          "date": "2026-12-19T20:30Z",
+          "time_tbd": false,
+          "opponent_id": "251",
+          "opponent": "Texas Longhorns",
+          "site": "Away",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": 5,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": 23,
@@ -7364,6 +7534,23 @@
             "third_made": 8,
             "third_attempts": 17
           }
+        },
+        {
+          "id": "401874404",
+          "date": "2026-12-16T02:00Z",
+          "time_tbd": false,
+          "opponent_id": "249",
+          "opponent": "North Texas Mean Green",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
@@ -8228,6 +8415,23 @@
             "third_made": 2,
             "third_attempts": 10
           }
+        },
+        {
+          "id": "401874420",
+          "date": "2026-12-26T22:30Z",
+          "time_tbd": false,
+          "opponent_id": "276",
+          "opponent": "Marshall Thundering Herd",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
@@ -9092,6 +9296,23 @@
             "third_made": 7,
             "third_attempts": 11
           }
+        },
+        {
+          "id": "401874406",
+          "date": "2026-12-18T19:30Z",
+          "time_tbd": false,
+          "opponent_id": "333",
+          "opponent": "Alabama Crimson Tide",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": 13,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
@@ -9524,6 +9745,23 @@
             "third_made": 5,
             "third_attempts": 15
           }
+        },
+        {
+          "id": "401874425",
+          "date": "2026-12-29T22:30Z",
+          "time_tbd": false,
+          "opponent_id": "197",
+          "opponent": "Oklahoma State Cowboys",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
@@ -11701,6 +11939,23 @@
             "third_made": 6,
             "third_attempts": 13
           }
+        },
+        {
+          "id": "401915453",
+          "date": "2026-12-28T22:00Z",
+          "time_tbd": false,
+          "opponent_id": "12",
+          "opponent": "Arizona Wildcats",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": 14,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
@@ -12133,6 +12388,23 @@
             "third_made": 5,
             "third_attempts": 12
           }
+        },
+        {
+          "id": "401874424",
+          "date": "2026-12-29T19:00Z",
+          "time_tbd": false,
+          "opponent_id": "2579",
+          "opponent": "South Carolina Gamecocks",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
@@ -12997,6 +13269,23 @@
             "third_made": 4,
             "third_attempts": 18
           }
+        },
+        {
+          "id": "401874405",
+          "date": "2026-12-18T16:00Z",
+          "time_tbd": false,
+          "opponent_id": "41",
+          "opponent": "UConn Huskies",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
@@ -13429,6 +13718,23 @@
             "third_made": 5,
             "third_attempts": 17
           }
+        },
+        {
+          "id": "401874429",
+          "date": "2026-12-31T17:00Z",
+          "time_tbd": false,
+          "opponent_id": "158",
+          "opponent": "Nebraska Cornhuskers",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": 18,
@@ -15190,6 +15496,23 @@
             "third_made": 5,
             "third_attempts": 14
           }
+        },
+        {
+          "id": "401874342",
+          "date": "2027-01-01T21:00Z",
+          "time_tbd": false,
+          "opponent_id": "-2",
+          "opponent": "TBD",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": false,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": 1,
@@ -15655,6 +15978,23 @@
             "third_made": 4,
             "third_attempts": 12
           }
+        },
+        {
+          "id": "401874410",
+          "date": "2026-12-22T22:00Z",
+          "time_tbd": false,
+          "opponent_id": "2649",
+          "opponent": "Toledo Rockets",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
@@ -17383,6 +17723,23 @@
             "third_made": 6,
             "third_attempts": 14
           }
+        },
+        {
+          "id": "401874426",
+          "date": "2026-12-30T02:00Z",
+          "time_tbd": false,
+          "opponent_id": "2483",
+          "opponent": "Oregon Ducks",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": 20,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": 16,
@@ -17815,6 +18172,23 @@
             "third_made": 5,
             "third_attempts": 10
           }
+        },
+        {
+          "id": "401874419",
+          "date": "2026-12-26T20:30Z",
+          "time_tbd": false,
+          "opponent_id": "153",
+          "opponent": "North Carolina Tar Heels",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
@@ -18280,6 +18654,23 @@
             "third_made": 3,
             "third_attempts": 15
           }
+        },
+        {
+          "id": "401874295",
+          "date": "2026-12-19T01:00Z",
+          "time_tbd": false,
+          "opponent_id": "252",
+          "opponent": "BYU Cougars",
+          "site": "Away",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": 10,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": 10,
@@ -18712,6 +19103,23 @@
             "third_made": 4,
             "third_attempts": 12
           }
+        },
+        {
+          "id": "401874296",
+          "date": "2026-12-19T17:00Z",
+          "time_tbd": false,
+          "opponent_id": "2633",
+          "opponent": "Tennessee Volunteers",
+          "site": "Away",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": 7,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": 11,
@@ -19144,6 +19552,23 @@
             "third_made": 3,
             "third_attempts": 12
           }
+        },
+        {
+          "id": "401874395",
+          "date": "2027-01-03T00:30Z",
+          "time_tbd": false,
+          "opponent_id": "99",
+          "opponent": "LSU Tigers",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
@@ -19609,6 +20034,23 @@
             "third_made": 4,
             "third_attempts": 9
           }
+        },
+        {
+          "id": "401874412",
+          "date": "2026-12-23T19:00Z",
+          "time_tbd": false,
+          "opponent_id": "309",
+          "opponent": "Louisiana Ragin' Cajuns",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
@@ -20041,6 +20483,23 @@
             "third_made": 5,
             "third_attempts": 16
           }
+        },
+        {
+          "id": "401874418",
+          "date": "2026-12-26T19:00Z",
+          "time_tbd": false,
+          "opponent_id": "221",
+          "opponent": "Pittsburgh Panthers",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
@@ -21337,6 +21796,23 @@
             "third_made": 9,
             "third_attempts": 19
           }
+        },
+        {
+          "id": "401874403",
+          "date": "2026-12-15T22:30Z",
+          "time_tbd": false,
+          "opponent_id": "202",
+          "opponent": "Tulsa Golden Hurricane",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
@@ -22201,6 +22677,23 @@
             "third_made": 9,
             "third_attempts": 17
           }
+        },
+        {
+          "id": "401874428",
+          "date": "2026-12-30T20:00Z",
+          "time_tbd": false,
+          "opponent_id": "213",
+          "opponent": "Penn State Nittany Lions",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
@@ -22633,6 +23126,23 @@
             "third_made": 4,
             "third_attempts": 14
           }
+        },
+        {
+          "id": "401874395",
+          "date": "2027-01-03T00:30Z",
+          "time_tbd": false,
+          "opponent_id": "66",
+          "opponent": "Iowa State Cyclones",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
@@ -23098,6 +23608,23 @@
             "third_made": 7,
             "third_attempts": 12
           }
+        },
+        {
+          "id": "401874414",
+          "date": "2026-12-24T02:00Z",
+          "time_tbd": false,
+          "opponent_id": "167",
+          "opponent": "New Mexico Lobos",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": 25,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": 22,
@@ -23530,6 +24057,23 @@
             "third_made": 7,
             "third_attempts": 15
           }
+        },
+        {
+          "id": "401874412",
+          "date": "2026-12-23T19:00Z",
+          "time_tbd": false,
+          "opponent_id": "55",
+          "opponent": "Jacksonville State Gamecocks",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
@@ -23995,6 +24539,23 @@
             "third_made": 6,
             "third_attempts": 13
           }
+        },
+        {
+          "id": "401874433",
+          "date": "2027-01-02T20:30Z",
+          "time_tbd": false,
+          "opponent_id": "235",
+          "opponent": "Memphis Tigers",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
@@ -24432,16 +24993,16 @@
           "id": "401874427",
           "date": "2026-12-30T16:30Z",
           "time_tbd": false,
-          "opponent_id": "-1",
-          "opponent": "TBD",
+          "opponent_id": "2",
+          "opponent": "Auburn Tigers",
           "site": "Neutral",
           "status": "Scheduled",
           "final": false,
           "points": null,
           "allowed": null,
           "result": null,
-          "opponent_rank_now": null,
-          "current_poll_available": false,
+          "opponent_rank_now": 23,
+          "current_poll_available": true,
           "game_poll_date": null,
           "opponent_rank_at_game": null
         }
@@ -24876,6 +25437,23 @@
             "third_made": 1,
             "third_attempts": 10
           }
+        },
+        {
+          "id": "401874420",
+          "date": "2026-12-26T22:30Z",
+          "time_tbd": false,
+          "opponent_id": "2117",
+          "opponent": "Central Michigan Chippewas",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
@@ -26172,6 +26750,23 @@
             "third_made": 9,
             "third_attempts": 16
           }
+        },
+        {
+          "id": "401874433",
+          "date": "2027-01-02T20:30Z",
+          "time_tbd": false,
+          "opponent_id": "2348",
+          "opponent": "Louisiana Tech Bulldogs",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
@@ -27086,6 +27681,23 @@
             "third_made": 7,
             "third_attempts": 11
           }
+        },
+        {
+          "id": "401874298",
+          "date": "2026-12-20T00:30Z",
+          "time_tbd": false,
+          "opponent_id": "2641",
+          "opponent": "Texas Tech Red Raiders",
+          "site": "Home",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": 9,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": 4,
@@ -28382,6 +28994,23 @@
             "third_made": 8,
             "third_attempts": 16
           }
+        },
+        {
+          "id": "401874407",
+          "date": "2026-12-21T16:00Z",
+          "time_tbd": false,
+          "opponent_id": "2026",
+          "opponent": "App State Mountaineers",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
@@ -28814,6 +29443,23 @@
             "third_made": 9,
             "third_attempts": 15
           }
+        },
+        {
+          "id": "401874422",
+          "date": "2026-12-27T00:30Z",
+          "time_tbd": false,
+          "opponent_id": "2116",
+          "opponent": "UCF Knights",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
@@ -30110,6 +30756,23 @@
             "third_made": 7,
             "third_attempts": 13
           }
+        },
+        {
+          "id": "401874431",
+          "date": "2027-01-01T00:30Z",
+          "time_tbd": false,
+          "opponent_id": "239",
+          "opponent": "Baylor Bears",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
@@ -31390,6 +32053,23 @@
             "third_made": 5,
             "third_attempts": 13
           }
+        },
+        {
+          "id": "401874429",
+          "date": "2026-12-31T17:00Z",
+          "time_tbd": false,
+          "opponent_id": "57",
+          "opponent": "Florida Gators",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": 18,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
@@ -32287,6 +32967,23 @@
             "third_made": 1,
             "third_attempts": 15
           }
+        },
+        {
+          "id": "401874414",
+          "date": "2026-12-24T02:00Z",
+          "time_tbd": false,
+          "opponent_id": "2335",
+          "opponent": "Liberty Flames",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
@@ -33151,6 +33848,23 @@
             "third_made": 6,
             "third_attempts": 15
           }
+        },
+        {
+          "id": "401874419",
+          "date": "2026-12-26T20:30Z",
+          "time_tbd": false,
+          "opponent_id": "356",
+          "opponent": "Illinois Fighting Illini",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
@@ -33616,6 +34330,23 @@
             "third_made": 3,
             "third_attempts": 17
           }
+        },
+        {
+          "id": "401923399",
+          "date": "2027-01-02T21:30Z",
+          "time_tbd": false,
+          "opponent_id": "195",
+          "opponent": "Ohio Bobcats",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
@@ -34081,6 +34812,23 @@
             "third_made": 7,
             "third_attempts": 18
           }
+        },
+        {
+          "id": "401874404",
+          "date": "2026-12-16T02:00Z",
+          "time_tbd": false,
+          "opponent_id": "2084",
+          "opponent": "Buffalo Bulls",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
@@ -34945,6 +35693,23 @@
             "third_made": 4,
             "third_attempts": 9
           }
+        },
+        {
+          "id": "401874417",
+          "date": "2026-12-26T17:00Z",
+          "time_tbd": false,
+          "opponent_id": "258",
+          "opponent": "Virginia Cavaliers",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
@@ -35377,6 +36142,23 @@
             "third_made": 8,
             "third_attempts": 15
           }
+        },
+        {
+          "id": "401874320",
+          "date": "2027-01-01T17:00Z",
+          "time_tbd": false,
+          "opponent_id": "-2",
+          "opponent": "TBD",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": false,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": 3,
@@ -35809,6 +36591,23 @@
             "third_made": 7,
             "third_attempts": 13
           }
+        },
+        {
+          "id": "401923399",
+          "date": "2027-01-02T21:30Z",
+          "time_tbd": false,
+          "opponent_id": "2449",
+          "opponent": "North Dakota State Bison",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
@@ -36673,6 +37472,23 @@
             "third_made": 2,
             "third_attempts": 9
           }
+        },
+        {
+          "id": "401874432",
+          "date": "2027-01-02T17:00Z",
+          "time_tbd": false,
+          "opponent_id": "275",
+          "opponent": "Wisconsin Badgers",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": 17,
@@ -37105,6 +37921,23 @@
             "third_made": 9,
             "third_attempts": 18
           }
+        },
+        {
+          "id": "401874425",
+          "date": "2026-12-29T22:30Z",
+          "time_tbd": false,
+          "opponent_id": "228",
+          "opponent": "Clemson Tigers",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
@@ -37969,6 +38802,23 @@
             "third_made": 3,
             "third_attempts": 11
           }
+        },
+        {
+          "id": "401874430",
+          "date": "2026-12-31T20:45Z",
+          "time_tbd": false,
+          "opponent_id": "30",
+          "opponent": "USC Trojans",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": 12,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": 24,
@@ -38401,6 +39251,23 @@
             "third_made": 9,
             "third_attempts": 18
           }
+        },
+        {
+          "id": "401874426",
+          "date": "2026-12-30T02:00Z",
+          "time_tbd": false,
+          "opponent_id": "248",
+          "opponent": "Houston Cougars",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": 16,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": 21,
@@ -38833,6 +39700,23 @@
             "third_made": 9,
             "third_attempts": 19
           }
+        },
+        {
+          "id": "401915245",
+          "date": "2026-12-24T00:30Z",
+          "time_tbd": false,
+          "opponent_id": "24",
+          "opponent": "Stanford Cardinal",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
@@ -39265,6 +40149,23 @@
             "third_made": 5,
             "third_attempts": 13
           }
+        },
+        {
+          "id": "401874428",
+          "date": "2026-12-30T20:00Z",
+          "time_tbd": false,
+          "opponent_id": "96",
+          "opponent": "Kentucky Wildcats",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
@@ -39697,6 +40598,23 @@
             "third_made": 9,
             "third_attempts": 17
           }
+        },
+        {
+          "id": "401874418",
+          "date": "2026-12-26T19:00Z",
+          "time_tbd": false,
+          "opponent_id": "256",
+          "opponent": "James Madison Dukes",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
@@ -41425,6 +42343,23 @@
             "third_made": 5,
             "third_attempts": 11
           }
+        },
+        {
+          "id": "401874396",
+          "date": "2026-12-31T19:00Z",
+          "time_tbd": false,
+          "opponent_id": "26",
+          "opponent": "UCLA Bruins",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": 15,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
@@ -42754,6 +43689,23 @@
             "third_made": 8,
             "third_attempts": 14
           }
+        },
+        {
+          "id": "401874416",
+          "date": "2026-12-25T00:00Z",
+          "time_tbd": false,
+          "opponent_id": "2439",
+          "opponent": "UNLV Rebels",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
@@ -44083,6 +45035,23 @@
             "third_made": 6,
             "third_attempts": 13
           }
+        },
+        {
+          "id": "401874424",
+          "date": "2026-12-29T19:00Z",
+          "time_tbd": false,
+          "opponent_id": "151",
+          "opponent": "East Carolina Pirates",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
@@ -45379,6 +46348,23 @@
             "third_made": 7,
             "third_attempts": 14
           }
+        },
+        {
+          "id": "401915245",
+          "date": "2026-12-24T00:30Z",
+          "time_tbd": false,
+          "opponent_id": "204",
+          "opponent": "Oregon State Beavers",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
@@ -47107,6 +48093,23 @@
             "third_made": 3,
             "third_attempts": 14
           }
+        },
+        {
+          "id": "401874296",
+          "date": "2026-12-19T17:00Z",
+          "time_tbd": false,
+          "opponent_id": "2294",
+          "opponent": "Iowa Hawkeyes",
+          "site": "Home",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": 11,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": 6,
@@ -48004,6 +49007,23 @@
             "third_made": 6,
             "third_attempts": 14
           }
+        },
+        {
+          "id": "401874297",
+          "date": "2026-12-19T20:30Z",
+          "time_tbd": false,
+          "opponent_id": "68",
+          "opponent": "Boise State Broncos",
+          "site": "Home",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": 21,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": 5,
@@ -48436,6 +49456,23 @@
             "third_made": 4,
             "third_attempts": 14
           }
+        },
+        {
+          "id": "401874408",
+          "date": "2026-12-21T19:30Z",
+          "time_tbd": false,
+          "opponent_id": "2711",
+          "opponent": "Western Michigan Broncos",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
@@ -48901,6 +49938,23 @@
             "third_made": 6,
             "third_attempts": 15
           }
+        },
+        {
+          "id": "401874298",
+          "date": "2026-12-20T00:30Z",
+          "time_tbd": false,
+          "opponent_id": "2390",
+          "opponent": "Miami Hurricanes",
+          "site": "Away",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": 6,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": 8,
@@ -49366,6 +50420,23 @@
             "third_made": 2,
             "third_attempts": 14
           }
+        },
+        {
+          "id": "401874410",
+          "date": "2026-12-22T22:00Z",
+          "time_tbd": false,
+          "opponent_id": "290",
+          "opponent": "Georgia Southern Eagles",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
@@ -50230,6 +51301,23 @@
             "third_made": 7,
             "third_attempts": 16
           }
+        },
+        {
+          "id": "401874415",
+          "date": "2026-12-24T19:30Z",
+          "time_tbd": false,
+          "opponent_id": "2751",
+          "opponent": "Wyoming Cowboys",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
@@ -50662,6 +51750,23 @@
             "third_made": 8,
             "third_attempts": 17
           }
+        },
+        {
+          "id": "401874403",
+          "date": "2026-12-15T22:30Z",
+          "time_tbd": false,
+          "opponent_id": "338",
+          "opponent": "Kennesaw State Owls",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
@@ -51526,6 +52631,23 @@
             "third_made": 10,
             "third_attempts": 18
           }
+        },
+        {
+          "id": "401874422",
+          "date": "2026-12-27T00:30Z",
+          "time_tbd": false,
+          "opponent_id": "135",
+          "opponent": "Minnesota Golden Gophers",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
@@ -51991,6 +53113,23 @@
             "third_made": 2,
             "third_attempts": 11
           }
+        },
+        {
+          "id": "401874396",
+          "date": "2026-12-31T19:00Z",
+          "time_tbd": false,
+          "opponent_id": "2567",
+          "opponent": "SMU Mustangs",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": 15,
@@ -52423,6 +53562,23 @@
             "third_made": 3,
             "third_attempts": 12
           }
+        },
+        {
+          "id": "401874405",
+          "date": "2026-12-18T16:00Z",
+          "time_tbd": false,
+          "opponent_id": "2226",
+          "opponent": "Florida Atlantic Owls",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
@@ -53292,8 +54448,8 @@
           "id": "401874416",
           "date": "2026-12-25T00:00Z",
           "time_tbd": false,
-          "opponent_id": "-2",
-          "opponent": "TBD",
+          "opponent_id": "21",
+          "opponent": "San Diego State Aztecs",
           "site": "Neutral",
           "status": "Scheduled",
           "final": false,
@@ -53301,7 +54457,7 @@
           "allowed": null,
           "result": null,
           "opponent_rank_now": null,
-          "current_poll_available": false,
+          "current_poll_available": true,
           "game_poll_date": null,
           "opponent_rank_at_game": null
         }
@@ -53736,6 +54892,23 @@
             "third_made": 4,
             "third_attempts": 11
           }
+        },
+        {
+          "id": "401874430",
+          "date": "2026-12-31T20:45Z",
+          "time_tbd": false,
+          "opponent_id": "145",
+          "opponent": "Ole Miss Rebels",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": 24,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": 12,
@@ -54633,6 +55806,23 @@
             "third_made": 3,
             "third_attempts": 11
           }
+        },
+        {
+          "id": "401874413",
+          "date": "2026-12-23T22:30Z",
+          "time_tbd": false,
+          "opponent_id": "2005",
+          "opponent": "Air Force Falcons",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
@@ -55530,6 +56720,23 @@
             "third_made": 7,
             "third_attempts": 18
           }
+        },
+        {
+          "id": "401874299",
+          "date": "2026-12-31T00:30Z",
+          "time_tbd": false,
+          "opponent_id": "-2",
+          "opponent": "TBD",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": false,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": 2,
@@ -56394,6 +57601,23 @@
             "third_made": 3,
             "third_attempts": 17
           }
+        },
+        {
+          "id": "401874417",
+          "date": "2026-12-26T17:00Z",
+          "time_tbd": false,
+          "opponent_id": "77",
+          "opponent": "Northwestern Wildcats",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
@@ -56826,6 +58050,23 @@
             "third_made": 3,
             "third_attempts": 12
           }
+        },
+        {
+          "id": "401874423",
+          "date": "2026-12-28T19:00Z",
+          "time_tbd": false,
+          "opponent_id": "349",
+          "opponent": "Army Black Knights",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
@@ -57291,6 +58532,23 @@
             "third_made": 6,
             "third_attempts": 13
           }
+        },
+        {
+          "id": "401874321",
+          "date": "2027-01-02T01:00Z",
+          "time_tbd": false,
+          "opponent_id": "-2",
+          "opponent": "TBD",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": false,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": 7,
@@ -57723,6 +58981,23 @@
             "third_made": 4,
             "third_attempts": 14
           }
+        },
+        {
+          "id": "401874411",
+          "date": "2026-12-23T01:30Z",
+          "time_tbd": false,
+          "opponent_id": "9",
+          "opponent": "Arizona State Sun Devils",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": 19,
@@ -59451,6 +60726,23 @@
             "third_made": 5,
             "third_attempts": 12
           }
+        },
+        {
+          "id": "401874408",
+          "date": "2026-12-21T19:30Z",
+          "time_tbd": false,
+          "opponent_id": "326",
+          "opponent": "Texas State Bobcats",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
@@ -59883,6 +61175,23 @@
             "third_made": 2,
             "third_attempts": 11
           }
+        },
+        {
+          "id": "401874432",
+          "date": "2027-01-02T17:00Z",
+          "time_tbd": false,
+          "opponent_id": "201",
+          "opponent": "Oklahoma Sooners",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": 17,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
@@ -60315,6 +61624,23 @@
             "third_made": 10,
             "third_attempts": 16
           }
+        },
+        {
+          "id": "401874415",
+          "date": "2026-12-24T19:30Z",
+          "time_tbd": false,
+          "opponent_id": "2655",
+          "opponent": "Tulane Green Wave",
+          "site": "Neutral",
+          "status": "Scheduled",
+          "final": false,
+          "points": null,
+          "allowed": null,
+          "result": null,
+          "opponent_rank_now": null,
+          "current_poll_available": true,
+          "game_poll_date": null,
+          "opponent_rank_at_game": null
         }
       ],
       "previous_rank": null,
