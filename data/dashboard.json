@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T21:56:27+00:00",
+  "updated_at": "2026-12-06T01:24:40+00:00",
   "status": "ok",
   "season": 2026,
   "week": 14,
@@ -368,7 +368,7 @@
       "name": "Georgia Bulldogs",
       "abbreviation": "UGA",
       "conference": "Southeastern Conference",
-      "record": "11-1",
+      "record": "12-1",
       "rank": 1,
       "url": "https://www.espn.com/college-football/team/_/id/61/georgia-bulldogs"
     },
@@ -1043,7 +1043,7 @@
       "name": "Texas Longhorns",
       "abbreviation": "TEX",
       "conference": "Southeastern Conference",
-      "record": "10-2",
+      "record": "10-3",
       "rank": 5,
       "url": "https://www.espn.com/college-football/team/_/id/251/texas-longhorns"
     },
@@ -1404,42 +1404,42 @@
       "date": "2026-12-05T21:00Z",
       "week": 14,
       "time_tbd": false,
-      "status": "End of 1st",
+      "status": "Final",
       "scheduled": false,
       "away_id": "251",
       "home_id": "61",
       "away": "Texas Longhorns",
       "home": "Georgia Bulldogs",
-      "away_score": "3",
-      "home_score": "10"
+      "away_score": "17",
+      "home_score": "34"
     },
     {
       "id": "401869532",
       "date": "2026-12-06T01:00Z",
       "week": 14,
       "time_tbd": false,
-      "status": "12/5 - 8:00 PM EST",
-      "scheduled": true,
+      "status": "8:54 - 1st",
+      "scheduled": false,
       "away_id": "249",
       "home_id": "2636",
       "away": "North Texas Mean Green",
       "home": "UTSA Roadrunners",
-      "away_score": null,
-      "home_score": null
+      "away_score": "0",
+      "home_score": "6"
     },
     {
       "id": "401869534",
       "date": "2026-12-06T01:00Z",
       "week": 14,
       "time_tbd": false,
-      "status": "12/5 - 8:00 PM EST",
-      "scheduled": true,
+      "status": "9:30 - 1st",
+      "scheduled": false,
       "away_id": "26",
       "home_id": "84",
       "away": "UCLA Bruins",
       "home": "Indiana Hoosiers",
-      "away_score": null,
-      "home_score": null
+      "away_score": "0",
+      "home_score": "0"
     }
   ]
 }
