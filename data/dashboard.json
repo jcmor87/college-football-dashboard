@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-06T07:24:30+00:00",
+  "updated_at": "2026-12-06T19:03:50+00:00",
   "status": "ok",
   "season": 2026,
   "week": 14,
   "poll": "AP Top 25",
-  "poll_date": "2026-11-29T08:00Z",
+  "poll_date": "2026-12-06T08:00Z",
   "sources": {
     "standings": "https://site.api.espn.com/apis/v2/sports/football/college-football/standings",
     "rankings": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/rankings",
@@ -144,7 +144,7 @@
       "abbreviation": "AUB",
       "conference": "Southeastern Conference",
       "record": "8-4",
-      "rank": 25,
+      "rank": 23,
       "url": "https://www.espn.com/college-football/team/_/id/2/auburn-tigers"
     },
     {
@@ -153,7 +153,7 @@
       "abbreviation": "BYU",
       "conference": "Big 12 Conference",
       "record": "10-2",
-      "rank": 9,
+      "rank": 10,
       "url": "https://www.espn.com/college-football/team/_/id/252/byu-cougars"
     },
     {
@@ -180,7 +180,7 @@
       "abbreviation": "BOIS",
       "conference": "Pac-12 Conference",
       "record": "11-2",
-      "rank": 23,
+      "rank": 21,
       "url": "https://www.espn.com/college-football/team/_/id/68/boise-state-broncos"
     },
     {
@@ -432,7 +432,7 @@
       "abbreviation": "IU",
       "conference": "Big Ten Conference",
       "record": "11-2",
-      "rank": 10,
+      "rank": 8,
       "url": "https://www.espn.com/college-football/team/_/id/84/indiana-hoosiers"
     },
     {
@@ -531,7 +531,7 @@
       "abbreviation": "LIB",
       "conference": "Conference USA",
       "record": "11-2",
-      "rank": 22,
+      "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/2335/liberty-flames"
     },
     {
@@ -612,7 +612,7 @@
       "abbreviation": "MIA",
       "conference": "Atlantic Coast Conference",
       "record": "11-2",
-      "rank": 4,
+      "rank": 6,
       "url": "https://www.espn.com/college-football/team/_/id/2390/miami-hurricanes"
     },
     {
@@ -720,7 +720,7 @@
       "abbreviation": "UNM",
       "conference": "Mountain West Conference",
       "record": "11-2",
-      "rank": null,
+      "rank": 25,
       "url": "https://www.espn.com/college-football/team/_/id/167/new-mexico-lobos"
     },
     {
@@ -801,7 +801,7 @@
       "abbreviation": "OSU",
       "conference": "Big Ten Conference",
       "record": "8-4",
-      "rank": 20,
+      "rank": 22,
       "url": "https://www.espn.com/college-football/team/_/id/194/ohio-state-buckeyes"
     },
     {
@@ -846,7 +846,7 @@
       "abbreviation": "ORE",
       "conference": "Big Ten Conference",
       "record": "8-4",
-      "rank": 21,
+      "rank": 20,
       "url": "https://www.espn.com/college-football/team/_/id/2483/oregon-ducks"
     },
     {
@@ -1026,7 +1026,7 @@
       "abbreviation": "TENN",
       "conference": "Southeastern Conference",
       "record": "10-2",
-      "rank": 6,
+      "rank": 7,
       "url": "https://www.espn.com/college-football/team/_/id/2633/tennessee-volunteers"
     },
     {
@@ -1062,7 +1062,7 @@
       "abbreviation": "TTU",
       "conference": "Big 12 Conference",
       "record": "11-2",
-      "rank": 8,
+      "rank": 9,
       "url": "https://www.espn.com/college-football/team/_/id/2641/texas-tech-red-raiders"
     },
     {
@@ -1233,7 +1233,7 @@
       "abbreviation": "WAKE",
       "conference": "Atlantic Coast Conference",
       "record": "12-1",
-      "rank": 7,
+      "rank": 4,
       "url": "https://www.espn.com/college-football/team/_/id/154/wake-forest-demon-deacons"
     },
     {
