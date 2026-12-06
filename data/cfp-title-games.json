@@ -98,8 +98,8 @@
         "26",
         "84"
       ],
-      "status": "In Progress",
-      "winner": null,
+      "status": "Final",
+      "winner": "84",
       "source_date": "20261205"
     },
     "American Conference": {
@@ -109,8 +109,8 @@
         "249",
         "2636"
       ],
-      "status": "In Progress",
-      "winner": null,
+      "status": "Final",
+      "winner": "2636",
       "source_date": "20261205"
     }
   }

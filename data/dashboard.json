@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T04:07:54+00:00",
+  "updated_at": "2026-12-06T07:24:30+00:00",
   "status": "ok",
   "season": 2026,
   "week": 14,
@@ -431,7 +431,7 @@
       "name": "Indiana Hoosiers",
       "abbreviation": "IU",
       "conference": "Big Ten Conference",
-      "record": "10-2",
+      "record": "11-2",
       "rank": 10,
       "url": "https://www.espn.com/college-football/team/_/id/84/indiana-hoosiers"
     },
@@ -755,7 +755,7 @@
       "name": "North Texas Mean Green",
       "abbreviation": "UNT",
       "conference": "American Conference",
-      "record": "8-4",
+      "record": "8-5",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/249/north-texas-mean-green"
     },
@@ -1124,7 +1124,7 @@
       "name": "UCLA Bruins",
       "abbreviation": "UCLA",
       "conference": "Big Ten Conference",
-      "record": "10-2",
+      "record": "10-3",
       "rank": 15,
       "url": "https://www.espn.com/college-football/team/_/id/26/ucla-bruins"
     },
@@ -1178,7 +1178,7 @@
       "name": "UTSA Roadrunners",
       "abbreviation": "UTSA",
       "conference": "American Conference",
-      "record": "10-2",
+      "record": "11-2",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/2636/utsa-roadrunners"
     },
@@ -1418,28 +1418,28 @@
       "date": "2026-12-06T01:00Z",
       "week": 14,
       "time_tbd": false,
-      "status": "11:21 - 4th",
+      "status": "Final/OT",
       "scheduled": false,
       "away_id": "249",
       "home_id": "2636",
       "away": "North Texas Mean Green",
       "home": "UTSA Roadrunners",
-      "away_score": "28",
-      "home_score": "28"
+      "away_score": "38",
+      "home_score": "39"
     },
     {
       "id": "401869534",
       "date": "2026-12-06T01:00Z",
       "week": 14,
       "time_tbd": false,
-      "status": "7:33 - 4th",
+      "status": "Final",
       "scheduled": false,
       "away_id": "26",
       "home_id": "84",
       "away": "UCLA Bruins",
       "home": "Indiana Hoosiers",
-      "away_score": "14",
-      "home_score": "24"
+      "away_score": "21",
+      "home_score": "31"
     }
   ]
 }

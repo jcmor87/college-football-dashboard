@@ -1,5 +1,5 @@
 {
-  "last_success_at": "2026-12-06T04:09:20.156771+00:00",
+  "last_success_at": "2026-12-06T07:26:04.159739+00:00",
   "status": "current",
   "failed_sources": [],
   "articles": [
@@ -98,12 +98,6 @@
       "url": "https://fightingirish.com/news/2026/11/24/moore-tabbed-finalist-for-bednarik-award",
       "source": "Notre Dame Athletics",
       "published_at": "2026-11-24T17:00:00+00:00"
-    },
-    {
-      "title": "Defense Carries Irish Over SMU",
-      "url": "https://ndnation.com/defense-carries-irish-over-smu/",
-      "source": "NDNation",
-      "published_at": "2026-11-22T06:24:46+00:00"
     }
   ]
 }

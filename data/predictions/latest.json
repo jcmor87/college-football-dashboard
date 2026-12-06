@@ -8620,8 +8620,11 @@
       "first": "249",
       "second": "2636",
       "venue": -1,
-      "status": "In Progress",
-      "actual": null,
+      "status": "Final",
+      "actual": {
+        "first": 38,
+        "second": 39
+      },
       "prediction": {
         "id": "401869532",
         "first": "249",
@@ -8724,8 +8727,11 @@
       "first": "26",
       "second": "84",
       "venue": 0,
-      "status": "In Progress",
-      "actual": null,
+      "status": "Final",
+      "actual": {
+        "first": 21,
+        "second": 31
+      },
       "prediction": {
         "id": "401869534",
         "first": "26",
@@ -9072,11 +9078,11 @@
   ],
   "live": {
     "engine": {
-      "games": 82,
-      "decisive": 82,
-      "accuracy": 0.7561,
-      "mae": 11.53,
-      "brier": 0.19346,
+      "games": 84,
+      "decisive": 84,
+      "accuracy": 0.7619,
+      "mae": 11.389,
+      "brier": 0.19307,
       "calibration": [
         {
           "bin": "0–20%",
@@ -9086,15 +9092,15 @@
         },
         {
           "bin": "20–40%",
-          "games": 31,
-          "expected": 0.2893,
-          "observed": 0.1935
+          "games": 32,
+          "expected": 0.2927,
+          "observed": 0.1875
         },
         {
           "bin": "40–60%",
-          "games": 25,
-          "expected": 0.4851,
-          "observed": 0.36
+          "games": 26,
+          "expected": 0.4835,
+          "observed": 0.3462
         },
         {
           "bin": "60–80%",
@@ -9111,26 +9117,26 @@
       ]
     },
     "home": {
-      "games": 82,
-      "decisive": 82,
-      "accuracy": 0.5488,
-      "mae": 14.451,
-      "brier": 0.24761,
+      "games": 84,
+      "decisive": 84,
+      "accuracy": 0.5536,
+      "mae": 14.25,
+      "brier": 0.24697,
       "calibration": [
         {
           "bin": "40–60%",
-          "games": 82,
-          "expected": 0.5,
-          "observed": 0.4146
+          "games": 84,
+          "expected": 0.4993,
+          "observed": 0.4048
         }
       ]
     },
     "raw_margin": {
-      "games": 82,
-      "decisive": 82,
-      "accuracy": 0.7317,
-      "mae": 11.946,
-      "brier": 0.20191,
+      "games": 84,
+      "decisive": 84,
+      "accuracy": 0.7381,
+      "mae": 11.767,
+      "brier": 0.20245,
       "calibration": [
         {
           "bin": "0–20%",
@@ -9146,9 +9152,9 @@
         },
         {
           "bin": "40–60%",
-          "games": 37,
-          "expected": 0.493,
-          "observed": 0.4054
+          "games": 39,
+          "expected": 0.492,
+          "observed": 0.3846
         },
         {
           "bin": "60–80%",
@@ -9229,23 +9235,23 @@
       },
       {
         "week": "2026-12-01",
-        "games": 8,
-        "decisive": 8,
-        "accuracy": 0.625,
-        "mae": 7.909,
-        "brier": 0.22184,
+        "games": 10,
+        "decisive": 10,
+        "accuracy": 0.7,
+        "mae": 7.443,
+        "brier": 0.21286,
         "calibration": [
           {
             "bin": "20–40%",
-            "games": 3,
-            "expected": 0.3126,
-            "observed": 0.3333
+            "games": 4,
+            "expected": 0.334,
+            "observed": 0.25
           },
           {
             "bin": "40–60%",
-            "games": 3,
-            "expected": 0.5187,
-            "observed": 0.3333
+            "games": 4,
+            "expected": 0.4995,
+            "observed": 0.25
           },
           {
             "bin": "60–80%",
