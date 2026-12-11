@@ -1317,11 +1317,11 @@
         "third_pct": 43.2
       },
       "strength": {
-        "pct": 57.1,
-        "covered": 11,
+        "pct": 61.5,
+        "covered": 9,
         "played": 12,
-        "wins": 76,
-        "losses": 57,
+        "wins": 67,
+        "losses": 42,
         "ties": 0
       },
       "ranked_results": {
@@ -2215,11 +2215,11 @@
         "third_pct": 31.5
       },
       "strength": {
-        "pct": 53.4,
-        "covered": 11,
+        "pct": 55.4,
+        "covered": 10,
         "played": 12,
-        "wins": 71,
-        "losses": 62,
+        "wins": 67,
+        "losses": 54,
         "ties": 0
       },
       "ranked_results": {
@@ -3096,11 +3096,11 @@
         "third_pct": 39.5
       },
       "strength": {
-        "pct": 65.2,
-        "covered": 11,
+        "pct": 68.3,
+        "covered": 10,
         "played": 12,
-        "wins": 88,
-        "losses": 47,
+        "wins": 84,
+        "losses": 39,
         "ties": 0
       },
       "ranked_results": {
@@ -6654,11 +6654,11 @@
         "third_pct": 34.6
       },
       "strength": {
-        "pct": 52.6,
-        "covered": 11,
+        "pct": 53.7,
+        "covered": 10,
         "played": 12,
-        "wins": 70,
-        "losses": 63,
+        "wins": 65,
+        "losses": 56,
         "ties": 0
       },
       "ranked_results": {
@@ -9779,11 +9779,11 @@
         "third_pct": 32.4
       },
       "strength": {
-        "pct": 51.5,
-        "covered": 11,
+        "pct": 52.5,
+        "covered": 10,
         "played": 12,
-        "wins": 69,
-        "losses": 65,
+        "wins": 64,
+        "losses": 58,
         "ties": 0
       },
       "ranked_results": {
@@ -13752,11 +13752,11 @@
         "third_pct": 44.6
       },
       "strength": {
-        "pct": 62.7,
-        "covered": 11,
+        "pct": 64.8,
+        "covered": 10,
         "played": 12,
-        "wins": 84,
-        "losses": 50,
+        "wins": 79,
+        "losses": 43,
         "ties": 0
       },
       "ranked_results": {
@@ -14202,7 +14202,7 @@
       "school": "Florida State",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/52.png",
       "conference_record": "3-5",
-      "schedule_status": "available",
+      "schedule_status": "stale",
       "games": [
         {
           "id": "401864570",
@@ -22728,11 +22728,11 @@
         "third_pct": 38.1
       },
       "strength": {
-        "pct": 59.1,
-        "covered": 11,
+        "pct": 61.7,
+        "covered": 10,
         "played": 12,
-        "wins": 78,
-        "losses": 54,
+        "wins": 74,
+        "losses": 46,
         "ties": 0
       },
       "ranked_results": {
@@ -23177,11 +23177,11 @@
         "third_pct": 48.0
       },
       "strength": {
-        "pct": 61.9,
-        "covered": 11,
+        "pct": 64.8,
+        "covered": 10,
         "played": 12,
-        "wins": 83,
-        "losses": 51,
+        "wins": 79,
+        "losses": 43,
         "ties": 0
       },
       "ranked_results": {
@@ -25039,11 +25039,11 @@
         "third_pct": 45.5
       },
       "strength": {
-        "pct": 54.1,
-        "covered": 11,
+        "pct": 55.4,
+        "covered": 10,
         "played": 12,
-        "wins": 72,
-        "losses": 61,
+        "wins": 67,
+        "losses": 54,
         "ties": 0
       },
       "ranked_results": {
@@ -27732,11 +27732,11 @@
         "third_pct": 53.2
       },
       "strength": {
-        "pct": 62.3,
-        "covered": 12,
+        "pct": 64.2,
+        "covered": 11,
         "played": 13,
-        "wins": 91,
-        "losses": 55,
+        "wins": 86,
+        "losses": 48,
         "ties": 0
       },
       "ranked_results": {
@@ -30358,11 +30358,11 @@
         "third_pct": 36.4
       },
       "strength": {
-        "pct": 47.8,
-        "covered": 11,
+        "pct": 49.2,
+        "covered": 10,
         "played": 12,
-        "wins": 64,
-        "losses": 70,
+        "wins": 60,
+        "losses": 62,
         "ties": 0
       },
       "ranked_results": {
@@ -30807,11 +30807,11 @@
         "third_pct": 38.0
       },
       "strength": {
-        "pct": 56.0,
-        "covered": 11,
+        "pct": 58.2,
+        "covered": 10,
         "played": 12,
-        "wins": 75,
-        "losses": 59,
+        "wins": 71,
+        "losses": 51,
         "ties": 0
       },
       "ranked_results": {
@@ -31239,11 +31239,11 @@
         "third_pct": 47.1
       },
       "strength": {
-        "pct": 54.1,
-        "covered": 11,
+        "pct": 55.4,
+        "covered": 10,
         "played": 12,
-        "wins": 72,
-        "losses": 61,
+        "wins": 67,
+        "losses": 54,
         "ties": 0
       },
       "ranked_results": {
@@ -33450,11 +33450,11 @@
         "third_pct": 41.9
       },
       "strength": {
-        "pct": 50.4,
-        "covered": 11,
+        "pct": 51.2,
+        "covered": 10,
         "played": 12,
-        "wins": 68,
-        "losses": 67,
+        "wins": 63,
+        "losses": 60,
         "ties": 0
       },
       "ranked_results": {
@@ -37523,11 +37523,11 @@
         "third_pct": 42.0
       },
       "strength": {
-        "pct": 58.5,
-        "covered": 12,
+        "pct": 60.7,
+        "covered": 11,
         "played": 12,
-        "wins": 86,
-        "losses": 61,
+        "wins": 82,
+        "losses": 53,
         "ties": 0
       },
       "ranked_results": {
@@ -40649,11 +40649,11 @@
         "third_pct": 37.1
       },
       "strength": {
-        "pct": 50.4,
-        "covered": 11,
+        "pct": 51.2,
+        "covered": 10,
         "played": 12,
-        "wins": 67,
-        "losses": 66,
+        "wins": 62,
+        "losses": 59,
         "ties": 0
       },
       "ranked_results": {
@@ -42394,11 +42394,11 @@
         "third_pct": 44.2
       },
       "strength": {
-        "pct": 55.6,
-        "covered": 11,
+        "pct": 57.0,
+        "covered": 10,
         "played": 12,
-        "wins": 74,
-        "losses": 59,
+        "wins": 69,
+        "losses": 52,
         "ties": 0
       },
       "ranked_results": {
@@ -45103,11 +45103,11 @@
         "third_pct": 45.2
       },
       "strength": {
-        "pct": 59.4,
-        "covered": 11,
+        "pct": 62.0,
+        "covered": 10,
         "played": 12,
-        "wins": 79,
-        "losses": 54,
+        "wins": 75,
+        "losses": 46,
         "ties": 0
       },
       "ranked_results": {
@@ -48161,11 +48161,11 @@
         "third_pct": 36.0
       },
       "strength": {
-        "pct": 51.9,
-        "covered": 11,
+        "pct": 53.7,
+        "covered": 10,
         "played": 12,
-        "wins": 69,
-        "losses": 64,
+        "wins": 65,
+        "losses": 56,
         "ties": 0
       },
       "ranked_results": {
@@ -48179,7 +48179,7 @@
       "school": "Texas A&M",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/245.png",
       "conference_record": "1-8",
-      "schedule_status": "available",
+      "schedule_status": "stale",
       "games": [
         {
           "id": "401856668",
@@ -49075,11 +49075,11 @@
         "third_pct": 40.4
       },
       "strength": {
-        "pct": 62.7,
-        "covered": 13,
+        "pct": 65.1,
+        "covered": 12,
         "played": 13,
-        "wins": 99,
-        "losses": 59,
+        "wins": 95,
+        "losses": 51,
         "ties": 0
       },
       "ranked_results": {
@@ -57669,11 +57669,11 @@
         "third_pct": 32.3
       },
       "strength": {
-        "pct": 51.1,
-        "covered": 11,
+        "pct": 52.1,
+        "covered": 10,
         "played": 12,
-        "wins": 68,
-        "losses": 65,
+        "wins": 63,
+        "losses": 58,
         "ties": 0
       },
       "ranked_results": {
