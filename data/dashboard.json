@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T07:48:18+00:00",
+  "updated_at": "2026-12-12T22:24:59+00:00",
   "status": "ok",
   "season": 2026,
   "week": 15,
@@ -1306,14 +1306,14 @@
       "date": "2026-12-12T20:00Z",
       "week": 15,
       "time_tbd": false,
-      "status": "12/12 - 3:00 PM EST",
-      "scheduled": true,
+      "status": "7:27 - 3rd",
+      "scheduled": false,
       "away_id": "2426",
       "home_id": "349",
       "away": "Navy Midshipmen",
       "home": "Army Black Knights",
-      "away_score": null,
-      "home_score": null
+      "away_score": "24",
+      "home_score": "17"
     }
   ]
 }
