@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T22:24:59+00:00",
+  "updated_at": "2026-12-13T01:55:17+00:00",
   "status": "ok",
   "season": 2026,
   "week": 15,
@@ -134,7 +134,7 @@
       "name": "Army Black Knights",
       "abbreviation": "ARMY",
       "conference": "American Conference",
-      "record": "6-5",
+      "record": "7-5",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/349/army-black-knights"
     },
@@ -692,7 +692,7 @@
       "name": "Navy Midshipmen",
       "abbreviation": "NAVY",
       "conference": "American Conference",
-      "record": "5-6",
+      "record": "5-7",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/2426/navy-midshipmen"
     },
@@ -1306,14 +1306,14 @@
       "date": "2026-12-12T20:00Z",
       "week": 15,
       "time_tbd": false,
-      "status": "7:27 - 3rd",
+      "status": "Final",
       "scheduled": false,
       "away_id": "2426",
       "home_id": "349",
       "away": "Navy Midshipmen",
       "home": "Army Black Knights",
       "away_score": "24",
-      "home_score": "17"
+      "home_score": "27"
     }
   ]
 }
