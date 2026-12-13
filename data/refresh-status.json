@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-13T13:38:20.671412+00:00",
+  "checked_at": "2026-12-13T16:18:28.045315+00:00",
   "dashboard_updated_at": "2026-12-13T10:37:47+00:00",
   "archive_count": 909,
   "power_cutoff": "2026-12-13T00:00:00+00:00",
@@ -11,9 +11,9 @@
     "team-profiles.mjs": "d79a1dc08c4d7c31fa18df2b3a6f9c678bb6b4ff3e1c360a370f571e23dc19a3",
     "nd-command.mjs": "80b5151ad445a875adefc1da8d3c8c9edf0a1d72d76710ed95777d127b1cb90f",
     "notre-dame-news.mjs": "7b52c7a432b23a0bc4f0dd5d8340ac18141a9d2bcad4c71c5dee88f0062a0ee1",
-    "data/notre-dame-news.json": "26b9f6e4b8c2ff94b53f825175155d96cfd21135450eaf336f7134f66fc6fa3e",
+    "data/notre-dame-news.json": "8fba9868c0618f60f33e210ae6806f07fb0f5ed53f244e23fcf5b0661add7a93",
     "notre-dame-roster.mjs": "4b9114b45a5acadcd23ff44a82f897199491fe5872c536f38b81e7a91e057564",
-    "data/notre-dame-roster.json": "4b727529c67b4c91cb1866432cab907a2faebe447ed3a464265885a130bfe7ac",
+    "data/notre-dame-roster.json": "53fbe8ec6060fd868d3356b943fdbf22d6d5c4c1a9a3067e20bdcd82aebccc34",
     "power-rankings.mjs": "2190d33e4086c1694048cdf41903967e76c46537804bc74ce4f65cbd850f4cb1",
     "game-predictions.mjs": "72b45070bfb7dacdef4e1b7b99ddcb88eefe9667f92552d7b44e99137e441c13",
     "data/dashboard.json": "166a94148c145bcc46863d8468aff29c79b728ceb8764bb5c8a3e1307df6acb5",
@@ -28,6 +28,6 @@
     "playoff-simulation.mjs": "5680be63035f76e4263b53b110f0d9e21b5ed5fcc43eddcc014629a72483a2cf",
     "playoff-simulator-ui.mjs": "12f8e2334f5188372c83a3c086065399a0a6803da568a74ef1e1bb159dd948d1",
     "playoff-worker.mjs": "367a4f1bb6375184ad42bda75c988537876eabd546f23fa54321bc3c1294a0d9",
-    "data/playoff-simulation.json": "d2d2cd81f1e2301420184e1908110e3ac33ae7228937bba16b8f2640706ec638"
+    "data/playoff-simulation.json": "7fa8d39671fe7ebd53d1174546d1edde75b694be281e6659c101dd6c0d02bdf2"
   }
 }
