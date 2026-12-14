@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "verified_at": "2026-12-14T16:51:10+00:00",
+  "verified_at": "2026-12-14T19:37:25+00:00",
   "roster_status": "current",
   "players": {
     "15287": {
@@ -393,12 +393,6 @@
       "group": "special teams",
       "bio_url": "https://fightingirish.com/sports/football/roster/player/jasper-scaife"
     },
-    "15417": {
-      "name": "Dominik Hulak",
-      "position": "DL",
-      "group": "defense",
-      "bio_url": "https://fightingirish.com/sports/football/roster/player/dominik-hulak"
-    },
     "15522": {
       "name": "Cole Mullins",
       "position": "DL",
@@ -680,7 +674,7 @@
   "depth": {
     "opponent": "at Syracuse",
     "url": "https://fightingirish.com/documents/7e31f110-e73d-4ce2-a60b-e4d09c544819.pdf",
-    "verified_at": "2026-12-14T16:51:10+00:00",
+    "verified_at": "2026-12-14T19:37:25+00:00",
     "sides": {
       "offense": [
         {
