@@ -1,5 +1,5 @@
 {
-  "last_success_at": "2026-12-14T14:03:43.995867+00:00",
+  "last_success_at": "2026-12-14T16:51:03.439170+00:00",
   "status": "current",
   "failed_sources": [],
   "articles": [
@@ -110,12 +110,6 @@
       "url": "https://fightingirish.com/news/2026/12/01/notre-dame-named-joe-moore-award-finalist",
       "source": "Notre Dame Athletics",
       "published_at": "2026-12-01T14:02:00+00:00"
-    },
-    {
-      "title": "Carr Tabbed To Davey O’Brien Great 8",
-      "url": "https://fightingirish.com/news/2026/11/30/carr-tabbed-to-davey-obrien-great-8",
-      "source": "Notre Dame Athletics",
-      "published_at": "2026-11-30T17:02:00+00:00"
     }
   ]
 }
