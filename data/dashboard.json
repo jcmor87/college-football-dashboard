@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T03:52:18+00:00",
+  "updated_at": "2026-12-16T07:06:55+00:00",
   "status": "ok",
   "season": 2026,
   "week": 1,
@@ -206,7 +206,7 @@
       "name": "Buffalo Bulls",
       "abbreviation": "BUFF",
       "conference": "Mid-American Conference",
-      "record": "9-4",
+      "record": "9-5",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/2084/buffalo-bulls"
     },
@@ -755,7 +755,7 @@
       "name": "North Texas Mean Green",
       "abbreviation": "UNT",
       "conference": "American Conference",
-      "record": "8-5",
+      "record": "9-5",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/249/north-texas-mean-green"
     },
@@ -1320,14 +1320,14 @@
       "date": "2026-12-16T02:00Z",
       "week": 1,
       "time_tbd": false,
-      "status": "Halftime",
+      "status": "Final",
       "scheduled": false,
       "away_id": "2084",
       "home_id": "249",
       "away": "Buffalo Bulls",
       "home": "North Texas Mean Green",
-      "away_score": "20",
-      "home_score": "28"
+      "away_score": "35",
+      "home_score": "44"
     },
     {
       "id": "401932016",
