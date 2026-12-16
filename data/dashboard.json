@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T10:37:47+00:00",
+  "updated_at": "2026-12-16T01:23:30+00:00",
   "status": "ok",
   "season": 2026,
   "week": 1,
@@ -1306,14 +1306,14 @@
       "date": "2026-12-15T22:30Z",
       "week": 1,
       "time_tbd": false,
-      "status": "12/15 - 5:30 PM EST",
-      "scheduled": true,
+      "status": "9:44 - 4th",
+      "scheduled": false,
       "away_id": "338",
       "home_id": "202",
       "away": "Kennesaw State Owls",
       "home": "Tulsa Golden Hurricane",
-      "away_score": null,
-      "home_score": null
+      "away_score": "20",
+      "home_score": "21"
     },
     {
       "id": "401874404",

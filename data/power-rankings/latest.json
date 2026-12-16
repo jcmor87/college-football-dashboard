@@ -19,7 +19,7 @@
     "recent_games": 3,
     "result_delay_hours": 24
   },
-  "cutoff": "2026-12-15T00:00:00+00:00",
+  "cutoff": "2026-12-16T00:00:00+00:00",
   "eligible": 138,
   "completed_fbs_games": 775,
   "conflicting_games_excluded": 0,
@@ -1945,7 +1945,7 @@
       },
       "rating": 18.442029,
       "rank": 129,
-      "movement": 1
+      "movement": 0
     },
     "12": {
       "games": 11,
@@ -1984,7 +1984,7 @@
       },
       "rating": 71.82971,
       "rank": 26,
-      "movement": 1
+      "movement": 0
     },
     "120": {
       "games": 11,
@@ -2179,7 +2179,7 @@
       },
       "rating": 56.594203,
       "rank": 56,
-      "movement": -1
+      "movement": 0
     },
     "145": {
       "games": 11,
@@ -2452,7 +2452,7 @@
       },
       "rating": 71.811594,
       "rank": 27,
-      "movement": -1
+      "movement": 0
     },
     "16": {
       "games": 11,
@@ -2569,7 +2569,7 @@
       },
       "rating": 19.021739,
       "rank": 127,
-      "movement": -1
+      "movement": 0
     },
     "167": {
       "games": 12,
@@ -2608,7 +2608,7 @@
       },
       "rating": 80.597826,
       "rank": 15,
-      "movement": 1
+      "movement": 0
     },
     "183": {
       "games": 11,
@@ -2647,7 +2647,7 @@
       },
       "rating": 41.485507,
       "rank": 85,
-      "movement": 2
+      "movement": 0
     },
     "189": {
       "games": 11,
@@ -2998,7 +2998,7 @@
       },
       "rating": 82.137681,
       "rank": 11,
-      "movement": 1
+      "movement": 0
     },
     "202": {
       "games": 11,
@@ -3193,7 +3193,7 @@
       },
       "rating": 18.84058,
       "rank": 128,
-      "movement": 1
+      "movement": 0
     },
     "2084": {
       "games": 11,
@@ -3232,7 +3232,7 @@
       },
       "rating": 56.775362,
       "rank": 55,
-      "movement": 1
+      "movement": 0
     },
     "21": {
       "games": 12,
@@ -3271,7 +3271,7 @@
       },
       "rating": 43.65942,
       "rank": 81,
-      "movement": -1
+      "movement": 0
     },
     "2116": {
       "games": 11,
@@ -3427,7 +3427,7 @@
       },
       "rating": 54.130435,
       "rank": 59,
-      "movement": 1
+      "movement": 0
     },
     "218": {
       "games": 11,
@@ -3622,7 +3622,7 @@
       },
       "rating": 38.152174,
       "rank": 96,
-      "movement": -1
+      "movement": 0
     },
     "2247": {
       "games": 11,
@@ -3661,7 +3661,7 @@
       },
       "rating": 38.152174,
       "rank": 96,
-      "movement": 1
+      "movement": 0
     },
     "228": {
       "games": 11,
@@ -3700,7 +3700,7 @@
       },
       "rating": 48.949275,
       "rank": 70,
-      "movement": -1
+      "movement": 0
     },
     "2294": {
       "games": 11,
@@ -3973,7 +3973,7 @@
       },
       "rating": 53.985507,
       "rank": 60,
-      "movement": 1
+      "movement": 0
     },
     "235": {
       "games": 11,
@@ -4246,7 +4246,7 @@
       },
       "rating": 32.391304,
       "rank": 106,
-      "movement": 1
+      "movement": 0
     },
     "2426": {
       "games": 11,
@@ -4285,7 +4285,7 @@
       },
       "rating": 52.246377,
       "rank": 61,
-      "movement": -2
+      "movement": 0
     },
     "2429": {
       "games": 11,
@@ -4324,7 +4324,7 @@
       },
       "rating": 18.188406,
       "rank": 130,
-      "movement": -3
+      "movement": 0
     },
     "2433": {
       "games": 11,
@@ -4363,7 +4363,7 @@
       },
       "rating": 15.869565,
       "rank": 133,
-      "movement": -2
+      "movement": 0
     },
     "2439": {
       "games": 12,
@@ -4558,7 +4558,7 @@
       },
       "rating": 19.094203,
       "rank": 126,
-      "movement": 2
+      "movement": 0
     },
     "248": {
       "games": 11,
@@ -4597,7 +4597,7 @@
       },
       "rating": 81.231884,
       "rank": 14,
-      "movement": 1
+      "movement": 0
     },
     "2483": {
       "games": 11,
@@ -4636,7 +4636,7 @@
       },
       "rating": 81.413043,
       "rank": 13,
-      "movement": 1
+      "movement": 0
     },
     "249": {
       "games": 12,
@@ -4714,7 +4714,7 @@
       },
       "rating": 39.184783,
       "rank": 91,
-      "movement": 1
+      "movement": 0
     },
     "2509": {
       "games": 11,
@@ -4753,7 +4753,7 @@
       },
       "rating": 41.34058,
       "rank": 87,
-      "movement": -2
+      "movement": 0
     },
     "251": {
       "games": 13,
@@ -4870,7 +4870,7 @@
       },
       "rating": 15.942029,
       "rank": 132,
-      "movement": 1
+      "movement": 0
     },
     "254": {
       "games": 12,
@@ -5182,7 +5182,7 @@
       },
       "rating": 70.688406,
       "rank": 29,
-      "movement": 2
+      "movement": 0
     },
     "2623": {
       "games": 11,
@@ -5338,7 +5338,7 @@
       },
       "rating": 69.601449,
       "rank": 31,
-      "movement": -2
+      "movement": 0
     },
     "2638": {
       "games": 11,
@@ -5572,7 +5572,7 @@
       },
       "rating": 16.014493,
       "rank": 131,
-      "movement": 1
+      "movement": 0
     },
     "2655": {
       "games": 12,
@@ -5611,7 +5611,7 @@
       },
       "rating": 31.847826,
       "rank": 107,
-      "movement": -1
+      "movement": 0
     },
     "2711": {
       "games": 11,
@@ -5767,7 +5767,7 @@
       },
       "rating": 38.423913,
       "rank": 95,
-      "movement": -1
+      "movement": 0
     },
     "277": {
       "games": 11,
@@ -5845,7 +5845,7 @@
       },
       "rating": 39.23913,
       "rank": 90,
-      "movement": 1
+      "movement": 0
     },
     "290": {
       "games": 12,
@@ -6001,7 +6001,7 @@
       },
       "rating": 50.181159,
       "rank": 66,
-      "movement": -1
+      "movement": 0
     },
     "324": {
       "games": 11,
@@ -6118,7 +6118,7 @@
       },
       "rating": 43.586957,
       "rank": 82,
-      "movement": -1
+      "movement": 0
     },
     "333": {
       "games": 11,
@@ -6235,7 +6235,7 @@
       },
       "rating": 38.478261,
       "rank": 94,
-      "movement": 2
+      "movement": 0
     },
     "349": {
       "games": 11,
@@ -6508,7 +6508,7 @@
       },
       "rating": 38.949275,
       "rank": 92,
-      "movement": -2
+      "movement": 0
     },
     "52": {
       "games": 11,
@@ -6664,7 +6664,7 @@
       },
       "rating": 43.695652,
       "rank": 80,
-      "movement": 2
+      "movement": 0
     },
     "59": {
       "games": 11,
@@ -6937,7 +6937,7 @@
       },
       "rating": 61.847826,
       "rank": 42,
-      "movement": 1
+      "movement": 0
     },
     "8": {
       "games": 11,
@@ -7054,7 +7054,7 @@
       },
       "rating": 80.597826,
       "rank": 15,
-      "movement": -2
+      "movement": 0
     },
     "9": {
       "games": 11,
@@ -7249,10 +7249,10 @@
       },
       "rating": 81.847826,
       "rank": 12,
-      "movement": -1
+      "movement": 0
     }
   },
-  "movement_reference": "2026-12-08T00:00:00+00:00",
+  "movement_reference": "2026-12-15T00:00:00+00:00",
   "backtest": {
     "games": 551,
     "accuracy": {
