@@ -1,5 +1,5 @@
 {
-  "last_success_at": "2026-12-16T15:51:05.759766+00:00",
+  "last_success_at": "2026-12-16T18:55:29.018875+00:00",
   "status": "current",
   "failed_sources": [],
   "articles": [
@@ -110,12 +110,6 @@
       "url": "https://fightingirish.com/news/2026/12/03/freeman-selected-as-george-munger-award-semifinalist",
       "source": "Notre Dame Athletics",
       "published_at": "2026-12-03T17:02:00+00:00"
-    },
-    {
-      "title": "Carr Named Walter Camp Player Of The Year Finalist",
-      "url": "https://fightingirish.com/news/2026/12/02/carr-named-walter-camp-player-of-the-year-finalist",
-      "source": "Notre Dame Athletics",
-      "published_at": "2026-12-02T17:59:11+00:00"
     }
   ]
 }
