@@ -9053,8 +9053,11 @@
       "first": "202",
       "second": "338",
       "venue": 0,
-      "status": "In Progress",
-      "actual": null,
+      "status": "Final",
+      "actual": {
+        "first": 29,
+        "second": 23
+      },
       "prediction": {
         "id": "401874403",
         "first": "202",
@@ -9181,7 +9184,7 @@
       "first": "2084",
       "second": "249",
       "venue": 0,
-      "status": "Scheduled",
+      "status": "Halftime",
       "actual": null,
       "prediction": {
         "id": "401874404",
@@ -14497,11 +14500,11 @@
   ],
   "live": {
     "engine": {
-      "games": 85,
-      "decisive": 85,
-      "accuracy": 0.7529,
-      "mae": 11.307,
-      "brier": 0.1941,
+      "games": 86,
+      "decisive": 86,
+      "accuracy": 0.7558,
+      "mae": 11.225,
+      "brier": 0.19427,
       "calibration": [
         {
           "bin": "0–20%",
@@ -14517,9 +14520,9 @@
         },
         {
           "bin": "40–60%",
-          "games": 27,
-          "expected": 0.4852,
-          "observed": 0.3333
+          "games": 28,
+          "expected": 0.4873,
+          "observed": 0.3571
         },
         {
           "bin": "60–80%",
@@ -14536,26 +14539,26 @@
       ]
     },
     "home": {
-      "games": 85,
-      "decisive": 85,
-      "accuracy": 0.5529,
-      "mae": 14.118,
-      "brier": 0.24701,
+      "games": 86,
+      "decisive": 86,
+      "accuracy": 0.5523,
+      "mae": 14.023,
+      "brier": 0.24704,
       "calibration": [
         {
           "bin": "40–60%",
-          "games": 85,
+          "games": 86,
           "expected": 0.4993,
-          "observed": 0.4
+          "observed": 0.407
         }
       ]
     },
     "raw_margin": {
-      "games": 85,
-      "decisive": 85,
-      "accuracy": 0.7412,
-      "mae": 11.634,
-      "brier": 0.20241,
+      "games": 86,
+      "decisive": 86,
+      "accuracy": 0.7442,
+      "mae": 11.505,
+      "brier": 0.20181,
       "calibration": [
         {
           "bin": "0–20%",
@@ -14577,9 +14580,9 @@
         },
         {
           "bin": "60–80%",
-          "games": 18,
-          "expected": 0.6619,
-          "observed": 0.7778
+          "games": 19,
+          "expected": 0.6593,
+          "observed": 0.7895
         }
       ]
     },
@@ -14693,6 +14696,22 @@
             "games": 1,
             "expected": 0.53,
             "observed": 0
+          }
+        ]
+      },
+      {
+        "week": "2026-12-15",
+        "games": 1,
+        "decisive": 1,
+        "accuracy": 1.0,
+        "mae": 4.244,
+        "brier": 0.20813,
+        "calibration": [
+          {
+            "bin": "40–60%",
+            "games": 1,
+            "expected": 0.5438,
+            "observed": 1
           }
         ]
       }

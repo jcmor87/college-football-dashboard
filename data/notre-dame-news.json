@@ -1,8 +1,32 @@
 {
-  "last_success_at": "2026-12-16T01:24:40.706893+00:00",
+  "last_success_at": "2026-12-16T03:53:31.025977+00:00",
   "status": "current",
   "failed_sources": [],
   "articles": [
+    {
+      "title": "Freeman Tabbed Finalist For Dodd Trophy",
+      "url": "https://fightingirish.com/news/2026/12/15/freeman-tabbed-finalist-for-dodd-trophy",
+      "source": "Notre Dame Athletics",
+      "published_at": "2026-12-15T18:07:15+00:00"
+    },
+    {
+      "title": "Moore Selected As Finalist For Jason Witten Collegiate Man Of The Year",
+      "url": "https://fightingirish.com/news/2026/12/15/moore-selected-as-finalist-for-jason-witten-collegiate-man-of-the-year",
+      "source": "Notre Dame Athletics",
+      "published_at": "2026-12-15T18:02:00+00:00"
+    },
+    {
+      "title": "Moore, Knapp Named 2026 FWAA All-Americans",
+      "url": "https://fightingirish.com/news/2026/12/15/moore-knapp-named-2026-fwaa-all-americans",
+      "source": "Notre Dame Athletics",
+      "published_at": "2026-12-15T17:02:00+00:00"
+    },
+    {
+      "title": "Craig Named Comeback Player Of The Year",
+      "url": "https://fightingirish.com/news/2026/12/15/craig-named-comeback-player-of-the-year-award-winner",
+      "source": "Notre Dame Athletics",
+      "published_at": "2026-12-15T17:02:00+00:00"
+    },
     {
       "title": "Moore Named Finalist For Inaugural CFP Community Champion Award",
       "url": "https://fightingirish.com/news/2026/12/14/moore-named-finalist-for-inaugural-cfp-community-champion-award",
@@ -98,12 +122,6 @@
       "url": "https://fightingirish.com/news/2026/12/02/carr-named-walter-camp-player-of-the-year-finalist",
       "source": "Notre Dame Athletics",
       "published_at": "2026-12-02T17:59:11+00:00"
-    },
-    {
-      "title": "Irish Remain the Fourth Seed",
-      "url": "https://ndnation.com/irish-remain-the-fourth-seed/",
-      "source": "NDNation",
-      "published_at": "2026-12-02T03:56:13+00:00"
     }
   ]
 }

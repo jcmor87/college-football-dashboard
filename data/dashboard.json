@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T01:23:30+00:00",
+  "updated_at": "2026-12-16T03:52:18+00:00",
   "status": "ok",
   "season": 2026,
   "week": 1,
@@ -494,7 +494,7 @@
       "name": "Kennesaw State Owls",
       "abbreviation": "KENN",
       "conference": "Conference USA",
-      "record": "6-6",
+      "record": "6-7",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/338/kennesaw-state-owls"
     },
@@ -1097,7 +1097,7 @@
       "name": "Tulsa Golden Hurricane",
       "abbreviation": "TLSA",
       "conference": "American Conference",
-      "record": "7-5",
+      "record": "8-5",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/202/tulsa-golden-hurricane"
     },
@@ -1306,28 +1306,28 @@
       "date": "2026-12-15T22:30Z",
       "week": 1,
       "time_tbd": false,
-      "status": "9:44 - 4th",
+      "status": "Final",
       "scheduled": false,
       "away_id": "338",
       "home_id": "202",
       "away": "Kennesaw State Owls",
       "home": "Tulsa Golden Hurricane",
-      "away_score": "20",
-      "home_score": "21"
+      "away_score": "23",
+      "home_score": "29"
     },
     {
       "id": "401874404",
       "date": "2026-12-16T02:00Z",
       "week": 1,
       "time_tbd": false,
-      "status": "12/15 - 9:00 PM EST",
-      "scheduled": true,
+      "status": "Halftime",
+      "scheduled": false,
       "away_id": "2084",
       "home_id": "249",
       "away": "Buffalo Bulls",
       "home": "North Texas Mean Green",
-      "away_score": null,
-      "home_score": null
+      "away_score": "20",
+      "home_score": "28"
     },
     {
       "id": "401932016",
