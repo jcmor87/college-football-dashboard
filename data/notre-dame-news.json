@@ -1,8 +1,20 @@
 {
-  "last_success_at": "2026-12-17T15:51:29.946157+00:00",
+  "last_success_at": "2026-12-17T18:55:25.667406+00:00",
   "status": "current",
   "failed_sources": [],
   "articles": [
+    {
+      "title": "Moore, Knapp, Traore Named AFCA All-Americans",
+      "url": "https://fightingirish.com/news/2026/12/17/moore-knapp-traore-named-afca-all-americans",
+      "source": "Notre Dame Athletics",
+      "published_at": "2026-12-17T16:40:10+00:00"
+    },
+    {
+      "title": "Kros Selected To Freedom Mortgage Military Bowl STEM Scholar-Athlete Program",
+      "url": "https://fightingirish.com/news/2026/12/17/kros-selected-to-freedom-mortgage-military-bowl-stem-scholar-athlete-program",
+      "source": "Notre Dame Athletics",
+      "published_at": "2026-12-17T13:02:00+00:00"
+    },
     {
       "title": "Moore, Knapp, Traore Named Sporting News All-Americans",
       "url": "https://fightingirish.com/news/2026/12/16/moore-knapp-traore-named-sporting-news-all-americans",
@@ -104,18 +116,6 @@
       "url": "https://fightingirish.com/news/2026/12/06/irish-secure-no-3-seed-in-college-football-playoff",
       "source": "Notre Dame Athletics",
       "published_at": "2026-12-06T17:14:44+00:00"
-    },
-    {
-      "title": "Carr Wins Johnny Unitas Golden Arm Award",
-      "url": "https://fightingirish.com/news/2026/12/03/carr-wins-johnny-unitas-golden-arm-award",
-      "source": "Notre Dame Athletics",
-      "published_at": "2026-12-03T18:19:12+00:00"
-    },
-    {
-      "title": "Freeman Selected As George Munger Award Semifinalist",
-      "url": "https://fightingirish.com/news/2026/12/03/freeman-selected-as-george-munger-award-semifinalist",
-      "source": "Notre Dame Athletics",
-      "published_at": "2026-12-03T17:02:00+00:00"
     }
   ]
 }
