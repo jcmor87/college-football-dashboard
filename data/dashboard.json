@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T01:07:47+00:00",
+  "updated_at": "2026-12-17T03:50:23+00:00",
   "status": "ok",
   "season": 2026,
   "week": 1,
@@ -359,7 +359,7 @@
       "name": "Fresno State Bulldogs",
       "abbreviation": "FRES",
       "conference": "Pac-12 Conference",
-      "record": "6-6",
+      "record": "7-6",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/278/fresno-state-bulldogs"
     },
@@ -953,7 +953,7 @@
       "name": "South Alabama Jaguars",
       "abbreviation": "USA",
       "conference": "Sun Belt Conference",
-      "record": "7-5",
+      "record": "7-6",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/6/south-alabama-jaguars"
     },
@@ -1334,14 +1334,14 @@
       "date": "2026-12-17T00:30Z",
       "week": 1,
       "time_tbd": false,
-      "status": "14:22 - 2nd",
+      "status": "Final",
       "scheduled": false,
       "away_id": "6",
       "home_id": "278",
       "away": "South Alabama Jaguars",
       "home": "Fresno State Bulldogs",
-      "away_score": "0",
-      "home_score": "7"
+      "away_score": "7",
+      "home_score": "38"
     },
     {
       "id": "401874405",
