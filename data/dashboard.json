@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T07:06:55+00:00",
+  "updated_at": "2026-12-17T01:07:47+00:00",
   "status": "ok",
   "season": 2026,
   "week": 1,
@@ -1334,14 +1334,14 @@
       "date": "2026-12-17T00:30Z",
       "week": 1,
       "time_tbd": false,
-      "status": "12/16 - 7:30 PM EST",
-      "scheduled": true,
+      "status": "14:22 - 2nd",
+      "scheduled": false,
       "away_id": "6",
       "home_id": "278",
       "away": "South Alabama Jaguars",
       "home": "Fresno State Bulldogs",
-      "away_score": null,
-      "home_score": null
+      "away_score": "0",
+      "home_score": "7"
     },
     {
       "id": "401874405",
