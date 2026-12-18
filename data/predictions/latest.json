@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "input_cutoff": "2026-12-17T00:00:00+00:00",
+  "input_cutoff": "2026-12-18T00:00:00+00:00",
   "model": "prediction-v1-60f1a0bd9ed4935a",
   "parameters": {
     "rating_points": 0.32308928,
@@ -9461,7 +9461,7 @@
         "first": "2226",
         "second": "41",
         "kickoff": "2026-12-18T16:00:00+00:00",
-        "input_cutoff": "2026-12-17T00:00:00+00:00",
+        "input_cutoff": "2026-12-18T00:00:00+00:00",
         "model": "prediction-v1-60f1a0bd9ed4935a",
         "power_model": "v1-d3da59079def",
         "parameters": {
@@ -9469,13 +9469,13 @@
           "home_points": 3.45557173,
           "scale": 10
         },
-        "rating_first": 63.188406,
-        "rating_second": 47.572464,
+        "rating_first": 63.913043,
+        "rating_second": 47.789855,
         "venue": 1,
-        "margin": 8.501,
-        "probability": 0.700588,
+        "margin": 8.665,
+        "probability": 0.704017,
         "confidence": "moderate",
-        "rating_points": 5.045,
+        "rating_points": 5.209,
         "venue_points": 3.456,
         "baselines": {
           "home": {
@@ -9487,10 +9487,10 @@
             "probability": 0.5387479086960604
           }
         },
-        "generated_at": "2026-12-17T01:08:57.670479+00:00",
-        "revision": "7f5fa1bd30dc49e1"
+        "generated_at": "2026-12-18T01:07:38.179854+00:00",
+        "revision": "001d464e6a2159c8"
       },
-      "revisions": 12,
+      "revisions": 13,
       "is_preview": false,
       "history": [
         {
@@ -9587,6 +9587,14 @@
           "id": "7f5fa1bd30dc49e1",
           "margin": 8.501,
           "probability": 0.700588,
+          "selected": false
+        },
+        {
+          "at": "2026-12-18T01:07:38.179854+00:00",
+          "model": "prediction-v1-60f1a0bd9ed4935a",
+          "id": "001d464e6a2159c8",
+          "margin": 8.665,
+          "probability": 0.704017,
           "selected": true
         }
       ]
@@ -9605,7 +9613,7 @@
         "first": "2132",
         "second": "333",
         "kickoff": "2026-12-18T19:30:00+00:00",
-        "input_cutoff": "2026-12-17T00:00:00+00:00",
+        "input_cutoff": "2026-12-18T00:00:00+00:00",
         "model": "prediction-v1-60f1a0bd9ed4935a",
         "power_model": "v1-d3da59079def",
         "parameters": {
@@ -9631,10 +9639,10 @@
             "probability": 0.2910785610150675
           }
         },
-        "generated_at": "2026-12-17T01:08:57.669875+00:00",
-        "revision": "c4108d385afc06d9"
+        "generated_at": "2026-12-18T01:07:38.179263+00:00",
+        "revision": "b86a4ba64def1f68"
       },
-      "revisions": 12,
+      "revisions": 13,
       "is_preview": false,
       "history": [
         {
@@ -9731,6 +9739,14 @@
           "id": "c4108d385afc06d9",
           "margin": -9.611,
           "probability": 0.276658,
+          "selected": false
+        },
+        {
+          "at": "2026-12-18T01:07:38.179263+00:00",
+          "model": "prediction-v1-60f1a0bd9ed4935a",
+          "id": "b86a4ba64def1f68",
+          "margin": -9.611,
+          "probability": 0.276658,
           "selected": true
         }
       ]
@@ -9749,7 +9765,7 @@
         "first": "252",
         "second": "84",
         "kickoff": "2026-12-19T01:00:00+00:00",
-        "input_cutoff": "2026-12-17T00:00:00+00:00",
+        "input_cutoff": "2026-12-18T00:00:00+00:00",
         "model": "prediction-v1-60f1a0bd9ed4935a",
         "power_model": "v1-d3da59079def",
         "parameters": {
@@ -9758,12 +9774,12 @@
           "scale": 10
         },
         "rating_first": 84.021739,
-        "rating_second": 79.728261,
+        "rating_second": 80.416667,
         "venue": 1,
-        "margin": 4.843,
-        "probability": 0.618763,
+        "margin": 4.62,
+        "probability": 0.613489,
         "confidence": "moderate",
-        "rating_points": 1.387,
+        "rating_points": 1.165,
         "venue_points": 3.456,
         "baselines": {
           "home": {
@@ -9775,10 +9791,10 @@
             "probability": 0.5070228966954022
           }
         },
-        "generated_at": "2026-12-17T01:08:57.672232+00:00",
-        "revision": "92cc02c45ea02373"
+        "generated_at": "2026-12-18T01:07:38.181405+00:00",
+        "revision": "c8a38060c7210b93"
       },
-      "revisions": 12,
+      "revisions": 13,
       "is_preview": false,
       "history": [
         {
@@ -9875,6 +9891,14 @@
           "id": "92cc02c45ea02373",
           "margin": 4.843,
           "probability": 0.618763,
+          "selected": false
+        },
+        {
+          "at": "2026-12-18T01:07:38.181405+00:00",
+          "model": "prediction-v1-60f1a0bd9ed4935a",
+          "id": "c8a38060c7210b93",
+          "margin": 4.62,
+          "probability": 0.613489,
           "selected": true
         }
       ]
@@ -9893,7 +9917,7 @@
         "first": "2294",
         "second": "2633",
         "kickoff": "2026-12-19T17:00:00+00:00",
-        "input_cutoff": "2026-12-17T00:00:00+00:00",
+        "input_cutoff": "2026-12-18T00:00:00+00:00",
         "model": "prediction-v1-60f1a0bd9ed4935a",
         "power_model": "v1-d3da59079def",
         "parameters": {
@@ -9902,12 +9926,12 @@
           "scale": 10
         },
         "rating_first": 77.971014,
-        "rating_second": 74.42029,
+        "rating_second": 74.202899,
         "venue": -1,
-        "margin": -2.308,
-        "probability": 0.442555,
+        "margin": -2.238,
+        "probability": 0.444282,
         "confidence": "low",
-        "rating_points": 1.147,
+        "rating_points": 1.217,
         "venue_points": -3.456,
         "baselines": {
           "home": {
@@ -9919,10 +9943,10 @@
             "probability": 0.43316749078129857
           }
         },
-        "generated_at": "2026-12-17T01:08:57.670821+00:00",
-        "revision": "a378822ab4767b5c"
+        "generated_at": "2026-12-18T01:07:38.180113+00:00",
+        "revision": "282dd76248385a9d"
       },
-      "revisions": 12,
+      "revisions": 13,
       "is_preview": false,
       "history": [
         {
@@ -10019,6 +10043,14 @@
           "id": "a378822ab4767b5c",
           "margin": -2.308,
           "probability": 0.442555,
+          "selected": false
+        },
+        {
+          "at": "2026-12-18T01:07:38.180113+00:00",
+          "model": "prediction-v1-60f1a0bd9ed4935a",
+          "id": "282dd76248385a9d",
+          "margin": -2.238,
+          "probability": 0.444282,
           "selected": true
         }
       ]
@@ -10037,7 +10069,7 @@
         "first": "251",
         "second": "68",
         "kickoff": "2026-12-19T20:30:00+00:00",
-        "input_cutoff": "2026-12-17T00:00:00+00:00",
+        "input_cutoff": "2026-12-18T00:00:00+00:00",
         "model": "prediction-v1-60f1a0bd9ed4935a",
         "power_model": "v1-d3da59079def",
         "parameters": {
@@ -10045,8 +10077,8 @@
           "home_points": 3.45557173,
           "scale": 10
         },
-        "rating_first": 88.804348,
-        "rating_second": 72.101449,
+        "rating_first": 88.84058,
+        "rating_second": 72.137681,
         "venue": 1,
         "margin": 8.852,
         "probability": 0.707899,
@@ -10063,10 +10095,10 @@
             "probability": 0.5636879604555917
           }
         },
-        "generated_at": "2026-12-17T01:08:57.671959+00:00",
-        "revision": "f222ce60b998638a"
+        "generated_at": "2026-12-18T01:07:38.181152+00:00",
+        "revision": "c6664bd410e6b9a1"
       },
-      "revisions": 12,
+      "revisions": 13,
       "is_preview": false,
       "history": [
         {
@@ -10163,6 +10195,14 @@
           "id": "f222ce60b998638a",
           "margin": 8.852,
           "probability": 0.707899,
+          "selected": false
+        },
+        {
+          "at": "2026-12-18T01:07:38.181152+00:00",
+          "model": "prediction-v1-60f1a0bd9ed4935a",
+          "id": "c6664bd410e6b9a1",
+          "margin": 8.852,
+          "probability": 0.707899,
           "selected": true
         }
       ]
@@ -10181,7 +10221,7 @@
         "first": "2390",
         "second": "2641",
         "kickoff": "2026-12-20T00:30:00+00:00",
-        "input_cutoff": "2026-12-17T00:00:00+00:00",
+        "input_cutoff": "2026-12-18T00:00:00+00:00",
         "model": "prediction-v1-60f1a0bd9ed4935a",
         "power_model": "v1-d3da59079def",
         "parameters": {
@@ -10190,12 +10230,12 @@
           "scale": 10
         },
         "rating_first": 93.26087,
-        "rating_second": 77.282609,
+        "rating_second": 77.101449,
         "venue": 1,
-        "margin": 8.618,
-        "probability": 0.703037,
+        "margin": 8.677,
+        "probability": 0.704267,
         "confidence": "moderate",
-        "rating_points": 5.162,
+        "rating_points": 5.221,
         "venue_points": 3.456,
         "baselines": {
           "home": {
@@ -10207,10 +10247,10 @@
             "probability": 0.6117943831228643
           }
         },
-        "generated_at": "2026-12-17T01:08:57.671388+00:00",
-        "revision": "9b6f55ded0fa6b44"
+        "generated_at": "2026-12-18T01:07:38.180621+00:00",
+        "revision": "fa1d929587a242cb"
       },
-      "revisions": 12,
+      "revisions": 13,
       "is_preview": false,
       "history": [
         {
@@ -10307,6 +10347,14 @@
           "id": "9b6f55ded0fa6b44",
           "margin": 8.618,
           "probability": 0.703037,
+          "selected": false
+        },
+        {
+          "at": "2026-12-18T01:07:38.180621+00:00",
+          "model": "prediction-v1-60f1a0bd9ed4935a",
+          "id": "fa1d929587a242cb",
+          "margin": 8.677,
+          "probability": 0.704267,
           "selected": true
         }
       ]
@@ -10325,7 +10373,7 @@
         "first": "2026",
         "second": "2393",
         "kickoff": "2026-12-21T16:00:00+00:00",
-        "input_cutoff": "2026-12-17T00:00:00+00:00",
+        "input_cutoff": "2026-12-18T00:00:00+00:00",
         "model": "prediction-v1-60f1a0bd9ed4935a",
         "power_model": "v1-d3da59079def",
         "parameters": {
@@ -10333,13 +10381,13 @@
           "home_points": 3.45557173,
           "scale": 10
         },
-        "rating_first": 29.275362,
+        "rating_first": 29.166667,
         "rating_second": 31.231884,
         "venue": 0,
-        "margin": -0.632,
-        "probability": 0.484205,
+        "margin": -0.667,
+        "probability": 0.483331,
         "confidence": "low",
-        "rating_points": -0.632,
+        "rating_points": -0.667,
         "venue_points": 0.0,
         "baselines": {
           "home": {
@@ -10351,10 +10399,10 @@
             "probability": 0.5113616802188369
           }
         },
-        "generated_at": "2026-12-17T01:08:57.668412+00:00",
-        "revision": "17174ba3ebc2f581"
+        "generated_at": "2026-12-18T01:07:38.177882+00:00",
+        "revision": "025e08114b148219"
       },
-      "revisions": 12,
+      "revisions": 13,
       "is_preview": false,
       "history": [
         {
@@ -10451,6 +10499,14 @@
           "id": "17174ba3ebc2f581",
           "margin": -0.632,
           "probability": 0.484205,
+          "selected": false
+        },
+        {
+          "at": "2026-12-18T01:07:38.177882+00:00",
+          "model": "prediction-v1-60f1a0bd9ed4935a",
+          "id": "025e08114b148219",
+          "margin": -0.667,
+          "probability": 0.483331,
           "selected": true
         }
       ]
@@ -10469,7 +10525,7 @@
         "first": "2711",
         "second": "326",
         "kickoff": "2026-12-21T19:30:00+00:00",
-        "input_cutoff": "2026-12-17T00:00:00+00:00",
+        "input_cutoff": "2026-12-18T00:00:00+00:00",
         "model": "prediction-v1-60f1a0bd9ed4935a",
         "power_model": "v1-d3da59079def",
         "parameters": {
@@ -10477,13 +10533,13 @@
           "home_points": 3.45557173,
           "scale": 10
         },
-        "rating_first": 57.681159,
-        "rating_second": 70.289855,
+        "rating_first": 57.572464,
+        "rating_second": 70.543478,
         "venue": 0,
-        "margin": -4.074,
-        "probability": 0.399536,
+        "margin": -4.191,
+        "probability": 0.396732,
         "confidence": "moderate",
-        "rating_points": -4.074,
+        "rating_points": -4.191,
         "venue_points": 0.0,
         "baselines": {
           "home": {
@@ -10495,10 +10551,10 @@
             "probability": 0.5170388542610094
           }
         },
-        "generated_at": "2026-12-17T01:08:57.674116+00:00",
-        "revision": "0fb902b16edc93fc"
+        "generated_at": "2026-12-18T01:07:38.183163+00:00",
+        "revision": "246ae73a57f0540d"
       },
-      "revisions": 12,
+      "revisions": 13,
       "is_preview": false,
       "history": [
         {
@@ -10595,6 +10651,14 @@
           "id": "0fb902b16edc93fc",
           "margin": -4.074,
           "probability": 0.399536,
+          "selected": false
+        },
+        {
+          "at": "2026-12-18T01:07:38.183163+00:00",
+          "model": "prediction-v1-60f1a0bd9ed4935a",
+          "id": "246ae73a57f0540d",
+          "margin": -4.191,
+          "probability": 0.396732,
           "selected": true
         }
       ]
@@ -10613,7 +10677,7 @@
         "first": "193",
         "second": "48",
         "kickoff": "2026-12-22T18:30:00+00:00",
-        "input_cutoff": "2026-12-17T00:00:00+00:00",
+        "input_cutoff": "2026-12-18T00:00:00+00:00",
         "model": "prediction-v1-60f1a0bd9ed4935a",
         "power_model": "v1-d3da59079def",
         "parameters": {
@@ -10621,13 +10685,13 @@
           "home_points": 3.45557173,
           "scale": 10
         },
-        "rating_first": 42.862319,
-        "rating_second": 30.615942,
+        "rating_first": 42.5,
+        "rating_second": 30.833333,
         "venue": 0,
-        "margin": 3.957,
-        "probability": 0.597654,
+        "margin": 3.769,
+        "probability": 0.593125,
         "confidence": "low",
-        "rating_points": 3.957,
+        "rating_points": 3.769,
         "venue_points": 0.0,
         "baselines": {
           "home": {
@@ -10639,10 +10703,10 @@
             "probability": 0.5236565666790446
           }
         },
-        "generated_at": "2026-12-17T01:08:57.666725+00:00",
-        "revision": "39cb43a9e930c7b9"
+        "generated_at": "2026-12-18T01:07:38.176307+00:00",
+        "revision": "22a3d03644f31212"
       },
-      "revisions": 15,
+      "revisions": 16,
       "is_preview": false,
       "history": [
         {
@@ -10763,6 +10827,14 @@
           "id": "39cb43a9e930c7b9",
           "margin": 3.957,
           "probability": 0.597654,
+          "selected": false
+        },
+        {
+          "at": "2026-12-18T01:07:38.176307+00:00",
+          "model": "prediction-v1-60f1a0bd9ed4935a",
+          "id": "22a3d03644f31212",
+          "margin": 3.769,
+          "probability": 0.593125,
           "selected": true
         }
       ]
@@ -10781,7 +10853,7 @@
         "first": "2649",
         "second": "290",
         "kickoff": "2026-12-22T22:00:00+00:00",
-        "input_cutoff": "2026-12-17T00:00:00+00:00",
+        "input_cutoff": "2026-12-18T00:00:00+00:00",
         "model": "prediction-v1-60f1a0bd9ed4935a",
         "power_model": "v1-d3da59079def",
         "parameters": {
@@ -10789,13 +10861,13 @@
           "home_points": 3.45557173,
           "scale": 10
         },
-        "rating_first": 59.891304,
-        "rating_second": 85.507246,
+        "rating_first": 58.804348,
+        "rating_second": 85.289855,
         "venue": 0,
-        "margin": -8.276,
-        "probability": 0.304153,
+        "margin": -8.557,
+        "probability": 0.298239,
         "confidence": "moderate",
-        "rating_points": -8.276,
+        "rating_points": -8.557,
         "venue_points": 0.0,
         "baselines": {
           "home": {
@@ -10807,10 +10879,10 @@
             "probability": 0.4524015178557707
           }
         },
-        "generated_at": "2026-12-17T01:08:57.673596+00:00",
-        "revision": "f597ce5e892e05cb"
+        "generated_at": "2026-12-18T01:07:38.182659+00:00",
+        "revision": "cb30b019db56e6c6"
       },
-      "revisions": 12,
+      "revisions": 13,
       "is_preview": false,
       "history": [
         {
@@ -10907,6 +10979,14 @@
           "id": "f597ce5e892e05cb",
           "margin": -8.276,
           "probability": 0.304153,
+          "selected": false
+        },
+        {
+          "at": "2026-12-18T01:07:38.182659+00:00",
+          "model": "prediction-v1-60f1a0bd9ed4935a",
+          "id": "cb30b019db56e6c6",
+          "margin": -8.557,
+          "probability": 0.298239,
           "selected": true
         }
       ]
@@ -10925,7 +11005,7 @@
         "first": "264",
         "second": "9",
         "kickoff": "2026-12-23T01:30:00+00:00",
-        "input_cutoff": "2026-12-17T00:00:00+00:00",
+        "input_cutoff": "2026-12-18T00:00:00+00:00",
         "model": "prediction-v1-60f1a0bd9ed4935a",
         "power_model": "v1-d3da59079def",
         "parameters": {
@@ -10933,13 +11013,13 @@
           "home_points": 3.45557173,
           "scale": 10
         },
-        "rating_first": 67.753623,
-        "rating_second": 41.195652,
+        "rating_first": 67.644928,
+        "rating_second": 40.869565,
         "venue": 0,
-        "margin": 8.581,
-        "probability": 0.702264,
+        "margin": 8.651,
+        "probability": 0.703725,
         "confidence": "moderate",
-        "rating_points": 8.581,
+        "rating_points": 8.651,
         "venue_points": 0.0,
         "baselines": {
           "home": {
@@ -10951,10 +11031,10 @@
             "probability": 0.5825702064623147
           }
         },
-        "generated_at": "2026-12-17T01:08:57.673326+00:00",
-        "revision": "c6e2d7645dc2ed30"
+        "generated_at": "2026-12-18T01:07:38.182415+00:00",
+        "revision": "5d02295c1967b458"
       },
-      "revisions": 12,
+      "revisions": 13,
       "is_preview": false,
       "history": [
         {
@@ -11051,6 +11131,14 @@
           "id": "c6e2d7645dc2ed30",
           "margin": 8.581,
           "probability": 0.702264,
+          "selected": false
+        },
+        {
+          "at": "2026-12-18T01:07:38.182415+00:00",
+          "model": "prediction-v1-60f1a0bd9ed4935a",
+          "id": "5d02295c1967b458",
+          "margin": 8.651,
+          "probability": 0.703725,
           "selected": true
         }
       ]
@@ -11069,7 +11157,7 @@
         "first": "309",
         "second": "55",
         "kickoff": "2026-12-23T19:00:00+00:00",
-        "input_cutoff": "2026-12-17T00:00:00+00:00",
+        "input_cutoff": "2026-12-18T00:00:00+00:00",
         "model": "prediction-v1-60f1a0bd9ed4935a",
         "power_model": "v1-d3da59079def",
         "parameters": {
@@ -11077,13 +11165,13 @@
           "home_points": 3.45557173,
           "scale": 10
         },
-        "rating_first": 50.217391,
+        "rating_first": 50.253623,
         "rating_second": 56.884058,
         "venue": 0,
-        "margin": -2.154,
-        "probability": 0.446357,
+        "margin": -2.142,
+        "probability": 0.446654,
         "confidence": "low",
-        "rating_points": -2.154,
+        "rating_points": -2.142,
         "venue_points": 0.0,
         "baselines": {
           "home": {
@@ -11095,10 +11183,10 @@
             "probability": 0.5235778286021965
           }
         },
-        "generated_at": "2026-12-17T01:08:57.674398+00:00",
-        "revision": "353b4b60ac907a38"
+        "generated_at": "2026-12-18T01:07:38.183421+00:00",
+        "revision": "51ea8f1d394e0838"
       },
-      "revisions": 12,
+      "revisions": 13,
       "is_preview": false,
       "history": [
         {
@@ -11195,6 +11283,14 @@
           "id": "353b4b60ac907a38",
           "margin": -2.154,
           "probability": 0.446357,
+          "selected": false
+        },
+        {
+          "at": "2026-12-18T01:07:38.183421+00:00",
+          "model": "prediction-v1-60f1a0bd9ed4935a",
+          "id": "51ea8f1d394e0838",
+          "margin": -2.142,
+          "probability": 0.446654,
           "selected": true
         }
       ]
@@ -11213,7 +11309,7 @@
         "first": "2005",
         "second": "2636",
         "kickoff": "2026-12-23T22:30:00+00:00",
-        "input_cutoff": "2026-12-17T00:00:00+00:00",
+        "input_cutoff": "2026-12-18T00:00:00+00:00",
         "model": "prediction-v1-60f1a0bd9ed4935a",
         "power_model": "v1-d3da59079def",
         "parameters": {
@@ -11221,13 +11317,13 @@
           "home_points": 3.45557173,
           "scale": 10
         },
-        "rating_first": 68.26087,
-        "rating_second": 70.253623,
+        "rating_first": 67.753623,
+        "rating_second": 71.123188,
         "venue": 0,
-        "margin": -0.644,
-        "probability": 0.483906,
+        "margin": -1.089,
+        "probability": 0.472802,
         "confidence": "low",
-        "rating_points": -0.644,
+        "rating_points": -1.089,
         "venue_points": 0.0,
         "baselines": {
           "home": {
@@ -11239,10 +11335,10 @@
             "probability": 0.5493964295857027
           }
         },
-        "generated_at": "2026-12-17T01:08:57.667839+00:00",
-        "revision": "9883e750dc835b76"
+        "generated_at": "2026-12-18T01:07:38.177359+00:00",
+        "revision": "f660beed5c48b175"
       },
-      "revisions": 12,
+      "revisions": 13,
       "is_preview": false,
       "history": [
         {
@@ -11339,6 +11435,14 @@
           "id": "9883e750dc835b76",
           "margin": -0.644,
           "probability": 0.483906,
+          "selected": false
+        },
+        {
+          "at": "2026-12-18T01:07:38.177359+00:00",
+          "model": "prediction-v1-60f1a0bd9ed4935a",
+          "id": "f660beed5c48b175",
+          "margin": -1.089,
+          "probability": 0.472802,
           "selected": true
         }
       ]
@@ -11357,7 +11461,7 @@
         "first": "204",
         "second": "24",
         "kickoff": "2026-12-24T00:30:00+00:00",
-        "input_cutoff": "2026-12-17T00:00:00+00:00",
+        "input_cutoff": "2026-12-18T00:00:00+00:00",
         "model": "prediction-v1-60f1a0bd9ed4935a",
         "power_model": "v1-d3da59079def",
         "parameters": {
@@ -11365,13 +11469,13 @@
           "home_points": 3.45557173,
           "scale": 10
         },
-        "rating_first": 55.072464,
+        "rating_first": 55.326087,
         "rating_second": 49.456522,
         "venue": 0,
-        "margin": 1.814,
-        "probability": 0.545226,
+        "margin": 1.896,
+        "probability": 0.547259,
         "confidence": "low",
-        "rating_points": 1.814,
+        "rating_points": 1.896,
         "venue_points": 0.0,
         "baselines": {
           "home": {
@@ -11383,10 +11487,10 @@
             "probability": 0.7128140986174974
           }
         },
-        "generated_at": "2026-12-17T01:08:57.668682+00:00",
-        "revision": "b573e8755b8729f8"
+        "generated_at": "2026-12-18T01:07:38.178134+00:00",
+        "revision": "3ef8050db9195a8b"
       },
-      "revisions": 12,
+      "revisions": 13,
       "is_preview": false,
       "history": [
         {
@@ -11483,6 +11587,14 @@
           "id": "b573e8755b8729f8",
           "margin": 1.814,
           "probability": 0.545226,
+          "selected": false
+        },
+        {
+          "at": "2026-12-18T01:07:38.178134+00:00",
+          "model": "prediction-v1-60f1a0bd9ed4935a",
+          "id": "3ef8050db9195a8b",
+          "margin": 1.896,
+          "probability": 0.547259,
           "selected": true
         }
       ]
@@ -11501,7 +11613,7 @@
         "first": "167",
         "second": "2335",
         "kickoff": "2026-12-24T02:00:00+00:00",
-        "input_cutoff": "2026-12-17T00:00:00+00:00",
+        "input_cutoff": "2026-12-18T00:00:00+00:00",
         "model": "prediction-v1-60f1a0bd9ed4935a",
         "power_model": "v1-d3da59079def",
         "parameters": {
@@ -11509,13 +11621,13 @@
           "home_points": 3.45557173,
           "scale": 10
         },
-        "rating_first": 80.597826,
-        "rating_second": 64.945652,
+        "rating_first": 80.199275,
+        "rating_second": 64.981884,
         "venue": 0,
-        "margin": 5.057,
-        "probability": 0.623798,
+        "margin": 4.917,
+        "probability": 0.620507,
         "confidence": "moderate",
-        "rating_points": 5.057,
+        "rating_points": 4.917,
         "venue_points": 0.0,
         "baselines": {
           "home": {
@@ -11527,10 +11639,10 @@
             "probability": 0.4532618480153861
           }
         },
-        "generated_at": "2026-12-17T01:08:57.666447+00:00",
-        "revision": "c4be9dddf10f6448"
+        "generated_at": "2026-12-18T01:07:38.176054+00:00",
+        "revision": "f05262cddab11297"
       },
-      "revisions": 12,
+      "revisions": 13,
       "is_preview": false,
       "history": [
         {
@@ -11627,6 +11739,14 @@
           "id": "c4be9dddf10f6448",
           "margin": 5.057,
           "probability": 0.623798,
+          "selected": false
+        },
+        {
+          "at": "2026-12-18T01:07:38.176054+00:00",
+          "model": "prediction-v1-60f1a0bd9ed4935a",
+          "id": "f05262cddab11297",
+          "margin": 4.917,
+          "probability": 0.620507,
           "selected": true
         }
       ]
@@ -11645,7 +11765,7 @@
         "first": "2655",
         "second": "2751",
         "kickoff": "2026-12-24T19:30:00+00:00",
-        "input_cutoff": "2026-12-17T00:00:00+00:00",
+        "input_cutoff": "2026-12-18T00:00:00+00:00",
         "model": "prediction-v1-60f1a0bd9ed4935a",
         "power_model": "v1-d3da59079def",
         "parameters": {
@@ -11653,13 +11773,13 @@
           "home_points": 3.45557173,
           "scale": 10
         },
-        "rating_first": 32.318841,
+        "rating_first": 32.789855,
         "rating_second": 34.23913,
         "venue": 0,
-        "margin": -0.62,
-        "probability": 0.484505,
+        "margin": -0.468,
+        "probability": 0.488302,
         "confidence": "low",
-        "rating_points": -0.62,
+        "rating_points": -0.468,
         "venue_points": 0.0,
         "baselines": {
           "home": {
@@ -11671,10 +11791,10 @@
             "probability": 0.44186761527631097
           }
         },
-        "generated_at": "2026-12-17T01:08:57.673857+00:00",
-        "revision": "3cc35950571345c9"
+        "generated_at": "2026-12-18T01:07:38.182920+00:00",
+        "revision": "c7d5149928a6471b"
       },
-      "revisions": 12,
+      "revisions": 13,
       "is_preview": false,
       "history": [
         {
@@ -11771,6 +11891,14 @@
           "id": "3cc35950571345c9",
           "margin": -0.62,
           "probability": 0.484505,
+          "selected": false
+        },
+        {
+          "at": "2026-12-18T01:07:38.182920+00:00",
+          "model": "prediction-v1-60f1a0bd9ed4935a",
+          "id": "c7d5149928a6471b",
+          "margin": -0.468,
+          "probability": 0.488302,
           "selected": true
         }
       ]
@@ -11789,7 +11917,7 @@
         "first": "21",
         "second": "2439",
         "kickoff": "2026-12-25T00:00:00+00:00",
-        "input_cutoff": "2026-12-17T00:00:00+00:00",
+        "input_cutoff": "2026-12-18T00:00:00+00:00",
         "model": "prediction-v1-60f1a0bd9ed4935a",
         "power_model": "v1-d3da59079def",
         "parameters": {
@@ -11797,13 +11925,13 @@
           "home_points": 3.45557173,
           "scale": 10
         },
-        "rating_first": 43.731884,
-        "rating_second": 60.76087,
+        "rating_first": 43.514493,
+        "rating_second": 61.449275,
         "venue": 0,
-        "margin": -5.502,
-        "probability": 0.365818,
+        "margin": -5.795,
+        "probability": 0.359048,
         "confidence": "moderate",
-        "rating_points": -5.502,
+        "rating_points": -5.795,
         "venue_points": 0.0,
         "baselines": {
           "home": {
@@ -11815,10 +11943,10 @@
             "probability": 0.38738127791563387
           }
         },
-        "generated_at": "2026-12-17T01:08:57.668952+00:00",
-        "revision": "a14266e53722f8e8"
+        "generated_at": "2026-12-18T01:07:38.178388+00:00",
+        "revision": "61777c0e8c728ee9"
       },
-      "revisions": 12,
+      "revisions": 13,
       "is_preview": false,
       "history": [
         {
@@ -11915,6 +12043,14 @@
           "id": "a14266e53722f8e8",
           "margin": -5.502,
           "probability": 0.365818,
+          "selected": false
+        },
+        {
+          "at": "2026-12-18T01:07:38.178388+00:00",
+          "model": "prediction-v1-60f1a0bd9ed4935a",
+          "id": "61777c0e8c728ee9",
+          "margin": -5.795,
+          "probability": 0.359048,
           "selected": true
         }
       ]
@@ -11933,7 +12069,7 @@
         "first": "258",
         "second": "77",
         "kickoff": "2026-12-26T17:00:00+00:00",
-        "input_cutoff": "2026-12-17T00:00:00+00:00",
+        "input_cutoff": "2026-12-18T00:00:00+00:00",
         "model": "prediction-v1-60f1a0bd9ed4935a",
         "power_model": "v1-d3da59079def",
         "parameters": {
@@ -11941,13 +12077,13 @@
           "home_points": 3.45557173,
           "scale": 10
         },
-        "rating_first": 47.789855,
+        "rating_first": 48.115942,
         "rating_second": 61.557971,
         "venue": 0,
-        "margin": -4.448,
-        "probability": 0.390598,
+        "margin": -4.343,
+        "probability": 0.3931,
         "confidence": "moderate",
-        "rating_points": -4.448,
+        "rating_points": -4.343,
         "venue_points": 0.0,
         "baselines": {
           "home": {
@@ -11959,10 +12095,10 @@
             "probability": 0.45091616561750464
           }
         },
-        "generated_at": "2026-12-17T01:08:57.672788+00:00",
-        "revision": "8625cbf0f2cad1aa"
+        "generated_at": "2026-12-18T01:07:38.181921+00:00",
+        "revision": "988c2fba8f7f4442"
       },
-      "revisions": 12,
+      "revisions": 13,
       "is_preview": false,
       "history": [
         {
@@ -12059,6 +12195,14 @@
           "id": "8625cbf0f2cad1aa",
           "margin": -4.448,
           "probability": 0.390598,
+          "selected": false
+        },
+        {
+          "at": "2026-12-18T01:07:38.181921+00:00",
+          "model": "prediction-v1-60f1a0bd9ed4935a",
+          "id": "988c2fba8f7f4442",
+          "margin": -4.343,
+          "probability": 0.3931,
           "selected": true
         }
       ]
@@ -12077,7 +12221,7 @@
         "first": "221",
         "second": "256",
         "kickoff": "2026-12-26T19:00:00+00:00",
-        "input_cutoff": "2026-12-17T00:00:00+00:00",
+        "input_cutoff": "2026-12-18T00:00:00+00:00",
         "model": "prediction-v1-60f1a0bd9ed4935a",
         "power_model": "v1-d3da59079def",
         "parameters": {
@@ -12086,12 +12230,12 @@
           "scale": 10
         },
         "rating_first": 30.688406,
-        "rating_second": 63.478261,
+        "rating_second": 63.731884,
         "venue": 0,
-        "margin": -10.594,
-        "probability": 0.257424,
+        "margin": -10.676,
+        "probability": 0.25586,
         "confidence": "moderate",
-        "rating_points": -10.594,
+        "rating_points": -10.676,
         "venue_points": 0.0,
         "baselines": {
           "home": {
@@ -12103,10 +12247,10 @@
             "probability": 0.3417955085510799
           }
         },
-        "generated_at": "2026-12-17T01:08:57.670151+00:00",
-        "revision": "c41dbcdde508dc84"
+        "generated_at": "2026-12-18T01:07:38.179569+00:00",
+        "revision": "a9cfa176b287838f"
       },
-      "revisions": 12,
+      "revisions": 13,
       "is_preview": false,
       "history": [
         {
@@ -12203,6 +12347,14 @@
           "id": "c41dbcdde508dc84",
           "margin": -10.594,
           "probability": 0.257424,
+          "selected": false
+        },
+        {
+          "at": "2026-12-18T01:07:38.179569+00:00",
+          "model": "prediction-v1-60f1a0bd9ed4935a",
+          "id": "a9cfa176b287838f",
+          "margin": -10.676,
+          "probability": 0.25586,
           "selected": true
         }
       ]
@@ -12221,7 +12373,7 @@
         "first": "153",
         "second": "356",
         "kickoff": "2026-12-26T20:30:00+00:00",
-        "input_cutoff": "2026-12-17T00:00:00+00:00",
+        "input_cutoff": "2026-12-18T00:00:00+00:00",
         "model": "prediction-v1-60f1a0bd9ed4935a",
         "power_model": "v1-d3da59079def",
         "parameters": {
@@ -12229,13 +12381,13 @@
           "home_points": 3.45557173,
           "scale": 10
         },
-        "rating_first": 69.130435,
-        "rating_second": 50.833333,
+        "rating_first": 68.913043,
+        "rating_second": 51.050725,
         "venue": 0,
-        "margin": 5.912,
-        "probability": 0.64364,
+        "margin": 5.771,
+        "probability": 0.6404,
         "confidence": "moderate",
-        "rating_points": 5.912,
+        "rating_points": 5.771,
         "venue_points": 0.0,
         "baselines": {
           "home": {
@@ -12247,10 +12399,10 @@
             "probability": 0.5425107578775927
           }
         },
-        "generated_at": "2026-12-17T01:08:57.665863+00:00",
-        "revision": "f9b1e0ff126cfe2f"
+        "generated_at": "2026-12-18T01:07:38.175505+00:00",
+        "revision": "a8cc15d529cc67f4"
       },
-      "revisions": 12,
+      "revisions": 13,
       "is_preview": false,
       "history": [
         {
@@ -12347,6 +12499,14 @@
           "id": "f9b1e0ff126cfe2f",
           "margin": 5.912,
           "probability": 0.64364,
+          "selected": false
+        },
+        {
+          "at": "2026-12-18T01:07:38.175505+00:00",
+          "model": "prediction-v1-60f1a0bd9ed4935a",
+          "id": "a8cc15d529cc67f4",
+          "margin": 5.771,
+          "probability": 0.6404,
           "selected": true
         }
       ]
@@ -12365,7 +12525,7 @@
         "first": "2117",
         "second": "276",
         "kickoff": "2026-12-26T22:30:00+00:00",
-        "input_cutoff": "2026-12-17T00:00:00+00:00",
+        "input_cutoff": "2026-12-18T00:00:00+00:00",
         "model": "prediction-v1-60f1a0bd9ed4935a",
         "power_model": "v1-d3da59079def",
         "parameters": {
@@ -12373,13 +12533,13 @@
           "home_points": 3.45557173,
           "scale": 10
         },
-        "rating_first": 45.507246,
+        "rating_first": 44.782609,
         "rating_second": 38.387681,
         "venue": 0,
-        "margin": 2.3,
-        "probability": 0.557248,
+        "margin": 2.066,
+        "probability": 0.551467,
         "confidence": "low",
-        "rating_points": 2.3,
+        "rating_points": 2.066,
         "venue_points": 0.0,
         "baselines": {
           "home": {
@@ -12391,10 +12551,10 @@
             "probability": 0.5472074579251194
           }
         },
-        "generated_at": "2026-12-17T01:08:57.669229+00:00",
-        "revision": "981e3f762045be62"
+        "generated_at": "2026-12-18T01:07:38.178646+00:00",
+        "revision": "8dbe21ff2a83f160"
       },
-      "revisions": 12,
+      "revisions": 13,
       "is_preview": false,
       "history": [
         {
@@ -12491,6 +12651,14 @@
           "id": "981e3f762045be62",
           "margin": 2.3,
           "probability": 0.557248,
+          "selected": false
+        },
+        {
+          "at": "2026-12-18T01:07:38.178646+00:00",
+          "model": "prediction-v1-60f1a0bd9ed4935a",
+          "id": "8dbe21ff2a83f160",
+          "margin": 2.066,
+          "probability": 0.551467,
           "selected": true
         }
       ]
@@ -12509,7 +12677,7 @@
         "first": "135",
         "second": "2116",
         "kickoff": "2026-12-27T00:30:00+00:00",
-        "input_cutoff": "2026-12-17T00:00:00+00:00",
+        "input_cutoff": "2026-12-18T00:00:00+00:00",
         "model": "prediction-v1-60f1a0bd9ed4935a",
         "power_model": "v1-d3da59079def",
         "parameters": {
@@ -12517,13 +12685,13 @@
           "home_points": 3.45557173,
           "scale": 10
         },
-        "rating_first": 40.905797,
+        "rating_first": 40.688406,
         "rating_second": 37.681159,
         "venue": 0,
-        "margin": 1.042,
-        "probability": 0.526026,
+        "margin": 0.972,
+        "probability": 0.524281,
         "confidence": "low",
-        "rating_points": 1.042,
+        "rating_points": 0.972,
         "venue_points": 0.0,
         "baselines": {
           "home": {
@@ -12535,10 +12703,10 @@
             "probability": 0.4574892421224072
           }
         },
-        "generated_at": "2026-12-17T01:08:57.664555+00:00",
-        "revision": "d1fe02efa490ab0a"
+        "generated_at": "2026-12-18T01:07:38.174289+00:00",
+        "revision": "f52eb078eddc5eb8"
       },
-      "revisions": 12,
+      "revisions": 13,
       "is_preview": false,
       "history": [
         {
@@ -12635,6 +12803,14 @@
           "id": "d1fe02efa490ab0a",
           "margin": 1.042,
           "probability": 0.526026,
+          "selected": false
+        },
+        {
+          "at": "2026-12-18T01:07:38.174289+00:00",
+          "model": "prediction-v1-60f1a0bd9ed4935a",
+          "id": "f52eb078eddc5eb8",
+          "margin": 0.972,
+          "probability": 0.524281,
           "selected": true
         }
       ]
@@ -12653,7 +12829,7 @@
         "first": "259",
         "second": "349",
         "kickoff": "2026-12-28T19:00:00+00:00",
-        "input_cutoff": "2026-12-17T00:00:00+00:00",
+        "input_cutoff": "2026-12-18T00:00:00+00:00",
         "model": "prediction-v1-60f1a0bd9ed4935a",
         "power_model": "v1-d3da59079def",
         "parameters": {
@@ -12662,12 +12838,12 @@
           "scale": 10
         },
         "rating_first": 28.623188,
-        "rating_second": 51.086957,
+        "rating_second": 50.905797,
         "venue": 0,
-        "margin": -7.258,
-        "probability": 0.326117,
+        "margin": -7.199,
+        "probability": 0.327415,
         "confidence": "moderate",
-        "rating_points": -7.258,
+        "rating_points": -7.199,
         "venue_points": 0.0,
         "baselines": {
           "home": {
@@ -12679,10 +12855,10 @@
             "probability": 0.4527925420748806
           }
         },
-        "generated_at": "2026-12-17T01:08:57.673049+00:00",
-        "revision": "a2185027587cd3ef"
+        "generated_at": "2026-12-18T01:07:38.182167+00:00",
+        "revision": "2bd33ae470d40c70"
       },
-      "revisions": 12,
+      "revisions": 13,
       "is_preview": false,
       "history": [
         {
@@ -12779,6 +12955,14 @@
           "id": "a2185027587cd3ef",
           "margin": -7.258,
           "probability": 0.326117,
+          "selected": false
+        },
+        {
+          "at": "2026-12-18T01:07:38.182167+00:00",
+          "model": "prediction-v1-60f1a0bd9ed4935a",
+          "id": "2bd33ae470d40c70",
+          "margin": -7.199,
+          "probability": 0.327415,
           "selected": true
         }
       ]
@@ -12797,7 +12981,7 @@
         "first": "12",
         "second": "150",
         "kickoff": "2026-12-28T22:00:00+00:00",
-        "input_cutoff": "2026-12-17T00:00:00+00:00",
+        "input_cutoff": "2026-12-18T00:00:00+00:00",
         "model": "prediction-v1-60f1a0bd9ed4935a",
         "power_model": "v1-d3da59079def",
         "parameters": {
@@ -12805,13 +12989,13 @@
           "home_points": 3.45557173,
           "scale": 10
         },
-        "rating_first": 71.82971,
-        "rating_second": 65.072464,
+        "rating_first": 71.648551,
+        "rating_second": 64.855072,
         "venue": 0,
-        "margin": 2.183,
-        "probability": 0.554359,
+        "margin": 2.195,
+        "probability": 0.554656,
         "confidence": "low",
-        "rating_points": 2.183,
+        "rating_points": 2.195,
         "venue_points": 0.0,
         "baselines": {
           "home": {
@@ -12823,10 +13007,10 @@
             "probability": 0.5453297388885201
           }
         },
-        "generated_at": "2026-12-17T01:08:57.663941+00:00",
-        "revision": "95c5070661b61f32"
+        "generated_at": "2026-12-18T01:07:38.173615+00:00",
+        "revision": "44ea17247158b46e"
       },
-      "revisions": 12,
+      "revisions": 13,
       "is_preview": false,
       "history": [
         {
@@ -12923,6 +13107,14 @@
           "id": "95c5070661b61f32",
           "margin": 2.183,
           "probability": 0.554359,
+          "selected": false
+        },
+        {
+          "at": "2026-12-18T01:07:38.173615+00:00",
+          "model": "prediction-v1-60f1a0bd9ed4935a",
+          "id": "44ea17247158b46e",
+          "margin": 2.195,
+          "probability": 0.554656,
           "selected": true
         }
       ]
@@ -12941,7 +13133,7 @@
         "first": "151",
         "second": "2579",
         "kickoff": "2026-12-29T19:00:00+00:00",
-        "input_cutoff": "2026-12-17T00:00:00+00:00",
+        "input_cutoff": "2026-12-18T00:00:00+00:00",
         "model": "prediction-v1-60f1a0bd9ed4935a",
         "power_model": "v1-d3da59079def",
         "parameters": {
@@ -12949,13 +13141,13 @@
           "home_points": 3.45557173,
           "scale": 10
         },
-        "rating_first": 32.355072,
-        "rating_second": 57.5,
+        "rating_first": 32.572464,
+        "rating_second": 57.065217,
         "venue": 0,
-        "margin": -8.124,
-        "probability": 0.307379,
+        "margin": -7.913,
+        "probability": 0.31189,
         "confidence": "moderate",
-        "rating_points": -8.124,
+        "rating_points": -7.913,
         "venue_points": 0.0,
         "baselines": {
           "home": {
@@ -12967,10 +13159,10 @@
             "probability": 0.4462314413902582
           }
         },
-        "generated_at": "2026-12-17T01:08:57.665574+00:00",
-        "revision": "4ff055af05e7b809"
+        "generated_at": "2026-12-18T01:07:38.175244+00:00",
+        "revision": "609bd9c23baeb01e"
       },
-      "revisions": 12,
+      "revisions": 13,
       "is_preview": false,
       "history": [
         {
@@ -13067,6 +13259,14 @@
           "id": "4ff055af05e7b809",
           "margin": -8.124,
           "probability": 0.307379,
+          "selected": false
+        },
+        {
+          "at": "2026-12-18T01:07:38.175244+00:00",
+          "model": "prediction-v1-60f1a0bd9ed4935a",
+          "id": "609bd9c23baeb01e",
+          "margin": -7.913,
+          "probability": 0.31189,
           "selected": true
         }
       ]
@@ -13085,7 +13285,7 @@
         "first": "197",
         "second": "228",
         "kickoff": "2026-12-29T22:30:00+00:00",
-        "input_cutoff": "2026-12-17T00:00:00+00:00",
+        "input_cutoff": "2026-12-18T00:00:00+00:00",
         "model": "prediction-v1-60f1a0bd9ed4935a",
         "power_model": "v1-d3da59079def",
         "parameters": {
@@ -13093,8 +13293,8 @@
           "home_points": 3.45557173,
           "scale": 10
         },
-        "rating_first": 59.456522,
-        "rating_second": 48.84058,
+        "rating_first": 59.42029,
+        "rating_second": 48.804348,
         "venue": 0,
         "margin": 3.43,
         "probability": 0.584919,
@@ -13111,10 +13311,10 @@
             "probability": 0.5844113350707079
           }
         },
-        "generated_at": "2026-12-17T01:08:57.667288+00:00",
-        "revision": "3a9d389bb3dd1217"
+        "generated_at": "2026-12-18T01:07:38.176844+00:00",
+        "revision": "c93c9b228b4178bd"
       },
-      "revisions": 12,
+      "revisions": 13,
       "is_preview": false,
       "history": [
         {
@@ -13211,6 +13411,14 @@
           "id": "3a9d389bb3dd1217",
           "margin": 3.43,
           "probability": 0.584919,
+          "selected": false
+        },
+        {
+          "at": "2026-12-18T01:07:38.176844+00:00",
+          "model": "prediction-v1-60f1a0bd9ed4935a",
+          "id": "c93c9b228b4178bd",
+          "margin": 3.43,
+          "probability": 0.584919,
           "selected": true
         }
       ]
@@ -13229,7 +13437,7 @@
         "first": "248",
         "second": "2483",
         "kickoff": "2026-12-30T02:00:00+00:00",
-        "input_cutoff": "2026-12-17T00:00:00+00:00",
+        "input_cutoff": "2026-12-18T00:00:00+00:00",
         "model": "prediction-v1-60f1a0bd9ed4935a",
         "power_model": "v1-d3da59079def",
         "parameters": {
@@ -13238,12 +13446,12 @@
           "scale": 10
         },
         "rating_first": 81.231884,
-        "rating_second": 81.449275,
+        "rating_second": 81.521739,
         "venue": 0,
-        "margin": -0.07,
-        "probability": 0.49825,
+        "margin": -0.094,
+        "probability": 0.49765,
         "confidence": "low",
-        "rating_points": -0.07,
+        "rating_points": -0.094,
         "venue_points": 0.0,
         "baselines": {
           "home": {
@@ -13255,10 +13463,10 @@
             "probability": 0.47350967597542365
           }
         },
-        "generated_at": "2026-12-17T01:08:57.671687+00:00",
-        "revision": "82c86def02e03e2d"
+        "generated_at": "2026-12-18T01:07:38.180891+00:00",
+        "revision": "175bf934ffcde55f"
       },
-      "revisions": 12,
+      "revisions": 13,
       "is_preview": false,
       "history": [
         {
@@ -13355,6 +13563,14 @@
           "id": "82c86def02e03e2d",
           "margin": -0.07,
           "probability": 0.49825,
+          "selected": false
+        },
+        {
+          "at": "2026-12-18T01:07:38.180891+00:00",
+          "model": "prediction-v1-60f1a0bd9ed4935a",
+          "id": "175bf934ffcde55f",
+          "margin": -0.094,
+          "probability": 0.49765,
           "selected": true
         }
       ]
@@ -13373,7 +13589,7 @@
         "first": "2",
         "second": "97",
         "kickoff": "2026-12-30T16:30:00+00:00",
-        "input_cutoff": "2026-12-17T00:00:00+00:00",
+        "input_cutoff": "2026-12-18T00:00:00+00:00",
         "model": "prediction-v1-60f1a0bd9ed4935a",
         "power_model": "v1-d3da59079def",
         "parameters": {
@@ -13381,13 +13597,13 @@
           "home_points": 3.45557173,
           "scale": 10
         },
-        "rating_first": 70.398551,
-        "rating_second": 72.844203,
+        "rating_first": 70.471014,
+        "rating_second": 72.952899,
         "venue": 0,
-        "margin": -0.79,
-        "probability": 0.48026,
+        "margin": -0.802,
+        "probability": 0.479961,
         "confidence": "low",
-        "rating_points": -0.79,
+        "rating_points": -0.802,
         "venue_points": 0.0,
         "baselines": {
           "home": {
@@ -13399,10 +13615,10 @@
             "probability": 0.4082481628507068
           }
         },
-        "generated_at": "2026-12-17T01:08:57.667561+00:00",
-        "revision": "14795566220f896d"
+        "generated_at": "2026-12-18T01:07:38.177105+00:00",
+        "revision": "45cdac95bce40ff2"
       },
-      "revisions": 12,
+      "revisions": 13,
       "is_preview": false,
       "history": [
         {
@@ -13499,6 +13715,14 @@
           "id": "14795566220f896d",
           "margin": -0.79,
           "probability": 0.48026,
+          "selected": false
+        },
+        {
+          "at": "2026-12-18T01:07:38.177105+00:00",
+          "model": "prediction-v1-60f1a0bd9ed4935a",
+          "id": "45cdac95bce40ff2",
+          "margin": -0.802,
+          "probability": 0.479961,
           "selected": true
         }
       ]
@@ -13517,7 +13741,7 @@
         "first": "213",
         "second": "96",
         "kickoff": "2026-12-30T20:00:00+00:00",
-        "input_cutoff": "2026-12-17T00:00:00+00:00",
+        "input_cutoff": "2026-12-18T00:00:00+00:00",
         "model": "prediction-v1-60f1a0bd9ed4935a",
         "power_model": "v1-d3da59079def",
         "parameters": {
@@ -13525,13 +13749,13 @@
           "home_points": 3.45557173,
           "scale": 10
         },
-        "rating_first": 60.362319,
-        "rating_second": 61.847826,
+        "rating_first": 59.275362,
+        "rating_second": 61.92029,
         "venue": 0,
-        "margin": -0.48,
-        "probability": 0.488002,
+        "margin": -0.855,
+        "probability": 0.478638,
         "confidence": "low",
-        "rating_points": -0.48,
+        "rating_points": -0.855,
         "venue_points": 0.0,
         "baselines": {
           "home": {
@@ -13543,10 +13767,10 @@
             "probability": 0.6094678153534148
           }
         },
-        "generated_at": "2026-12-17T01:08:57.669516+00:00",
-        "revision": "81d42f320cca7ffe"
+        "generated_at": "2026-12-18T01:07:38.178912+00:00",
+        "revision": "dd321def5225434d"
       },
-      "revisions": 12,
+      "revisions": 13,
       "is_preview": false,
       "history": [
         {
@@ -13643,6 +13867,14 @@
           "id": "81d42f320cca7ffe",
           "margin": -0.48,
           "probability": 0.488002,
+          "selected": false
+        },
+        {
+          "at": "2026-12-18T01:07:38.178912+00:00",
+          "model": "prediction-v1-60f1a0bd9ed4935a",
+          "id": "dd321def5225434d",
+          "margin": -0.855,
+          "probability": 0.478638,
           "selected": true
         }
       ]
@@ -13661,7 +13893,7 @@
         "first": "158",
         "second": "57",
         "kickoff": "2026-12-31T17:00:00+00:00",
-        "input_cutoff": "2026-12-17T00:00:00+00:00",
+        "input_cutoff": "2026-12-18T00:00:00+00:00",
         "model": "prediction-v1-60f1a0bd9ed4935a",
         "power_model": "v1-d3da59079def",
         "parameters": {
@@ -13669,13 +13901,13 @@
           "home_points": 3.45557173,
           "scale": 10
         },
-        "rating_first": 71.73913,
-        "rating_second": 73.985507,
+        "rating_first": 71.521739,
+        "rating_second": 74.057971,
         "venue": 0,
-        "margin": -0.726,
-        "probability": 0.481858,
+        "margin": -0.819,
+        "probability": 0.479536,
         "confidence": "low",
-        "rating_points": -0.726,
+        "rating_points": -0.819,
         "venue_points": 0.0,
         "baselines": {
           "home": {
@@ -13687,10 +13919,10 @@
             "probability": 0.5761084260208261
           }
         },
-        "generated_at": "2026-12-17T01:08:57.666144+00:00",
-        "revision": "7c6e5f5596fbc941"
+        "generated_at": "2026-12-18T01:07:38.175790+00:00",
+        "revision": "d92bab837ddadac6"
       },
-      "revisions": 12,
+      "revisions": 13,
       "is_preview": false,
       "history": [
         {
@@ -13787,6 +14019,14 @@
           "id": "7c6e5f5596fbc941",
           "margin": -0.726,
           "probability": 0.481858,
+          "selected": false
+        },
+        {
+          "at": "2026-12-18T01:07:38.175790+00:00",
+          "model": "prediction-v1-60f1a0bd9ed4935a",
+          "id": "d92bab837ddadac6",
+          "margin": -0.819,
+          "probability": 0.479536,
           "selected": true
         }
       ]
@@ -13805,7 +14045,7 @@
         "first": "2567",
         "second": "26",
         "kickoff": "2026-12-31T19:00:00+00:00",
-        "input_cutoff": "2026-12-17T00:00:00+00:00",
+        "input_cutoff": "2026-12-18T00:00:00+00:00",
         "model": "prediction-v1-60f1a0bd9ed4935a",
         "power_model": "v1-d3da59079def",
         "parameters": {
@@ -13813,13 +14053,13 @@
           "home_points": 3.45557173,
           "scale": 10
         },
-        "rating_first": 58.695652,
-        "rating_second": 70.688406,
+        "rating_first": 59.021739,
+        "rating_second": 70.471014,
         "venue": 0,
-        "margin": -3.875,
-        "probability": 0.404319,
+        "margin": -3.699,
+        "probability": 0.408565,
         "confidence": "low",
-        "rating_points": -3.875,
+        "rating_points": -3.699,
         "venue_points": 0.0,
         "baselines": {
           "home": {
@@ -13831,10 +14071,10 @@
             "probability": 0.4081777738237989
           }
         },
-        "generated_at": "2026-12-17T01:08:57.672523+00:00",
-        "revision": "1af52dc23b693c72"
+        "generated_at": "2026-12-18T01:07:38.181656+00:00",
+        "revision": "233b394931974f50"
       },
-      "revisions": 12,
+      "revisions": 13,
       "is_preview": false,
       "history": [
         {
@@ -13931,6 +14171,14 @@
           "id": "1af52dc23b693c72",
           "margin": -3.875,
           "probability": 0.404319,
+          "selected": false
+        },
+        {
+          "at": "2026-12-18T01:07:38.181656+00:00",
+          "model": "prediction-v1-60f1a0bd9ed4935a",
+          "id": "233b394931974f50",
+          "margin": -3.699,
+          "probability": 0.408565,
           "selected": true
         }
       ]
@@ -13949,7 +14197,7 @@
         "first": "145",
         "second": "30",
         "kickoff": "2026-12-31T20:45:00+00:00",
-        "input_cutoff": "2026-12-17T00:00:00+00:00",
+        "input_cutoff": "2026-12-18T00:00:00+00:00",
         "model": "prediction-v1-60f1a0bd9ed4935a",
         "power_model": "v1-d3da59079def",
         "parameters": {
@@ -13957,13 +14205,13 @@
           "home_points": 3.45557173,
           "scale": 10
         },
-        "rating_first": 77.572464,
+        "rating_first": 77.644928,
         "rating_second": 87.862319,
         "venue": 0,
-        "margin": -3.325,
-        "probability": 0.417632,
+        "margin": -3.301,
+        "probability": 0.418216,
         "confidence": "low",
-        "rating_points": -3.325,
+        "rating_points": -3.301,
         "venue_points": 0.0,
         "baselines": {
           "home": {
@@ -13975,10 +14223,10 @@
             "probability": 0.48777074754466765
           }
         },
-        "generated_at": "2026-12-17T01:08:57.665244+00:00",
-        "revision": "9a606c56094ed041"
+        "generated_at": "2026-12-18T01:07:38.174971+00:00",
+        "revision": "a60f7470fdcab24c"
       },
-      "revisions": 12,
+      "revisions": 13,
       "is_preview": false,
       "history": [
         {
@@ -14075,6 +14323,14 @@
           "id": "9a606c56094ed041",
           "margin": -3.325,
           "probability": 0.417632,
+          "selected": false
+        },
+        {
+          "at": "2026-12-18T01:07:38.174971+00:00",
+          "model": "prediction-v1-60f1a0bd9ed4935a",
+          "id": "a60f7470fdcab24c",
+          "margin": -3.301,
+          "probability": 0.418216,
           "selected": true
         }
       ]
@@ -14093,7 +14349,7 @@
         "first": "142",
         "second": "239",
         "kickoff": "2027-01-01T00:30:00+00:00",
-        "input_cutoff": "2026-12-17T00:00:00+00:00",
+        "input_cutoff": "2026-12-18T00:00:00+00:00",
         "model": "prediction-v1-60f1a0bd9ed4935a",
         "power_model": "v1-d3da59079def",
         "parameters": {
@@ -14102,12 +14358,12 @@
           "scale": 10
         },
         "rating_first": 56.304348,
-        "rating_second": 62.789855,
+        "rating_second": 62.572464,
         "venue": 0,
-        "margin": -2.095,
-        "probability": 0.447816,
+        "margin": -2.025,
+        "probability": 0.449547,
         "confidence": "low",
-        "rating_points": -2.095,
+        "rating_points": -2.025,
         "venue_points": 0.0,
         "baselines": {
           "home": {
@@ -14119,10 +14375,10 @@
             "probability": 0.47728836673936087
           }
         },
-        "generated_at": "2026-12-17T01:08:57.664920+00:00",
-        "revision": "47a2490bcef2204b"
+        "generated_at": "2026-12-18T01:07:38.174648+00:00",
+        "revision": "b213d50729b9442b"
       },
-      "revisions": 12,
+      "revisions": 13,
       "is_preview": false,
       "history": [
         {
@@ -14219,6 +14475,14 @@
           "id": "47a2490bcef2204b",
           "margin": -2.095,
           "probability": 0.447816,
+          "selected": false
+        },
+        {
+          "at": "2026-12-18T01:07:38.174648+00:00",
+          "model": "prediction-v1-60f1a0bd9ed4935a",
+          "id": "b213d50729b9442b",
+          "margin": -2.025,
+          "probability": 0.449547,
           "selected": true
         }
       ]
@@ -14237,7 +14501,7 @@
         "first": "201",
         "second": "275",
         "kickoff": "2027-01-02T17:00:00+00:00",
-        "input_cutoff": "2026-12-17T00:00:00+00:00",
+        "input_cutoff": "2026-12-18T00:00:00+00:00",
         "model": "prediction-v1-60f1a0bd9ed4935a",
         "power_model": "v1-d3da59079def",
         "parameters": {
@@ -14245,13 +14509,13 @@
           "home_points": 3.45557173,
           "scale": 10
         },
-        "rating_first": 82.173913,
-        "rating_second": 73.550725,
+        "rating_first": 81.956522,
+        "rating_second": 73.623188,
         "venue": 0,
-        "margin": 2.786,
-        "probability": 0.569203,
+        "margin": 2.692,
+        "probability": 0.566896,
         "confidence": "low",
-        "rating_points": 2.786,
+        "rating_points": 2.692,
         "venue_points": 0.0,
         "baselines": {
           "home": {
@@ -14263,10 +14527,10 @@
             "probability": 0.4567842344572103
           }
         },
-        "generated_at": "2026-12-17T01:08:57.668116+00:00",
-        "revision": "596422800819ab3f"
+        "generated_at": "2026-12-18T01:07:38.177613+00:00",
+        "revision": "543bf79c4ec76203"
       },
-      "revisions": 12,
+      "revisions": 13,
       "is_preview": false,
       "history": [
         {
@@ -14363,6 +14627,14 @@
           "id": "596422800819ab3f",
           "margin": 2.786,
           "probability": 0.569203,
+          "selected": false
+        },
+        {
+          "at": "2026-12-18T01:07:38.177613+00:00",
+          "model": "prediction-v1-60f1a0bd9ed4935a",
+          "id": "543bf79c4ec76203",
+          "margin": 2.692,
+          "probability": 0.566896,
           "selected": true
         }
       ]
@@ -14381,7 +14653,7 @@
         "first": "2348",
         "second": "235",
         "kickoff": "2027-01-02T20:30:00+00:00",
-        "input_cutoff": "2026-12-17T00:00:00+00:00",
+        "input_cutoff": "2026-12-18T00:00:00+00:00",
         "model": "prediction-v1-60f1a0bd9ed4935a",
         "power_model": "v1-d3da59079def",
         "parameters": {
@@ -14390,12 +14662,12 @@
           "scale": 10
         },
         "rating_first": 53.65942,
-        "rating_second": 61.666667,
+        "rating_second": 61.956522,
         "venue": 0,
-        "margin": -2.587,
-        "probability": 0.435683,
+        "margin": -2.681,
+        "probability": 0.433374,
         "confidence": "low",
-        "rating_points": -2.587,
+        "rating_points": -2.681,
         "venue_points": 0.0,
         "baselines": {
           "home": {
@@ -14407,10 +14679,10 @@
             "probability": 0.4519323663793427
           }
         },
-        "generated_at": "2026-12-17T01:08:57.671101+00:00",
-        "revision": "6ce82799fe9dc0fa"
+        "generated_at": "2026-12-18T01:07:38.180370+00:00",
+        "revision": "a9ab0e65d7fb709c"
       },
-      "revisions": 12,
+      "revisions": 13,
       "is_preview": false,
       "history": [
         {
@@ -14507,6 +14779,14 @@
           "id": "6ce82799fe9dc0fa",
           "margin": -2.587,
           "probability": 0.435683,
+          "selected": false
+        },
+        {
+          "at": "2026-12-18T01:07:38.180370+00:00",
+          "model": "prediction-v1-60f1a0bd9ed4935a",
+          "id": "a9ab0e65d7fb709c",
+          "margin": -2.681,
+          "probability": 0.433374,
           "selected": true
         }
       ]
@@ -14525,7 +14805,7 @@
         "first": "195",
         "second": "2449",
         "kickoff": "2027-01-02T21:30:00+00:00",
-        "input_cutoff": "2026-12-17T00:00:00+00:00",
+        "input_cutoff": "2026-12-18T00:00:00+00:00",
         "model": "prediction-v1-60f1a0bd9ed4935a",
         "power_model": "v1-d3da59079def",
         "parameters": {
@@ -14533,13 +14813,13 @@
           "home_points": 3.45557173,
           "scale": 10
         },
-        "rating_first": 44.311594,
-        "rating_second": 65.905797,
+        "rating_first": 44.384058,
+        "rating_second": 66.123188,
         "venue": 0,
-        "margin": -6.977,
-        "probability": 0.332322,
+        "margin": -7.024,
+        "probability": 0.33128,
         "confidence": "moderate",
-        "rating_points": -6.977,
+        "rating_points": -7.024,
         "venue_points": 0.0,
         "baselines": {
           "home": {
@@ -14551,10 +14831,10 @@
             "probability": 0.41881215517611553
           }
         },
-        "generated_at": "2026-12-17T01:08:57.667007+00:00",
-        "revision": "e76484aaa8552d13"
+        "generated_at": "2026-12-18T01:07:38.176576+00:00",
+        "revision": "64c4ae25979d8f6e"
       },
-      "revisions": 12,
+      "revisions": 13,
       "is_preview": false,
       "history": [
         {
@@ -14651,6 +14931,14 @@
           "id": "e76484aaa8552d13",
           "margin": -6.977,
           "probability": 0.332322,
+          "selected": false
+        },
+        {
+          "at": "2026-12-18T01:07:38.176576+00:00",
+          "model": "prediction-v1-60f1a0bd9ed4935a",
+          "id": "64c4ae25979d8f6e",
+          "margin": -7.024,
+          "probability": 0.33128,
           "selected": true
         }
       ]
@@ -14669,7 +14957,7 @@
         "first": "66",
         "second": "99",
         "kickoff": "2027-01-03T00:30:00+00:00",
-        "input_cutoff": "2026-12-17T00:00:00+00:00",
+        "input_cutoff": "2026-12-18T00:00:00+00:00",
         "model": "prediction-v1-60f1a0bd9ed4935a",
         "power_model": "v1-d3da59079def",
         "parameters": {
@@ -14695,10 +14983,10 @@
             "probability": 0.37398666873187675
           }
         },
-        "generated_at": "2026-12-17T01:08:57.674664+00:00",
-        "revision": "309a06271f8da285"
+        "generated_at": "2026-12-18T01:07:38.183670+00:00",
+        "revision": "cd2917740f047d9c"
       },
-      "revisions": 12,
+      "revisions": 13,
       "is_preview": false,
       "history": [
         {
@@ -14793,6 +15081,14 @@
           "at": "2026-12-17T01:08:57.674664+00:00",
           "model": "prediction-v1-60f1a0bd9ed4935a",
           "id": "309a06271f8da285",
+          "margin": -6.953,
+          "probability": 0.332855,
+          "selected": false
+        },
+        {
+          "at": "2026-12-18T01:07:38.183670+00:00",
+          "model": "prediction-v1-60f1a0bd9ed4935a",
+          "id": "cd2917740f047d9c",
           "margin": -6.953,
           "probability": 0.332855,
           "selected": true
