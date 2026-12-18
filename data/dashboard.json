@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T03:50:23+00:00",
+  "updated_at": "2026-12-18T18:56:30+00:00",
   "status": "ok",
   "season": 2026,
   "week": 1,
@@ -1348,14 +1348,14 @@
       "date": "2026-12-18T16:00Z",
       "week": 1,
       "time_tbd": false,
-      "status": "12/18 - 11:00 AM EST",
-      "scheduled": true,
+      "status": "12:14 - 4th",
+      "scheduled": false,
       "away_id": "41",
       "home_id": "2226",
       "away": "UConn Huskies",
       "home": "Florida Atlantic Owls",
-      "away_score": null,
-      "home_score": null
+      "away_score": "35",
+      "home_score": "7"
     },
     {
       "id": "401874406",
