@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T06:57:49+00:00",
+  "updated_at": "2026-12-19T18:49:09+00:00",
   "status": "ok",
   "season": 2026,
   "week": 1,
@@ -1390,14 +1390,14 @@
       "date": "2026-12-19T17:00Z",
       "week": 1,
       "time_tbd": false,
-      "status": "12/19 - 12:00 PM EST",
-      "scheduled": true,
+      "status": "Halftime",
+      "scheduled": false,
       "away_id": "2294",
       "home_id": "2633",
       "away": "Iowa Hawkeyes",
       "home": "Tennessee Volunteers",
-      "away_score": null,
-      "home_score": null
+      "away_score": "16",
+      "home_score": "7"
     },
     {
       "id": "401874297",
