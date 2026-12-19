@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T03:50:00+00:00",
+  "updated_at": "2026-12-19T06:57:49+00:00",
   "status": "ok",
   "season": 2026,
   "week": 1,
@@ -152,7 +152,7 @@
       "name": "BYU Cougars",
       "abbreviation": "BYU",
       "conference": "Big 12 Conference",
-      "record": "10-2",
+      "record": "11-2",
       "rank": 10,
       "url": "https://www.espn.com/college-football/team/_/id/252/byu-cougars"
     },
@@ -431,7 +431,7 @@
       "name": "Indiana Hoosiers",
       "abbreviation": "IU",
       "conference": "Big Ten Conference",
-      "record": "11-2",
+      "record": "11-3",
       "rank": 8,
       "url": "https://www.espn.com/college-football/team/_/id/84/indiana-hoosiers"
     },
@@ -1376,7 +1376,7 @@
       "date": "2026-12-19T01:00Z",
       "week": 1,
       "time_tbd": false,
-      "status": "10:53 - 4th",
+      "status": "Final",
       "scheduled": false,
       "away_id": "84",
       "home_id": "252",
@@ -1840,9 +1840,9 @@
       "time_tbd": false,
       "status": "1/1 - 4:00 PM EST",
       "scheduled": true,
-      "away_id": "-2",
+      "away_id": "252",
       "home_id": "61",
-      "away": "TBD",
+      "away": "BYU Cougars",
       "home": "Georgia Bulldogs",
       "away_score": null,
       "home_score": null
