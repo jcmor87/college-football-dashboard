@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T01:05:45+00:00",
+  "updated_at": "2026-12-19T03:50:00+00:00",
   "status": "ok",
   "season": 2026,
   "week": 1,
@@ -1376,14 +1376,14 @@
       "date": "2026-12-19T01:00Z",
       "week": 1,
       "time_tbd": false,
-      "status": "12/18 - 8:00 PM EST",
-      "scheduled": true,
+      "status": "10:53 - 4th",
+      "scheduled": false,
       "away_id": "84",
       "home_id": "252",
       "away": "Indiana Hoosiers",
       "home": "BYU Cougars",
-      "away_score": null,
-      "home_score": null
+      "away_score": "21",
+      "home_score": "31"
     },
     {
       "id": "401874296",
