@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T21:44:15+00:00",
+  "updated_at": "2026-12-19T01:05:45+00:00",
   "status": "ok",
   "season": 2026,
   "week": 1,
@@ -80,7 +80,7 @@
       "name": "Alabama Crimson Tide",
       "abbreviation": "ALA",
       "conference": "Southeastern Conference",
-      "record": "9-3",
+      "record": "10-3",
       "rank": 13,
       "url": "https://www.espn.com/college-football/team/_/id/333/alabama-crimson-tide"
     },
@@ -242,7 +242,7 @@
       "name": "Cincinnati Bearcats",
       "abbreviation": "CIN",
       "conference": "Big 12 Conference",
-      "record": "6-6",
+      "record": "6-7",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/2132/cincinnati-bearcats"
     },
@@ -1362,14 +1362,14 @@
       "date": "2026-12-18T19:30Z",
       "week": 1,
       "time_tbd": false,
-      "status": "9:46 - 3rd",
+      "status": "Final",
       "scheduled": false,
       "away_id": "2132",
       "home_id": "333",
       "away": "Cincinnati Bearcats",
       "home": "Alabama Crimson Tide",
-      "away_score": "3",
-      "home_score": "13"
+      "away_score": "27",
+      "home_score": "37"
     },
     {
       "id": "401874295",
