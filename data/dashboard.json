@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T18:49:09+00:00",
+  "updated_at": "2026-12-19T21:40:22+00:00",
   "status": "ok",
   "season": 2026,
   "week": 1,
@@ -440,7 +440,7 @@
       "name": "Iowa Hawkeyes",
       "abbreviation": "IOWA",
       "conference": "Big Ten Conference",
-      "record": "10-2",
+      "record": "11-2",
       "rank": 11,
       "url": "https://www.espn.com/college-football/team/_/id/2294/iowa-hawkeyes"
     },
@@ -1025,7 +1025,7 @@
       "name": "Tennessee Volunteers",
       "abbreviation": "TENN",
       "conference": "Southeastern Conference",
-      "record": "10-2",
+      "record": "10-3",
       "rank": 7,
       "url": "https://www.espn.com/college-football/team/_/id/2633/tennessee-volunteers"
     },
@@ -1390,28 +1390,28 @@
       "date": "2026-12-19T17:00Z",
       "week": 1,
       "time_tbd": false,
-      "status": "Halftime",
+      "status": "Final",
       "scheduled": false,
       "away_id": "2294",
       "home_id": "2633",
       "away": "Iowa Hawkeyes",
       "home": "Tennessee Volunteers",
-      "away_score": "16",
-      "home_score": "7"
+      "away_score": "25",
+      "home_score": "24"
     },
     {
       "id": "401874297",
       "date": "2026-12-19T20:30Z",
       "week": 1,
       "time_tbd": false,
-      "status": "12/19 - 3:30 PM EST",
-      "scheduled": true,
+      "status": "10:06 - 2nd",
+      "scheduled": false,
       "away_id": "68",
       "home_id": "251",
       "away": "Boise State Broncos",
       "home": "Texas Longhorns",
-      "away_score": null,
-      "home_score": null
+      "away_score": "0",
+      "home_score": "14"
     },
     {
       "id": "401874298",
@@ -1826,9 +1826,9 @@
       "time_tbd": false,
       "status": "1/1 - 12:00 PM EST",
       "scheduled": true,
-      "away_id": "-2",
+      "away_id": "2294",
       "home_id": "87",
-      "away": "TBD",
+      "away": "Iowa Hawkeyes",
       "home": "Notre Dame Fighting Irish",
       "away_score": null,
       "home_score": null
