@@ -1,8 +1,14 @@
 {
-  "last_success_at": "2026-12-20T15:15:59.615111+00:00",
+  "last_success_at": "2026-12-20T19:22:37.446403+00:00",
   "status": "current",
   "failed_sources": [],
   "articles": [
+    {
+      "title": "A Nice Matchup in Dallas",
+      "url": "https://ndnation.com/a-nice-matchup-in-dallas/",
+      "source": "NDNation",
+      "published_at": "2026-12-20T15:43:16+00:00"
+    },
     {
       "title": "Notre Dame vs. Iowa: Cotton Bowl preview, odds as Hawkeyes advance to face Fighting Irish in CFP quarterfinals",
       "url": "https://www.cbssports.com/college-football/news/notre-dame-iowa-cotton-bowl-2027-preview-odds-college-football-playoff/",
@@ -116,12 +122,6 @@
       "url": "https://ndnation.com/irish-earn-third-seed/",
       "source": "NDNation",
       "published_at": "2026-12-06T20:39:12+00:00"
-    },
-    {
-      "title": "Irish Secure No. 3 Seed in College Football Playoff",
-      "url": "https://fightingirish.com/news/2026/12/06/irish-secure-no-3-seed-in-college-football-playoff",
-      "source": "Notre Dame Athletics",
-      "published_at": "2026-12-06T17:14:44+00:00"
     }
   ]
 }
