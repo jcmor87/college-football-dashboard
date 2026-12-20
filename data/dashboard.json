@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T03:49:50+00:00",
+  "updated_at": "2026-12-20T06:59:30+00:00",
   "status": "ok",
   "season": 2026,
   "week": 1,
@@ -611,7 +611,7 @@
       "name": "Miami Hurricanes",
       "abbreviation": "MIA",
       "conference": "Atlantic Coast Conference",
-      "record": "11-2",
+      "record": "12-2",
       "rank": 6,
       "url": "https://www.espn.com/college-football/team/_/id/2390/miami-hurricanes"
     },
@@ -1061,7 +1061,7 @@
       "name": "Texas Tech Red Raiders",
       "abbreviation": "TTU",
       "conference": "Big 12 Conference",
-      "record": "11-2",
+      "record": "11-3",
       "rank": 9,
       "url": "https://www.espn.com/college-football/team/_/id/2641/texas-tech-red-raiders"
     },
@@ -1418,14 +1418,14 @@
       "date": "2026-12-20T00:30Z",
       "week": 1,
       "time_tbd": false,
-      "status": "8:35 - 4th",
+      "status": "Final/2OT",
       "scheduled": false,
       "away_id": "2641",
       "home_id": "2390",
       "away": "Texas Tech Red Raiders",
       "home": "Miami Hurricanes",
-      "away_score": "17",
-      "home_score": "14"
+      "away_score": "33",
+      "home_score": "35"
     },
     {
       "id": "401874407",
@@ -1756,9 +1756,9 @@
       "time_tbd": false,
       "status": "12/30 - 7:30 PM EST",
       "scheduled": true,
-      "away_id": "-2",
+      "away_id": "2390",
       "home_id": "254",
-      "away": "TBD",
+      "away": "Miami Hurricanes",
       "home": "Utah Utes",
       "away_score": null,
       "home_score": null
