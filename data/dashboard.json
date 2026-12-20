@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T21:40:22+00:00",
+  "updated_at": "2026-12-20T01:03:56+00:00",
   "status": "ok",
   "season": 2026,
   "week": 1,
@@ -179,7 +179,7 @@
       "name": "Boise State Broncos",
       "abbreviation": "BOIS",
       "conference": "Pac-12 Conference",
-      "record": "11-2",
+      "record": "11-3",
       "rank": 21,
       "url": "https://www.espn.com/college-football/team/_/id/68/boise-state-broncos"
     },
@@ -1043,7 +1043,7 @@
       "name": "Texas Longhorns",
       "abbreviation": "TEX",
       "conference": "Southeastern Conference",
-      "record": "10-3",
+      "record": "11-3",
       "rank": 5,
       "url": "https://www.espn.com/college-football/team/_/id/251/texas-longhorns"
     },
@@ -1404,28 +1404,28 @@
       "date": "2026-12-19T20:30Z",
       "week": 1,
       "time_tbd": false,
-      "status": "10:06 - 2nd",
+      "status": "Final",
       "scheduled": false,
       "away_id": "68",
       "home_id": "251",
       "away": "Boise State Broncos",
       "home": "Texas Longhorns",
-      "away_score": "0",
-      "home_score": "14"
+      "away_score": "18",
+      "home_score": "44"
     },
     {
       "id": "401874298",
       "date": "2026-12-20T00:30Z",
       "week": 1,
       "time_tbd": false,
-      "status": "12/19 - 7:30 PM EST",
-      "scheduled": true,
+      "status": "6:59 - 1st",
+      "scheduled": false,
       "away_id": "2641",
       "home_id": "2390",
       "away": "Texas Tech Red Raiders",
       "home": "Miami Hurricanes",
-      "away_score": null,
-      "home_score": null
+      "away_score": "0",
+      "home_score": "0"
     },
     {
       "id": "401874407",
@@ -1854,9 +1854,9 @@
       "time_tbd": false,
       "status": "1/1 - 8:00 PM EST",
       "scheduled": true,
-      "away_id": "-2",
+      "away_id": "251",
       "home_id": "154",
-      "away": "TBD",
+      "away": "Texas Longhorns",
       "home": "Wake Forest Demon Deacons",
       "away_score": null,
       "home_score": null
