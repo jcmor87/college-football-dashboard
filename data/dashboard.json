@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T01:03:56+00:00",
+  "updated_at": "2026-12-20T03:49:50+00:00",
   "status": "ok",
   "season": 2026,
   "week": 1,
@@ -1418,14 +1418,14 @@
       "date": "2026-12-20T00:30Z",
       "week": 1,
       "time_tbd": false,
-      "status": "6:59 - 1st",
+      "status": "8:35 - 4th",
       "scheduled": false,
       "away_id": "2641",
       "home_id": "2390",
       "away": "Texas Tech Red Raiders",
       "home": "Miami Hurricanes",
-      "away_score": "0",
-      "home_score": "0"
+      "away_score": "17",
+      "home_score": "14"
     },
     {
       "id": "401874407",
