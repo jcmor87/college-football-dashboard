@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T06:59:30+00:00",
+  "updated_at": "2026-12-21T21:03:08+00:00",
   "status": "ok",
   "season": 2026,
   "week": 1,
@@ -89,7 +89,7 @@
       "name": "App State Mountaineers",
       "abbreviation": "APP",
       "conference": "Sun Belt Conference",
-      "record": "7-5",
+      "record": "8-5",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/2026/app-state-mountaineers"
     },
@@ -638,7 +638,7 @@
       "name": "Middle Tennessee Blue Raiders",
       "abbreviation": "MTSU",
       "conference": "Conference USA",
-      "record": "7-5",
+      "record": "7-6",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/2393/middle-tennessee-blue-raiders"
     },
@@ -1432,28 +1432,28 @@
       "date": "2026-12-21T16:00Z",
       "week": 1,
       "time_tbd": false,
-      "status": "12/21 - 11:00 AM EST",
-      "scheduled": true,
+      "status": "Final",
+      "scheduled": false,
       "away_id": "2026",
       "home_id": "2393",
       "away": "App State Mountaineers",
       "home": "Middle Tennessee Blue Raiders",
-      "away_score": null,
-      "home_score": null
+      "away_score": "45",
+      "home_score": "10"
     },
     {
       "id": "401874408",
       "date": "2026-12-21T19:30Z",
       "week": 1,
       "time_tbd": false,
-      "status": "12/21 - 2:30 PM EST",
-      "scheduled": true,
+      "status": "1:27 - 2nd",
+      "scheduled": false,
       "away_id": "2711",
       "home_id": "326",
       "away": "Western Michigan Broncos",
       "home": "Texas State Bobcats",
-      "away_score": null,
-      "home_score": null
+      "away_score": "7",
+      "home_score": "30"
     },
     {
       "id": "401874409",
