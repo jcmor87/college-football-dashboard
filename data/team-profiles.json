@@ -5372,11 +5372,11 @@
         "third_pct": 32.5
       },
       "strength": {
-        "pct": 54.4,
-        "covered": 11,
+        "pct": 51.2,
+        "covered": 10,
         "played": 12,
-        "wins": 74,
-        "losses": 62,
+        "wins": 63,
+        "losses": 60,
         "ties": 0
       },
       "ranked_results": {
@@ -6319,11 +6319,11 @@
         "third_pct": 52.2
       },
       "strength": {
-        "pct": 50.9,
-        "covered": 13,
+        "pct": 50.0,
+        "covered": 12,
         "played": 14,
-        "wins": 83,
-        "losses": 80,
+        "wins": 75,
+        "losses": 75,
         "ties": 0
       },
       "ranked_results": {
@@ -7183,11 +7183,11 @@
         "third_pct": 35.5
       },
       "strength": {
-        "pct": 51.5,
-        "covered": 11,
+        "pct": 48.0,
+        "covered": 10,
         "played": 12,
-        "wins": 70,
-        "losses": 66,
+        "wins": 59,
+        "losses": 64,
         "ties": 0
       },
       "ranked_results": {
@@ -7681,11 +7681,11 @@
         "third_pct": 38.3
       },
       "strength": {
-        "pct": 53.0,
-        "covered": 12,
+        "pct": 46.3,
+        "covered": 10,
         "played": 14,
-        "wins": 79,
-        "losses": 70,
+        "wins": 57,
+        "losses": 66,
         "ties": 0
       },
       "ranked_results": {
@@ -11205,10 +11205,10 @@
       },
       "strength": {
         "pct": 61.7,
-        "covered": 11,
+        "covered": 10,
         "played": 12,
-        "wins": 87,
-        "losses": 54,
+        "wins": 79,
+        "losses": 49,
         "ties": 0
       },
       "ranked_results": {
@@ -11627,7 +11627,7 @@
           "opponent_id": "193",
           "opponent": "Miami (OH) RedHawks",
           "site": "Neutral",
-          "status": "Scheduled",
+          "status": "In Progress",
           "final": false,
           "points": null,
           "allowed": null,
@@ -12983,11 +12983,11 @@
         "third_pct": 34.3
       },
       "strength": {
-        "pct": 46.7,
-        "covered": 11,
+        "pct": 42.6,
+        "covered": 10,
         "played": 12,
-        "wins": 63,
-        "losses": 72,
+        "wins": 52,
+        "losses": 70,
         "ties": 0
       },
       "ranked_results": {
@@ -15226,11 +15226,11 @@
         "third_pct": 44.0
       },
       "strength": {
-        "pct": 46.3,
-        "covered": 13,
+        "pct": 45.0,
+        "covered": 12,
         "played": 13,
-        "wins": 75,
-        "losses": 87,
+        "wins": 67,
+        "losses": 82,
         "ties": 0
       },
       "ranked_results": {
@@ -26578,11 +26578,11 @@
         "third_pct": 33.5
       },
       "strength": {
-        "pct": 43.5,
-        "covered": 10,
+        "pct": 38.7,
+        "covered": 9,
         "played": 12,
-        "wins": 54,
-        "losses": 70,
+        "wins": 43,
+        "losses": 68,
         "ties": 0
       },
       "ranked_results": {
@@ -27450,7 +27450,7 @@
           "opponent_id": "48",
           "opponent": "Delaware Blue Hens",
           "site": "Neutral",
-          "status": "Scheduled",
+          "status": "In Progress",
           "final": false,
           "points": null,
           "allowed": null,
@@ -28423,11 +28423,11 @@
         "third_pct": 41.1
       },
       "strength": {
-        "pct": 61.6,
-        "covered": 12,
+        "pct": 59.4,
+        "covered": 11,
         "played": 12,
-        "wins": 90,
-        "losses": 56,
+        "wins": 79,
+        "losses": 54,
         "ties": 0
       },
       "ranked_results": {
@@ -35170,11 +35170,11 @@
         "third_pct": 45.5
       },
       "strength": {
-        "pct": 57.0,
-        "covered": 13,
+        "pct": 56.6,
+        "covered": 12,
         "played": 14,
-        "wins": 94,
-        "losses": 71,
+        "wins": 86,
+        "losses": 66,
         "ties": 0
       },
       "ranked_results": {
@@ -36949,11 +36949,11 @@
         "third_pct": 43.4
       },
       "strength": {
-        "pct": 47.4,
-        "covered": 11,
+        "pct": 43.4,
+        "covered": 10,
         "played": 12,
-        "wins": 64,
-        "losses": 71,
+        "wins": 53,
+        "losses": 69,
         "ties": 0
       },
       "ranked_results": {
@@ -40058,11 +40058,11 @@
         "third_pct": 44.4
       },
       "strength": {
-        "pct": 50.7,
-        "covered": 11,
+        "pct": 49.6,
+        "covered": 10,
         "played": 12,
-        "wins": 71,
-        "losses": 69,
+        "wins": 63,
+        "losses": 64,
         "ties": 0
       },
       "ranked_results": {
@@ -43133,11 +43133,11 @@
         "third_pct": 32.3
       },
       "strength": {
-        "pct": 48.9,
-        "covered": 11,
+        "pct": 45.1,
+        "covered": 10,
         "played": 12,
-        "wins": 66,
-        "losses": 69,
+        "wins": 55,
+        "losses": 67,
         "ties": 0
       },
       "ranked_results": {
@@ -44047,11 +44047,11 @@
         "third_pct": 36.6
       },
       "strength": {
-        "pct": 57.9,
-        "covered": 12,
+        "pct": 54.8,
+        "covered": 10,
         "played": 13,
-        "wins": 88,
-        "losses": 64,
+        "wins": 69,
+        "losses": 57,
         "ties": 0
       },
       "ranked_results": {
@@ -48035,11 +48035,11 @@
         "third_pct": 39.7
       },
       "strength": {
-        "pct": 51.5,
-        "covered": 11,
+        "pct": 47.9,
+        "covered": 10,
         "played": 12,
-        "wins": 69,
-        "losses": 65,
+        "wins": 58,
+        "losses": 63,
         "ties": 0
       },
       "ranked_results": {
@@ -49447,11 +49447,11 @@
         "third_pct": 40.0
       },
       "strength": {
-        "pct": 63.8,
-        "covered": 14,
+        "pct": 64.0,
+        "covered": 13,
         "played": 14,
-        "wins": 111,
-        "losses": 63,
+        "wins": 103,
+        "losses": 58,
         "ties": 0
       },
       "ranked_results": {
@@ -49465,7 +49465,7 @@
       "school": "Texas State",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/326.png",
       "conference_record": "5-2",
-      "schedule_status": "available",
+      "schedule_status": "stale",
       "games": [
         {
           "id": "401856667",
@@ -50428,7 +50428,7 @@
       "school": "Toledo",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2649.png",
       "conference_record": "7-1",
-      "schedule_status": "available",
+      "schedule_status": "stale",
       "games": [
         {
           "id": "401858429",
@@ -56310,11 +56310,11 @@
         "third_pct": 40.7
       },
       "strength": {
-        "pct": 53.6,
-        "covered": 12,
+        "pct": 52.9,
+        "covered": 11,
         "played": 13,
-        "wins": 82,
-        "losses": 71,
+        "wins": 74,
+        "losses": 66,
         "ties": 0
       },
       "ranked_results": {
@@ -56742,11 +56742,11 @@
         "third_pct": 36.6
       },
       "strength": {
-        "pct": 56.1,
-        "covered": 11,
+        "pct": 54.9,
+        "covered": 9,
         "played": 12,
-        "wins": 78,
-        "losses": 61,
+        "wins": 62,
+        "losses": 51,
         "ties": 0
       },
       "ranked_results": {
@@ -59917,11 +59917,11 @@
         "third_pct": 38.2
       },
       "strength": {
-        "pct": 53.6,
-        "covered": 11,
+        "pct": 52.8,
+        "covered": 10,
         "played": 12,
-        "wins": 74,
-        "losses": 64,
+        "wins": 66,
+        "losses": 59,
         "ties": 0
       },
       "ranked_results": {
@@ -61246,11 +61246,11 @@
         "third_pct": 44.0
       },
       "strength": {
-        "pct": 49.3,
-        "covered": 12,
+        "pct": 44.4,
+        "covered": 10,
         "played": 13,
-        "wins": 74,
-        "losses": 76,
+        "wins": 55,
+        "losses": 69,
         "ties": 0
       },
       "ranked_results": {
