@@ -1,5 +1,5 @@
 {
-  "last_success_at": "2026-12-21T21:04:19.474421+00:00",
+  "last_success_at": "2026-12-22T02:41:57.171741+00:00",
   "status": "current",
   "failed_sources": [],
   "articles": [
@@ -104,12 +104,6 @@
       "url": "https://fightingirish.com/news/2026/12/08/freeman-selected-as-finalist-for-fwaa-eddie-robinson-coach-of-the-year-award",
       "source": "Notre Dame Athletics",
       "published_at": "2026-12-08T17:01:00+00:00"
-    },
-    {
-      "title": "Wait a Cotton Picking Minute",
-      "url": "https://ndnation.com/wait-a-cotton-picking-minute/",
-      "source": "NDNation",
-      "published_at": "2026-12-08T00:19:41+00:00"
     }
   ]
 }

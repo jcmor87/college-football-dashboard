@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T21:03:08+00:00",
+  "updated_at": "2026-12-22T02:40:45+00:00",
   "status": "ok",
   "season": 2026,
   "week": 1,
@@ -1052,7 +1052,7 @@
       "name": "Texas State Bobcats",
       "abbreviation": "TXST",
       "conference": "Pac-12 Conference",
-      "record": "7-5",
+      "record": "8-5",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/326/texas-state-bobcats"
     },
@@ -1277,7 +1277,7 @@
       "name": "Western Michigan Broncos",
       "abbreviation": "WMU",
       "conference": "Mid-American Conference",
-      "record": "8-4",
+      "record": "8-5",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/2711/western-michigan-broncos"
     },
@@ -1446,14 +1446,14 @@
       "date": "2026-12-21T19:30Z",
       "week": 1,
       "time_tbd": false,
-      "status": "1:27 - 2nd",
+      "status": "Final",
       "scheduled": false,
       "away_id": "2711",
       "home_id": "326",
       "away": "Western Michigan Broncos",
       "home": "Texas State Bobcats",
-      "away_score": "7",
-      "home_score": "30"
+      "away_score": "17",
+      "home_score": "65"
     },
     {
       "id": "401874409",
