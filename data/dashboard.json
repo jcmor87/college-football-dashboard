@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T19:18:59+00:00",
+  "updated_at": "2026-12-23T01:23:48+00:00",
   "status": "ok",
   "season": 2026,
   "week": 1,
@@ -287,7 +287,7 @@
       "name": "Delaware Blue Hens",
       "abbreviation": "DEL",
       "conference": "Conference USA",
-      "record": "6-6",
+      "record": "6-7",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/48/delaware-blue-hens"
     },
@@ -602,7 +602,7 @@
       "name": "Miami (OH) RedHawks",
       "abbreviation": "M-OH",
       "conference": "Mid-American Conference",
-      "record": "8-4",
+      "record": "9-4",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/193/miami-oh-redhawks"
     },
@@ -1460,28 +1460,28 @@
       "date": "2026-12-22T18:30Z",
       "week": 1,
       "time_tbd": false,
-      "status": "12:16 - 2nd",
+      "status": "Final",
       "scheduled": false,
       "away_id": "48",
       "home_id": "193",
       "away": "Delaware Blue Hens",
       "home": "Miami (OH) RedHawks",
-      "away_score": "0",
-      "home_score": "0"
+      "away_score": "9",
+      "home_score": "28"
     },
     {
       "id": "401874410",
       "date": "2026-12-22T22:00Z",
       "week": 1,
       "time_tbd": false,
-      "status": "12/22 - 5:00 PM EST",
-      "scheduled": true,
+      "status": "3:47 - 4th",
+      "scheduled": false,
       "away_id": "2649",
       "home_id": "290",
       "away": "Toledo Rockets",
       "home": "Georgia Southern Eagles",
-      "away_score": null,
-      "home_score": null
+      "away_score": "13",
+      "home_score": "21"
     },
     {
       "id": "401874411",
