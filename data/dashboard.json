@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T01:23:48+00:00",
+  "updated_at": "2026-12-23T09:57:21+00:00",
   "status": "ok",
   "season": 2026,
   "week": 1,
@@ -98,7 +98,7 @@
       "name": "Arizona State Sun Devils",
       "abbreviation": "ASU",
       "conference": "Big 12 Conference",
-      "record": "6-6",
+      "record": "6-7",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/9/arizona-state-sun-devils"
     },
@@ -377,7 +377,7 @@
       "name": "Georgia Southern Eagles",
       "abbreviation": "GASO",
       "conference": "Sun Belt Conference",
-      "record": "9-4",
+      "record": "10-4",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/290/georgia-southern-eagles"
     },
@@ -1070,7 +1070,7 @@
       "name": "Toledo Rockets",
       "abbreviation": "TOL",
       "conference": "Mid-American Conference",
-      "record": "11-2",
+      "record": "11-3",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/2649/toledo-rockets"
     },
@@ -1241,7 +1241,7 @@
       "name": "Washington Huskies",
       "abbreviation": "WASH",
       "conference": "Big Ten Conference",
-      "record": "8-4",
+      "record": "9-4",
       "rank": 19,
       "url": "https://www.espn.com/college-football/team/_/id/264/washington-huskies"
     },
@@ -1474,7 +1474,7 @@
       "date": "2026-12-22T22:00Z",
       "week": 1,
       "time_tbd": false,
-      "status": "3:47 - 4th",
+      "status": "Final",
       "scheduled": false,
       "away_id": "2649",
       "home_id": "290",
@@ -1485,17 +1485,17 @@
     },
     {
       "id": "401874411",
-      "date": "2026-12-23T01:30Z",
+      "date": "2026-12-23T01:40Z",
       "week": 1,
       "time_tbd": false,
-      "status": "12/22 - 8:30 PM EST",
-      "scheduled": true,
+      "status": "Final",
+      "scheduled": false,
       "away_id": "9",
       "home_id": "264",
       "away": "Arizona State Sun Devils",
       "home": "Washington Huskies",
-      "away_score": null,
-      "home_score": null
+      "away_score": "23",
+      "home_score": "41"
     },
     {
       "id": "401874412",
