@@ -11554,8 +11554,11 @@
       "first": "2005",
       "second": "2636",
       "venue": 0,
-      "status": "In Progress",
-      "actual": null,
+      "status": "Final",
+      "actual": {
+        "first": 31,
+        "second": 7
+      },
       "prediction": {
         "id": "401874413",
         "first": "2005",
@@ -11746,8 +11749,11 @@
       "first": "204",
       "second": "24",
       "venue": 0,
-      "status": "In Progress",
-      "actual": null,
+      "status": "Final",
+      "actual": {
+        "first": 35,
+        "second": 50
+      },
       "prediction": {
         "id": "401915245",
         "first": "204",
@@ -11938,8 +11944,11 @@
       "first": "167",
       "second": "2335",
       "venue": 0,
-      "status": "Scheduled",
-      "actual": null,
+      "status": "Final",
+      "actual": {
+        "first": 34,
+        "second": 20
+      },
       "prediction": {
         "id": "401874414",
         "first": "167",
@@ -16902,11 +16911,11 @@
   ],
   "live": {
     "engine": {
-      "games": 100,
-      "decisive": 100,
-      "accuracy": 0.74,
-      "mae": 11.825,
-      "brier": 0.19397,
+      "games": 103,
+      "decisive": 103,
+      "accuracy": 0.7282,
+      "mae": 11.972,
+      "brier": 0.1952,
       "calibration": [
         {
           "bin": "0–20%",
@@ -16922,15 +16931,15 @@
         },
         {
           "bin": "40–60%",
-          "games": 32,
-          "expected": 0.4826,
-          "observed": 0.4375
+          "games": 34,
+          "expected": 0.4847,
+          "observed": 0.4412
         },
         {
           "bin": "60–80%",
-          "games": 25,
-          "expected": 0.6833,
-          "observed": 0.8
+          "games": 26,
+          "expected": 0.6822,
+          "observed": 0.8077
         },
         {
           "bin": "80–100%",
@@ -16941,26 +16950,26 @@
       ]
     },
     "home": {
-      "games": 100,
-      "decisive": 100,
-      "accuracy": 0.55,
-      "mae": 14.53,
-      "brier": 0.24703,
+      "games": 103,
+      "decisive": 103,
+      "accuracy": 0.5485,
+      "mae": 14.621,
+      "brier": 0.24712,
       "calibration": [
         {
           "bin": "40–60%",
-          "games": 100,
+          "games": 103,
           "expected": 0.5012,
-          "observed": 0.44
+          "observed": 0.4466
         }
       ]
     },
     "raw_margin": {
-      "games": 100,
-      "decisive": 100,
-      "accuracy": 0.75,
-      "mae": 12.198,
-      "brier": 0.20413,
+      "games": 103,
+      "decisive": 103,
+      "accuracy": 0.7379,
+      "mae": 12.462,
+      "brier": 0.20799,
       "calibration": [
         {
           "bin": "0–20%",
@@ -16976,15 +16985,15 @@
         },
         {
           "bin": "40–60%",
-          "games": 52,
-          "expected": 0.4957,
-          "observed": 0.4423
+          "games": 54,
+          "expected": 0.4959,
+          "observed": 0.463
         },
         {
           "bin": "60–80%",
-          "games": 20,
-          "expected": 0.6569,
-          "observed": 0.8
+          "games": 21,
+          "expected": 0.6596,
+          "observed": 0.7619
         }
       ]
     },
@@ -17131,11 +17140,11 @@
       },
       {
         "week": "2026-12-22",
-        "games": 4,
-        "decisive": 4,
-        "accuracy": 0.75,
-        "mae": 8.248,
-        "brier": 0.14752,
+        "games": 7,
+        "decisive": 7,
+        "accuracy": 0.5714,
+        "mae": 11.941,
+        "brier": 0.18545,
         "calibration": [
           {
             "bin": "20–40%",
@@ -17145,14 +17154,14 @@
           },
           {
             "bin": "40–60%",
-            "games": 1,
-            "expected": 0.4383,
-            "observed": 1
+            "games": 3,
+            "expected": 0.4909,
+            "observed": 0.6667
           },
           {
             "bin": "60–80%",
-            "games": 2,
-            "expected": 0.6832,
+            "games": 3,
+            "expected": 0.6739,
             "observed": 1
           }
         ]
