@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T09:57:21+00:00",
+  "updated_at": "2026-12-24T01:27:44+00:00",
   "status": "ok",
   "season": 2026,
   "week": 1,
@@ -458,7 +458,7 @@
       "name": "Jacksonville State Gamecocks",
       "abbreviation": "JXST",
       "conference": "Conference USA",
-      "record": "10-3",
+      "record": "10-4",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/55/jacksonville-state-gamecocks"
     },
@@ -539,7 +539,7 @@
       "name": "Louisiana Ragin' Cajuns",
       "abbreviation": "UL",
       "conference": "Sun Belt Conference",
-      "record": "9-3",
+      "record": "10-3",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/309/louisiana-ragin-cajuns"
     },
@@ -1502,42 +1502,42 @@
       "date": "2026-12-23T19:00Z",
       "week": 1,
       "time_tbd": false,
-      "status": "12/23 - 2:00 PM EST",
-      "scheduled": true,
+      "status": "Final",
+      "scheduled": false,
       "away_id": "309",
       "home_id": "55",
       "away": "Louisiana Ragin' Cajuns",
       "home": "Jacksonville State Gamecocks",
-      "away_score": null,
-      "home_score": null
+      "away_score": "31",
+      "home_score": "25"
     },
     {
       "id": "401874413",
       "date": "2026-12-23T22:30Z",
       "week": 1,
       "time_tbd": false,
-      "status": "12/23 - 5:30 PM EST",
-      "scheduled": true,
+      "status": "2:00 - 4th",
+      "scheduled": false,
       "away_id": "2636",
       "home_id": "2005",
       "away": "UTSA Roadrunners",
       "home": "Air Force Falcons",
-      "away_score": null,
-      "home_score": null
+      "away_score": "7",
+      "home_score": "31"
     },
     {
       "id": "401915245",
       "date": "2026-12-24T00:30Z",
       "week": 1,
       "time_tbd": false,
-      "status": "12/23 - 7:30 PM EST",
-      "scheduled": true,
+      "status": "2:10 - 1st",
+      "scheduled": false,
       "away_id": "24",
       "home_id": "204",
       "away": "Stanford Cardinal",
       "home": "Oregon State Beavers",
-      "away_score": null,
-      "home_score": null
+      "away_score": "10",
+      "home_score": "7"
     },
     {
       "id": "401874414",
