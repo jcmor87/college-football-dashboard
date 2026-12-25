@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T01:20:05+00:00",
+  "updated_at": "2026-12-25T10:29:34+00:00",
   "status": "ok",
   "season": 2026,
   "week": 1,
@@ -935,7 +935,7 @@
       "name": "San Diego State Aztecs",
       "abbreviation": "SDSU",
       "conference": "Pac-12 Conference",
-      "record": "6-7",
+      "record": "6-8",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/21/san-diego-state-aztecs"
     },
@@ -1151,7 +1151,7 @@
       "name": "UNLV Rebels",
       "abbreviation": "UNLV",
       "conference": "Mountain West Conference",
-      "record": "8-4",
+      "record": "9-4",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/2439/unlv-rebels"
     },
@@ -1572,14 +1572,14 @@
       "date": "2026-12-25T00:00Z",
       "week": 1,
       "time_tbd": false,
-      "status": "4:21 - 2nd",
+      "status": "Final",
       "scheduled": false,
       "away_id": "21",
       "home_id": "2439",
       "away": "San Diego State Aztecs",
       "home": "UNLV Rebels",
       "away_score": "25",
-      "home_score": "14"
+      "home_score": "47"
     },
     {
       "id": "401874417",
