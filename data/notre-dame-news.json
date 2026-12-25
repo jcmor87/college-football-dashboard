@@ -1,5 +1,5 @@
 {
-  "last_success_at": "2026-12-24T18:45:15.361595+00:00",
+  "last_success_at": "2026-12-25T01:21:17.364797+00:00",
   "status": "current",
   "failed_sources": [],
   "articles": [
@@ -86,12 +86,6 @@
       "url": "https://fightingirish.com/news/2026/12/11/freeman-wins-buddy-teevens-award",
       "source": "Notre Dame Athletics",
       "published_at": "2026-12-12T01:34:06+00:00"
-    },
-    {
-      "title": "Notre Dame, Stanford Set to Square Off at SoFi Stadium in 2027",
-      "url": "https://fightingirish.com/news/2026/12/10/notre-dame-stanford-set-to-square-off-at-sofi-stadium-in-2027",
-      "source": "Notre Dame Athletics",
-      "published_at": "2026-12-10T19:00:00+00:00"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T10:20:22+00:00",
+  "updated_at": "2026-12-25T01:20:05+00:00",
   "status": "ok",
   "season": 2026,
   "week": 1,
@@ -1088,7 +1088,7 @@
       "name": "Tulane Green Wave",
       "abbreviation": "TULN",
       "conference": "American Conference",
-      "record": "6-6",
+      "record": "6-7",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/2655/tulane-green-wave"
     },
@@ -1295,7 +1295,7 @@
       "name": "Wyoming Cowboys",
       "abbreviation": "WYO",
       "conference": "Mountain West Conference",
-      "record": "7-5",
+      "record": "8-5",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/2751/wyoming-cowboys"
     }
@@ -1558,28 +1558,28 @@
       "date": "2026-12-24T19:30Z",
       "week": 1,
       "time_tbd": false,
-      "status": "12/24 - 2:30 PM EST",
-      "scheduled": true,
+      "status": "Final",
+      "scheduled": false,
       "away_id": "2751",
       "home_id": "2655",
       "away": "Wyoming Cowboys",
       "home": "Tulane Green Wave",
-      "away_score": null,
-      "home_score": null
+      "away_score": "34",
+      "home_score": "26"
     },
     {
       "id": "401874416",
       "date": "2026-12-25T00:00Z",
       "week": 1,
       "time_tbd": false,
-      "status": "12/24 - 7:00 PM EST",
-      "scheduled": true,
+      "status": "4:21 - 2nd",
+      "scheduled": false,
       "away_id": "21",
       "home_id": "2439",
       "away": "San Diego State Aztecs",
       "home": "UNLV Rebels",
-      "away_score": null,
-      "home_score": null
+      "away_score": "25",
+      "home_score": "14"
     },
     {
       "id": "401874417",
