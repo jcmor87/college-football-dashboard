@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T17:40:15+00:00",
+  "updated_at": "2026-12-26T21:48:44+00:00",
   "status": "ok",
   "season": 2026,
   "week": 1,
@@ -773,7 +773,7 @@
       "name": "Northwestern Wildcats",
       "abbreviation": "NU",
       "conference": "Big Ten Conference",
-      "record": "7-5",
+      "record": "8-5",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/77/northwestern-wildcats"
     },
@@ -1214,7 +1214,7 @@
       "name": "Virginia Cavaliers",
       "abbreviation": "UVA",
       "conference": "Atlantic Coast Conference",
-      "record": "7-5",
+      "record": "7-6",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/258/virginia-cavaliers"
     },
@@ -1586,42 +1586,42 @@
       "date": "2026-12-26T17:00Z",
       "week": 1,
       "time_tbd": false,
-      "status": "End of 1st",
+      "status": "Final",
       "scheduled": false,
       "away_id": "258",
       "home_id": "77",
       "away": "Virginia Cavaliers",
       "home": "Northwestern Wildcats",
-      "away_score": "0",
-      "home_score": "0"
+      "away_score": "14",
+      "home_score": "20"
     },
     {
       "id": "401874418",
       "date": "2026-12-26T19:00Z",
       "week": 1,
       "time_tbd": false,
-      "status": "12/26 - 2:00 PM EST",
-      "scheduled": true,
+      "status": "3:12 - 3rd",
+      "scheduled": false,
       "away_id": "256",
       "home_id": "221",
       "away": "James Madison Dukes",
       "home": "Pittsburgh Panthers",
-      "away_score": null,
-      "home_score": null
+      "away_score": "28",
+      "home_score": "17"
     },
     {
       "id": "401874419",
       "date": "2026-12-26T20:30Z",
       "week": 1,
       "time_tbd": false,
-      "status": "12/26 - 3:30 PM EST",
-      "scheduled": true,
+      "status": "2:00 - 2nd",
+      "scheduled": false,
       "away_id": "356",
       "home_id": "153",
       "away": "Illinois Fighting Illini",
       "home": "North Carolina Tar Heels",
-      "away_score": null,
-      "home_score": null
+      "away_score": "14",
+      "home_score": "7"
     },
     {
       "id": "401874420",

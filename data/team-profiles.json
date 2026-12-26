@@ -5404,10 +5404,10 @@
         "third_pct": 32.5
       },
       "strength": {
-        "pct": 53.6,
+        "pct": 54.0,
         "covered": 11,
         "played": 12,
-        "wins": 74,
+        "wins": 75,
         "losses": 64,
         "ties": 0
       },
@@ -8145,11 +8145,11 @@
         "third_pct": 38.4
       },
       "strength": {
-        "pct": 61.0,
+        "pct": 60.6,
         "covered": 11,
         "played": 12,
         "wins": 83,
-        "losses": 53,
+        "losses": 54,
         "ties": 0
       },
       "ranked_results": {
@@ -10804,10 +10804,10 @@
         "third_pct": 42.1
       },
       "strength": {
-        "pct": 57.7,
+        "pct": 58.0,
         "covered": 11,
         "played": 12,
-        "wins": 79,
+        "wins": 80,
         "losses": 58,
         "ties": 0
       },
@@ -11701,11 +11701,11 @@
         "third_pct": 33.5
       },
       "strength": {
-        "pct": 49.0,
+        "pct": 48.7,
         "covered": 12,
         "played": 13,
         "wins": 74,
-        "losses": 77,
+        "losses": 78,
         "ties": 0
       },
       "ranked_results": {
@@ -12150,11 +12150,11 @@
         "third_pct": 40.3
       },
       "strength": {
-        "pct": 56.9,
+        "pct": 56.5,
         "covered": 11,
         "played": 12,
         "wins": 78,
-        "losses": 59,
+        "losses": 60,
         "ties": 0
       },
       "ranked_results": {
@@ -14809,11 +14809,11 @@
         "third_pct": 38.2
       },
       "strength": {
-        "pct": 58.5,
+        "pct": 58.1,
         "covered": 11,
         "played": 12,
         "wins": 79,
-        "losses": 56,
+        "losses": 57,
         "ties": 0
       },
       "ranked_results": {
@@ -18422,7 +18422,7 @@
           "opponent_id": "153",
           "opponent": "North Carolina Tar Heels",
           "site": "Neutral",
-          "status": "Scheduled",
+          "status": "In Progress",
           "final": false,
           "points": null,
           "allowed": null,
@@ -18448,10 +18448,10 @@
         "third_pct": 45.6
       },
       "strength": {
-        "pct": 56.0,
+        "pct": 56.3,
         "covered": 11,
         "played": 12,
-        "wins": 75,
+        "wins": 76,
         "losses": 59,
         "ties": 0
       },
@@ -18946,10 +18946,10 @@
         "third_pct": 38.0
       },
       "strength": {
-        "pct": 57.1,
+        "pct": 57.4,
         "covered": 13,
         "played": 14,
-        "wins": 92,
+        "wins": 93,
         "losses": 69,
         "ties": 0
       },
@@ -19428,10 +19428,10 @@
         "third_pct": 42.5
       },
       "strength": {
-        "pct": 52.7,
+        "pct": 53.1,
         "covered": 12,
         "played": 13,
-        "wins": 77,
+        "wins": 78,
         "losses": 69,
         "ties": 0
       },
@@ -20798,7 +20798,7 @@
           "opponent_id": "221",
           "opponent": "Pittsburgh Panthers",
           "site": "Neutral",
-          "status": "Scheduled",
+          "status": "In Progress",
           "final": false,
           "points": null,
           "allowed": null,
@@ -28551,10 +28551,10 @@
         "third_pct": 41.1
       },
       "strength": {
-        "pct": 61.5,
+        "pct": 61.7,
         "covered": 12,
         "played": 12,
-        "wins": 91,
+        "wins": 92,
         "losses": 57,
         "ties": 0
       },
@@ -29897,10 +29897,10 @@
         "third_pct": 30.1
       },
       "strength": {
-        "pct": 57.7,
+        "pct": 58.0,
         "covered": 11,
         "played": 12,
-        "wins": 79,
+        "wins": 80,
         "losses": 58,
         "ties": 0
       },
@@ -31642,11 +31642,11 @@
         "third_pct": 47.1
       },
       "strength": {
-        "pct": 54.8,
+        "pct": 54.4,
         "covered": 11,
         "played": 12,
         "wins": 74,
-        "losses": 61,
+        "losses": 62,
         "ties": 0
       },
       "ranked_results": {
@@ -34308,7 +34308,7 @@
           "opponent_id": "356",
           "opponent": "Illinois Fighting Illini",
           "site": "Neutral",
-          "status": "Scheduled",
+          "status": "In Progress",
           "final": false,
           "points": null,
           "allowed": null,
@@ -34334,11 +34334,11 @@
         "third_pct": 46.5
       },
       "strength": {
-        "pct": 60.7,
+        "pct": 60.3,
         "covered": 11,
         "played": 12,
         "wins": 82,
-        "losses": 53,
+        "losses": 54,
         "ties": 0
       },
       "ranked_results": {
@@ -36169,37 +36169,53 @@
           "opponent_id": "258",
           "opponent": "Virginia Cavaliers",
           "site": "Neutral",
-          "status": "End of Period",
-          "final": false,
-          "points": null,
-          "allowed": null,
-          "result": null,
+          "status": "Final",
+          "final": true,
+          "points": 20,
+          "allowed": 14,
+          "result": "W",
           "opponent_rank_now": null,
           "current_poll_available": true,
-          "game_poll_date": null,
-          "opponent_rank_at_game": null
+          "game_poll_date": "2026-12-06T08:00Z",
+          "opponent_rank_at_game": null,
+          "offense": {
+            "yards": 271,
+            "rushing": 144,
+            "passing": 127,
+            "turnovers": 0,
+            "third_made": 5,
+            "third_attempts": 13
+          },
+          "defense": {
+            "yards": 365,
+            "rushing": 202,
+            "passing": 163,
+            "turnovers": 2,
+            "third_made": 6,
+            "third_attempts": 13
+          }
         }
       ],
       "previous_rank": null,
       "movement_available": true,
       "stats": {
-        "games": 12,
-        "points": 28.8,
-        "allowed": 19.9,
-        "margin": 8.9,
-        "yards": 396.7,
-        "rushing": 179.5,
-        "passing": 217.2,
+        "games": 13,
+        "points": 28.2,
+        "allowed": 19.5,
+        "margin": 8.7,
+        "yards": 387.0,
+        "rushing": 176.8,
+        "passing": 210.2,
         "turnovers": 0.5,
-        "yards_allowed": 364.0,
-        "third_pct": 42.9
+        "yards_allowed": 364.1,
+        "third_pct": 42.5
       },
       "strength": {
-        "pct": 53.3,
-        "covered": 11,
-        "played": 12,
-        "wins": 72,
-        "losses": 63,
+        "pct": 53.4,
+        "covered": 12,
+        "played": 13,
+        "wins": 79,
+        "losses": 69,
         "ties": 0
       },
       "ranked_results": {
@@ -37525,10 +37541,10 @@
         "third_pct": 46.1
       },
       "strength": {
-        "pct": 57.7,
+        "pct": 58.0,
         "covered": 12,
         "played": 12,
-        "wins": 86,
+        "wins": 87,
         "losses": 63,
         "ties": 0
       },
@@ -39753,10 +39769,10 @@
         "third_pct": 39.8
       },
       "strength": {
-        "pct": 62.5,
+        "pct": 62.8,
         "covered": 11,
         "played": 12,
-        "wins": 85,
+        "wins": 86,
         "losses": 51,
         "ties": 0
       },
@@ -40667,10 +40683,10 @@
         "third_pct": 36.8
       },
       "strength": {
-        "pct": 50.3,
+        "pct": 50.7,
         "covered": 12,
         "played": 12,
-        "wins": 74,
+        "wins": 75,
         "losses": 73,
         "ties": 0
       },
@@ -41090,7 +41106,7 @@
           "opponent_id": "256",
           "opponent": "James Madison Dukes",
           "site": "Neutral",
-          "status": "Scheduled",
+          "status": "In Progress",
           "final": false,
           "points": null,
           "allowed": null,
@@ -42412,10 +42428,10 @@
         "third_pct": 35.1
       },
       "strength": {
-        "pct": 55.2,
+        "pct": 55.6,
         "covered": 11,
         "played": 12,
-        "wins": 74,
+        "wins": 75,
         "losses": 60,
         "ties": 0
       },
@@ -42861,11 +42877,11 @@
         "third_pct": 44.2
       },
       "strength": {
-        "pct": 56.0,
+        "pct": 55.6,
         "covered": 11,
         "played": 12,
         "wins": 75,
-        "losses": 59,
+        "losses": 60,
         "ties": 0
       },
       "ranked_results": {
@@ -47363,11 +47379,11 @@
         "third_pct": 42.1
       },
       "strength": {
-        "pct": 56.4,
+        "pct": 56.0,
         "covered": 11,
         "played": 12,
         "wins": 75,
-        "losses": 58,
+        "losses": 59,
         "ties": 0
       },
       "ranked_results": {
@@ -58335,37 +58351,53 @@
           "opponent_id": "77",
           "opponent": "Northwestern Wildcats",
           "site": "Neutral",
-          "status": "In Progress",
-          "final": false,
-          "points": null,
-          "allowed": null,
-          "result": null,
+          "status": "Final",
+          "final": true,
+          "points": 14,
+          "allowed": 20,
+          "result": "L",
           "opponent_rank_now": null,
           "current_poll_available": true,
-          "game_poll_date": null,
-          "opponent_rank_at_game": null
+          "game_poll_date": "2026-12-06T08:00Z",
+          "opponent_rank_at_game": null,
+          "offense": {
+            "yards": 365,
+            "rushing": 202,
+            "passing": 163,
+            "turnovers": 2,
+            "third_made": 6,
+            "third_attempts": 13
+          },
+          "defense": {
+            "yards": 271,
+            "rushing": 144,
+            "passing": 127,
+            "turnovers": 0,
+            "third_made": 5,
+            "third_attempts": 13
+          }
         }
       ],
       "previous_rank": null,
       "movement_available": true,
       "stats": {
-        "games": 12,
-        "points": 28.9,
-        "allowed": 21.0,
-        "margin": 7.9,
-        "yards": 370.8,
-        "rushing": 159.2,
-        "passing": 211.6,
-        "turnovers": 0.5,
-        "yards_allowed": 352.8,
-        "third_pct": 32.3
+        "games": 13,
+        "points": 27.8,
+        "allowed": 20.9,
+        "margin": 6.8,
+        "yards": 370.4,
+        "rushing": 162.5,
+        "passing": 207.8,
+        "turnovers": 0.6,
+        "yards_allowed": 346.5,
+        "third_pct": 33.3
       },
       "strength": {
-        "pct": 50.7,
-        "covered": 11,
-        "played": 12,
-        "wins": 68,
-        "losses": 66,
+        "pct": 51.7,
+        "covered": 12,
+        "played": 13,
+        "wins": 76,
+        "losses": 71,
         "ties": 0
       },
       "ranked_results": {
@@ -58810,11 +58842,11 @@
         "third_pct": 39.1
       },
       "strength": {
-        "pct": 49.6,
+        "pct": 49.3,
         "covered": 11,
         "played": 12,
         "wins": 67,
-        "losses": 68,
+        "losses": 69,
         "ties": 0
       },
       "ranked_results": {
@@ -59292,11 +59324,11 @@
         "third_pct": 53.2
       },
       "strength": {
-        "pct": 52.3,
+        "pct": 52.0,
         "covered": 12,
         "played": 13,
         "wins": 78,
-        "losses": 71,
+        "losses": 72,
         "ties": 0
       },
       "ranked_results": {
@@ -60621,11 +60653,11 @@
         "third_pct": 44.0
       },
       "strength": {
-        "pct": 60.3,
+        "pct": 59.9,
         "covered": 11,
         "played": 12,
         "wins": 82,
-        "losses": 54,
+        "losses": 55,
         "ties": 0
       },
       "ranked_results": {
