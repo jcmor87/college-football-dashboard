@@ -12553,7 +12553,7 @@
       "first": "258",
       "second": "77",
       "venue": 0,
-      "status": "Scheduled",
+      "status": "Status unavailable",
       "actual": null,
       "prediction": {
         "id": "401874417",
