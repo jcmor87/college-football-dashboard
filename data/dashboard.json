@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T05:42:59+00:00",
+  "updated_at": "2026-12-28T22:27:06+00:00",
   "status": "ok",
   "season": 2026,
   "week": 1,
@@ -134,7 +134,7 @@
       "name": "Army Black Knights",
       "abbreviation": "ARMY",
       "conference": "American Conference",
-      "record": "7-5",
+      "record": "8-5",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/349/army-black-knights"
     },
@@ -1223,7 +1223,7 @@
       "name": "Virginia Tech Hokies",
       "abbreviation": "VT",
       "conference": "Atlantic Coast Conference",
-      "record": "6-6",
+      "record": "6-7",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/259/virginia-tech-hokies"
     },
@@ -1656,28 +1656,28 @@
       "date": "2026-12-28T19:00Z",
       "week": 1,
       "time_tbd": false,
-      "status": "12/28 - 2:00 PM EST",
-      "scheduled": true,
+      "status": "Final",
+      "scheduled": false,
       "away_id": "349",
       "home_id": "259",
       "away": "Army Black Knights",
       "home": "Virginia Tech Hokies",
-      "away_score": null,
-      "home_score": null
+      "away_score": "34",
+      "home_score": "18"
     },
     {
       "id": "401915453",
       "date": "2026-12-28T22:00Z",
       "week": 1,
       "time_tbd": false,
-      "status": "12/28 - 5:00 PM EST",
-      "scheduled": true,
+      "status": "7:51 - 1st",
+      "scheduled": false,
       "away_id": "150",
       "home_id": "12",
       "away": "Duke Blue Devils",
       "home": "Arizona Wildcats",
-      "away_score": null,
-      "home_score": null
+      "away_score": "0",
+      "home_score": "0"
     },
     {
       "id": "401874424",
