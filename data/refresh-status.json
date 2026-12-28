@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-27T19:46:44.160079+00:00",
+  "checked_at": "2026-12-28T01:05:52.650260+00:00",
   "dashboard_updated_at": "2026-12-27T05:42:59+00:00",
-  "archive_count": 1366,
-  "power_cutoff": "2026-12-27T00:00:00+00:00",
-  "prediction_cutoff": "2026-12-27T00:00:00+00:00",
+  "archive_count": 1385,
+  "power_cutoff": "2026-12-28T00:00:00+00:00",
+  "prediction_cutoff": "2026-12-28T00:00:00+00:00",
   "sha256": {
     "index.html": "f56e4b0b1b73e200857a9ec586c635b0c6c9958a87e8a1cba5c4f926e31cd057",
     "featured-games.mjs": "bf840a0ffdfa76fc00ab511fd1eb70abf16ae9728d6026a1c850c4973bd54511",
@@ -11,16 +11,16 @@
     "team-profiles.mjs": "d79a1dc08c4d7c31fa18df2b3a6f9c678bb6b4ff3e1c360a370f571e23dc19a3",
     "nd-command.mjs": "80b5151ad445a875adefc1da8d3c8c9edf0a1d72d76710ed95777d127b1cb90f",
     "notre-dame-news.mjs": "7b52c7a432b23a0bc4f0dd5d8340ac18141a9d2bcad4c71c5dee88f0062a0ee1",
-    "data/notre-dame-news.json": "770febbcc6606ff5ca0311dc5f8fcec7fce8150b9f948788f0409bd12a5907b6",
+    "data/notre-dame-news.json": "1102711166084ca5f823e33d6d2f800564aa8c896d88ff596192409ce5c653e2",
     "notre-dame-roster.mjs": "4b9114b45a5acadcd23ff44a82f897199491fe5872c536f38b81e7a91e057564",
-    "data/notre-dame-roster.json": "0f193f526c69b2e95bf843b944cf91945297fdca13bd5cdd6f8d6a60a05d9ff2",
+    "data/notre-dame-roster.json": "8d4056ab655059672ed5c91a7dc2e7b1af0348701ca4f2c1ba981c01d5c769f2",
     "power-rankings.mjs": "2190d33e4086c1694048cdf41903967e76c46537804bc74ce4f65cbd850f4cb1",
     "game-predictions.mjs": "72b45070bfb7dacdef4e1b7b99ddcb88eefe9667f92552d7b44e99137e441c13",
     "data/dashboard.json": "c6776b36a486c6cf9d8bf4b6042219514662db72c0f1746f05ac77516c5168fb",
     "data/team-profiles.json": "8a696173d6e53f01aee5f347febc7d9a656c8630c8bbad0b5a826c876485d9ed",
     "data/ap-rankings/2026/index.json": "9e17b87528246e2017956c0d3f5c39f9f48960594e4d0e0ae973f9c7cbb5d52f",
-    "data/power-rankings/latest.json": "982d161ec7f938aa4c1f4790672f16089b51c003946fb8aca4c451e6364c6554",
-    "data/predictions/latest.json": "db07d30a1c5b86285528844365e32f49a6032bfc7687532b94b946a6a020b9b6",
+    "data/power-rankings/latest.json": "69a922fcb24229925426fa24e8a25938735a7d2547980e348ef955735a9845f3",
+    "data/predictions/latest.json": "1dc8da694ccd2ccc4391cd979a43520055ca6b19bb3d94dbd0dda21bc77d4cb4",
     "playoff-model.mjs": "59d81aae5ef6f529f61948c61f3e601fb400cb6ae7e8a7a62950cf8684e28c80",
     "playoff-explorer.mjs": "2ea5cc857ebc02cbbaa782627612db47fcb13dfefdac46ef6dab96e43a50154c",
     "data/cfp-title-games.json": "a4cb21c6e913a9c912f67479063d898c08904c0368191beba3a4ef2ab3a362cf",
@@ -28,6 +28,6 @@
     "playoff-simulation.mjs": "5680be63035f76e4263b53b110f0d9e21b5ed5fcc43eddcc014629a72483a2cf",
     "playoff-simulator-ui.mjs": "12f8e2334f5188372c83a3c086065399a0a6803da568a74ef1e1bb159dd948d1",
     "playoff-worker.mjs": "367a4f1bb6375184ad42bda75c988537876eabd546f23fa54321bc3c1294a0d9",
-    "data/playoff-simulation.json": "af4d7c578d94955dc8e9005b53c7d91484d2ae1a0ef4bc7414334bf1fa5e343c"
+    "data/playoff-simulation.json": "0ab09db6af04d9d087c1187acc8343baa7006c219cd70ec665f93c346fd50585"
   }
 }
