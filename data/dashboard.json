@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T07:04:36+00:00",
+  "updated_at": "2026-12-29T23:36:52+00:00",
   "status": "ok",
   "season": 2026,
   "week": 1,
@@ -305,7 +305,7 @@
       "name": "East Carolina Pirates",
       "abbreviation": "ECU",
       "conference": "American Conference",
-      "record": "7-5",
+      "record": "7-6",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/151/east-carolina-pirates"
     },
@@ -962,7 +962,7 @@
       "name": "South Carolina Gamecocks",
       "abbreviation": "SC",
       "conference": "Southeastern Conference",
-      "record": "6-6",
+      "record": "7-6",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/2579/south-carolina-gamecocks"
     },
@@ -1684,28 +1684,28 @@
       "date": "2026-12-29T19:00Z",
       "week": 1,
       "time_tbd": false,
-      "status": "12/29 - 2:00 PM EST",
-      "scheduled": true,
+      "status": "Final",
+      "scheduled": false,
       "away_id": "151",
       "home_id": "2579",
       "away": "East Carolina Pirates",
       "home": "South Carolina Gamecocks",
-      "away_score": null,
-      "home_score": null
+      "away_score": "27",
+      "home_score": "35"
     },
     {
       "id": "401874425",
       "date": "2026-12-29T22:30Z",
       "week": 1,
       "time_tbd": false,
-      "status": "12/29 - 5:30 PM EST",
-      "scheduled": true,
+      "status": "10:32 - 2nd",
+      "scheduled": false,
       "away_id": "197",
       "home_id": "228",
       "away": "Oklahoma State Cowboys",
       "home": "Clemson Tigers",
-      "away_score": null,
-      "home_score": null
+      "away_score": "14",
+      "home_score": "0"
     },
     {
       "id": "401874426",

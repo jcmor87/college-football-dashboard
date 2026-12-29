@@ -1,5 +1,5 @@
 {
-  "last_success_at": "2026-12-29T17:16:07.243932+00:00",
+  "last_success_at": "2026-12-29T23:38:04.475445+00:00",
   "status": "current",
   "failed_sources": [],
   "articles": [
@@ -7,7 +7,7 @@
       "title": "College Football Playoff and bowl odds, picks, predictions: Miami-Utah, Notre Dame-Iowa lead strong slate",
       "url": "https://www.cbssports.com/college-football/news/college-football-playoff-bowl-odds-picks-predictions-2026-miami-utah-notre-dame-iowa/",
       "source": "CBS Sports",
-      "published_at": "2026-12-29T16:52:51+00:00"
+      "published_at": "2026-12-29T18:11:48+00:00"
     },
     {
       "title": "2026 College Football Playoff title odds: Georgia, Notre Dame remain strong favorites entering quarterfinals",
@@ -38,18 +38,6 @@
       "url": "https://fightingirish.com/news/2026/12/16/moore-knapp-traore-named-sporting-news-all-americans",
       "source": "Notre Dame Athletics",
       "published_at": "2026-12-16T16:00:00+00:00"
-    },
-    {
-      "title": "Freeman Tabbed Finalist For Dodd Trophy",
-      "url": "https://fightingirish.com/news/2026/12/15/freeman-tabbed-finalist-for-dodd-trophy",
-      "source": "Notre Dame Athletics",
-      "published_at": "2026-12-15T18:07:15+00:00"
-    },
-    {
-      "title": "Moore Selected As Finalist For Jason Witten Collegiate Man Of The Year",
-      "url": "https://fightingirish.com/news/2026/12/15/moore-selected-as-finalist-for-jason-witten-collegiate-man-of-the-year",
-      "source": "Notre Dame Athletics",
-      "published_at": "2026-12-15T18:02:00+00:00"
     }
   ]
 }
