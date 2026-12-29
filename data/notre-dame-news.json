@@ -1,8 +1,14 @@
 {
-  "last_success_at": "2026-12-29T07:05:49.807158+00:00",
+  "last_success_at": "2026-12-29T17:16:07.243932+00:00",
   "status": "current",
   "failed_sources": [],
   "articles": [
+    {
+      "title": "College Football Playoff and bowl odds, picks, predictions: Miami-Utah, Notre Dame-Iowa lead strong slate",
+      "url": "https://www.cbssports.com/college-football/news/college-football-playoff-bowl-odds-picks-predictions-2026-miami-utah-notre-dame-iowa/",
+      "source": "CBS Sports",
+      "published_at": "2026-12-29T16:52:51+00:00"
+    },
     {
       "title": "2026 College Football Playoff title odds: Georgia, Notre Dame remain strong favorites entering quarterfinals",
       "url": "https://www.cbssports.com/college-football/news/2026-college-football-playoff-title-odds-georgia-notre-dame/",
@@ -44,18 +50,6 @@
       "url": "https://fightingirish.com/news/2026/12/15/moore-selected-as-finalist-for-jason-witten-collegiate-man-of-the-year",
       "source": "Notre Dame Athletics",
       "published_at": "2026-12-15T18:02:00+00:00"
-    },
-    {
-      "title": "Moore, Knapp Named 2026 FWAA All-Americans",
-      "url": "https://fightingirish.com/news/2026/12/15/moore-knapp-named-2026-fwaa-all-americans",
-      "source": "Notre Dame Athletics",
-      "published_at": "2026-12-15T17:02:00+00:00"
-    },
-    {
-      "title": "Craig Named Comeback Player Of The Year",
-      "url": "https://fightingirish.com/news/2026/12/15/craig-named-comeback-player-of-the-year-award-winner",
-      "source": "Notre Dame Athletics",
-      "published_at": "2026-12-15T17:02:00+00:00"
     }
   ]
 }
