@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T06:22:40+00:00",
+  "updated_at": "2026-12-30T16:59:22+00:00",
   "status": "ok",
   "season": 2026,
   "week": 1,
@@ -1726,14 +1726,14 @@
       "date": "2026-12-30T16:30Z",
       "week": 1,
       "time_tbd": false,
-      "status": "12/30 - 11:30 AM EST",
-      "scheduled": true,
+      "status": "5:15 - 1st",
+      "scheduled": false,
       "away_id": "97",
       "home_id": "2",
       "away": "Louisville Cardinals",
       "home": "Auburn Tigers",
-      "away_score": null,
-      "home_score": null
+      "away_score": "7",
+      "home_score": "3"
     },
     {
       "id": "401874428",
