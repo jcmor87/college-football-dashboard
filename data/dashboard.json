@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T23:36:52+00:00",
+  "updated_at": "2026-12-30T06:22:40+00:00",
   "status": "ok",
   "season": 2026,
   "week": 1,
@@ -251,7 +251,7 @@
       "name": "Clemson Tigers",
       "abbreviation": "CLEM",
       "conference": "Atlantic Coast Conference",
-      "record": "8-4",
+      "record": "8-5",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/228/clemson-tigers"
     },
@@ -413,7 +413,7 @@
       "name": "Houston Cougars",
       "abbreviation": "HOU",
       "conference": "Big 12 Conference",
-      "record": "9-3",
+      "record": "9-4",
       "rank": 16,
       "url": "https://www.espn.com/college-football/team/_/id/248/houston-cougars"
     },
@@ -818,7 +818,7 @@
       "name": "Oklahoma State Cowboys",
       "abbreviation": "OKST",
       "conference": "Big 12 Conference",
-      "record": "8-4",
+      "record": "9-4",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/197/oklahoma-state-cowboys"
     },
@@ -845,7 +845,7 @@
       "name": "Oregon Ducks",
       "abbreviation": "ORE",
       "conference": "Big Ten Conference",
-      "record": "8-4",
+      "record": "9-4",
       "rank": 20,
       "url": "https://www.espn.com/college-football/team/_/id/2483/oregon-ducks"
     },
@@ -1698,28 +1698,28 @@
       "date": "2026-12-29T22:30Z",
       "week": 1,
       "time_tbd": false,
-      "status": "10:32 - 2nd",
+      "status": "Final",
       "scheduled": false,
       "away_id": "197",
       "home_id": "228",
       "away": "Oklahoma State Cowboys",
       "home": "Clemson Tigers",
-      "away_score": "14",
-      "home_score": "0"
+      "away_score": "44",
+      "home_score": "21"
     },
     {
       "id": "401874426",
       "date": "2026-12-30T02:00Z",
       "week": 1,
       "time_tbd": false,
-      "status": "12/29 - 9:00 PM EST",
-      "scheduled": true,
+      "status": "Final",
+      "scheduled": false,
       "away_id": "248",
       "home_id": "2483",
       "away": "Houston Cougars",
       "home": "Oregon Ducks",
-      "away_score": null,
-      "home_score": null
+      "away_score": "16",
+      "home_score": "38"
     },
     {
       "id": "401874427",
