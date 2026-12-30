@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T16:59:22+00:00",
+  "updated_at": "2026-12-30T23:37:40+00:00",
   "status": "ok",
   "season": 2026,
   "week": 1,
@@ -143,7 +143,7 @@
       "name": "Auburn Tigers",
       "abbreviation": "AUB",
       "conference": "Southeastern Conference",
-      "record": "8-4",
+      "record": "9-4",
       "rank": 23,
       "url": "https://www.espn.com/college-football/team/_/id/2/auburn-tigers"
     },
@@ -557,7 +557,7 @@
       "name": "Louisville Cardinals",
       "abbreviation": "LOU",
       "conference": "Atlantic Coast Conference",
-      "record": "8-4",
+      "record": "8-5",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/97/louisville-cardinals"
     },
@@ -1726,28 +1726,28 @@
       "date": "2026-12-30T16:30Z",
       "week": 1,
       "time_tbd": false,
-      "status": "5:15 - 1st",
+      "status": "Final",
       "scheduled": false,
       "away_id": "97",
       "home_id": "2",
       "away": "Louisville Cardinals",
       "home": "Auburn Tigers",
-      "away_score": "7",
-      "home_score": "3"
+      "away_score": "17",
+      "home_score": "61"
     },
     {
       "id": "401874428",
       "date": "2026-12-30T20:00Z",
       "week": 1,
       "time_tbd": false,
-      "status": "12/30 - 3:00 PM EST",
-      "scheduled": true,
+      "status": "2:00 - 4th",
+      "scheduled": false,
       "away_id": "213",
       "home_id": "96",
       "away": "Penn State Nittany Lions",
       "home": "Kentucky Wildcats",
-      "away_score": null,
-      "home_score": null
+      "away_score": "27",
+      "home_score": "20"
     },
     {
       "id": "401874299",
