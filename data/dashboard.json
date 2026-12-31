@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T23:37:40+00:00",
+  "updated_at": "2026-12-31T06:18:51+00:00",
   "status": "ok",
   "season": 2026,
   "week": 1,
@@ -512,7 +512,7 @@
       "name": "Kentucky Wildcats",
       "abbreviation": "UK",
       "conference": "Southeastern Conference",
-      "record": "8-4",
+      "record": "8-5",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/96/kentucky-wildcats"
     },
@@ -611,7 +611,7 @@
       "name": "Miami Hurricanes",
       "abbreviation": "MIA",
       "conference": "Atlantic Coast Conference",
-      "record": "12-2",
+      "record": "12-3",
       "rank": 6,
       "url": "https://www.espn.com/college-football/team/_/id/2390/miami-hurricanes"
     },
@@ -863,7 +863,7 @@
       "name": "Penn State Nittany Lions",
       "abbreviation": "PSU",
       "conference": "Big Ten Conference",
-      "record": "7-5",
+      "record": "8-5",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/213/penn-state-nittany-lions"
     },
@@ -1196,7 +1196,7 @@
       "name": "Utah Utes",
       "abbreviation": "UTAH",
       "conference": "Big 12 Conference",
-      "record": "13-0",
+      "record": "14-0",
       "rank": 2,
       "url": "https://www.espn.com/college-football/team/_/id/254/utah-utes"
     },
@@ -1740,7 +1740,7 @@
       "date": "2026-12-30T20:00Z",
       "week": 1,
       "time_tbd": false,
-      "status": "2:00 - 4th",
+      "status": "Final",
       "scheduled": false,
       "away_id": "213",
       "home_id": "96",
@@ -1754,14 +1754,14 @@
       "date": "2026-12-31T00:30Z",
       "week": 1,
       "time_tbd": false,
-      "status": "12/30 - 7:30 PM EST",
-      "scheduled": true,
+      "status": "Final",
+      "scheduled": false,
       "away_id": "2390",
       "home_id": "254",
       "away": "Miami Hurricanes",
       "home": "Utah Utes",
-      "away_score": null,
-      "home_score": null
+      "away_score": "18",
+      "home_score": "35"
     },
     {
       "id": "401874429",
@@ -1914,6 +1914,20 @@
       "home_id": "99",
       "away": "Iowa State Cyclones",
       "home": "LSU Tigers",
+      "away_score": null,
+      "home_score": null
+    },
+    {
+      "id": "401874301",
+      "date": "2027-01-16T00:30Z",
+      "week": 1,
+      "time_tbd": false,
+      "status": "1/15 - 7:30 PM EST",
+      "scheduled": true,
+      "away_id": "-2",
+      "home_id": "254",
+      "away": "TBD",
+      "home": "Utah Utes",
       "away_score": null,
       "home_score": null
     }
