@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T17:10:55+00:00",
+  "updated_at": "2026-12-31T23:36:08+00:00",
   "status": "ok",
   "season": 2026,
   "week": 1,
@@ -332,7 +332,7 @@
       "name": "Florida Gators",
       "abbreviation": "FLA",
       "conference": "Southeastern Conference",
-      "record": "8-4",
+      "record": "8-5",
       "rank": 18,
       "url": "https://www.espn.com/college-football/team/_/id/57/florida-gators"
     },
@@ -701,7 +701,7 @@
       "name": "Nebraska Cornhuskers",
       "abbreviation": "NEB",
       "conference": "Big Ten Conference",
-      "record": "7-5",
+      "record": "8-5",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/158/nebraska-cornhuskers"
     },
@@ -908,7 +908,7 @@
       "name": "SMU Mustangs",
       "abbreviation": "SMU",
       "conference": "Atlantic Coast Conference",
-      "record": "7-5",
+      "record": "7-6",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/2567/smu-mustangs"
     },
@@ -1124,7 +1124,7 @@
       "name": "UCLA Bruins",
       "abbreviation": "UCLA",
       "conference": "Big Ten Conference",
-      "record": "10-3",
+      "record": "11-3",
       "rank": 15,
       "url": "https://www.espn.com/college-football/team/_/id/26/ucla-bruins"
     },
@@ -1768,42 +1768,42 @@
       "date": "2026-12-31T17:00Z",
       "week": 1,
       "time_tbd": false,
-      "status": "10:21 - 1st",
+      "status": "Final",
       "scheduled": false,
       "away_id": "57",
       "home_id": "158",
       "away": "Florida Gators",
       "home": "Nebraska Cornhuskers",
-      "away_score": "0",
-      "home_score": "3"
+      "away_score": "18",
+      "home_score": "22"
     },
     {
       "id": "401874396",
       "date": "2026-12-31T19:00Z",
       "week": 1,
       "time_tbd": false,
-      "status": "12/31 - 2:00 PM EST",
-      "scheduled": true,
+      "status": "Final",
+      "scheduled": false,
       "away_id": "2567",
       "home_id": "26",
       "away": "SMU Mustangs",
       "home": "UCLA Bruins",
-      "away_score": null,
-      "home_score": null
+      "away_score": "0",
+      "home_score": "30"
     },
     {
       "id": "401874430",
       "date": "2026-12-31T20:45Z",
       "week": 1,
       "time_tbd": false,
-      "status": "12/31 - 3:45 PM EST",
-      "scheduled": true,
+      "status": "14:38 - 4th",
+      "scheduled": false,
       "away_id": "30",
       "home_id": "145",
       "away": "USC Trojans",
       "home": "Ole Miss Rebels",
-      "away_score": null,
-      "home_score": null
+      "away_score": "24",
+      "home_score": "28"
     },
     {
       "id": "401874431",

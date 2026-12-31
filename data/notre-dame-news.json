@@ -1,8 +1,14 @@
 {
-  "last_success_at": "2026-12-31T17:12:06.982503+00:00",
+  "last_success_at": "2026-12-31T23:37:19.838000+00:00",
   "status": "current",
   "failed_sources": [],
   "articles": [
+    {
+      "title": "Where to watch Notre Dame vs. Iowa: TV channel, kickoff time, odds, prediction for 2027 Cotton Bowl",
+      "url": "https://www.cbssports.com/college-football/news/notre-dame-iowa-where-to-watch-tv-channel-stream-kickoff-time-cotton-bowl-2027/",
+      "source": "CBS Sports",
+      "published_at": "2026-12-31T19:52:24+00:00"
+    },
     {
       "title": "Irish and Hawkeyes Square Off in Goodyear Cotton Bowl Classic",
       "url": "https://fightingirish.com/news/2026/12/31/irish-and-hawkeyes-square-off-in-goodyear-cotton-bowl-classic",
@@ -26,12 +32,6 @@
       "url": "https://ndnation.com/a-nice-matchup-in-dallas/",
       "source": "NDNation",
       "published_at": "2026-12-20T15:43:16+00:00"
-    },
-    {
-      "title": "Moore, Knapp, Traore Named AFCA All-Americans",
-      "url": "https://fightingirish.com/news/2026/12/17/moore-knapp-traore-named-afca-all-americans",
-      "source": "Notre Dame Athletics",
-      "published_at": "2026-12-17T16:40:10+00:00"
     }
   ]
 }
