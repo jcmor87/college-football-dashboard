@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T06:18:51+00:00",
+  "updated_at": "2026-12-31T17:10:55+00:00",
   "status": "ok",
   "season": 2026,
   "week": 1,
@@ -1768,14 +1768,14 @@
       "date": "2026-12-31T17:00Z",
       "week": 1,
       "time_tbd": false,
-      "status": "12/31 - 12:00 PM EST",
-      "scheduled": true,
+      "status": "10:21 - 1st",
+      "scheduled": false,
       "away_id": "57",
       "home_id": "158",
       "away": "Florida Gators",
       "home": "Nebraska Cornhuskers",
-      "away_score": null,
-      "home_score": null
+      "away_score": "0",
+      "home_score": "3"
     },
     {
       "id": "401874396",
