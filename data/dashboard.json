@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T23:36:08+00:00",
+  "updated_at": "2027-01-01T06:51:50+00:00",
   "status": "ok",
   "season": 2026,
   "week": 1,
@@ -170,7 +170,7 @@
       "name": "Baylor Bears",
       "abbreviation": "BAY",
       "conference": "Big 12 Conference",
-      "record": "6-6",
+      "record": "6-7",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/239/baylor-bears"
     },
@@ -674,7 +674,7 @@
       "name": "Missouri Tigers",
       "abbreviation": "MIZ",
       "conference": "Southeastern Conference",
-      "record": "7-5",
+      "record": "8-5",
       "rank": null,
       "url": "https://www.espn.com/college-football/team/_/id/142/missouri-tigers"
     },
@@ -836,7 +836,7 @@
       "name": "Ole Miss Rebels",
       "abbreviation": "MISS",
       "conference": "Southeastern Conference",
-      "record": "8-4",
+      "record": "9-4",
       "rank": 24,
       "url": "https://www.espn.com/college-football/team/_/id/145/ole-miss-rebels"
     },
@@ -1160,7 +1160,7 @@
       "name": "USC Trojans",
       "abbreviation": "USC",
       "conference": "Big Ten Conference",
-      "record": "9-3",
+      "record": "9-4",
       "rank": 12,
       "url": "https://www.espn.com/college-football/team/_/id/30/usc-trojans"
     },
@@ -1796,28 +1796,28 @@
       "date": "2026-12-31T20:45Z",
       "week": 1,
       "time_tbd": false,
-      "status": "14:38 - 4th",
+      "status": "Final",
       "scheduled": false,
       "away_id": "30",
       "home_id": "145",
       "away": "USC Trojans",
       "home": "Ole Miss Rebels",
       "away_score": "24",
-      "home_score": "28"
+      "home_score": "35"
     },
     {
       "id": "401874431",
       "date": "2027-01-01T00:30Z",
       "week": 1,
       "time_tbd": false,
-      "status": "12/31 - 7:30 PM EST",
-      "scheduled": true,
+      "status": "Final",
+      "scheduled": false,
       "away_id": "239",
       "home_id": "142",
       "away": "Baylor Bears",
       "home": "Missouri Tigers",
-      "away_score": null,
-      "home_score": null
+      "away_score": "28",
+      "home_score": "31"
     },
     {
       "id": "401874320",

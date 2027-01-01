@@ -19,9 +19,9 @@
     "recent_games": 3,
     "result_delay_hours": 24
   },
-  "cutoff": "2026-12-31T00:00:00+00:00",
+  "cutoff": "2027-01-01T00:00:00+00:00",
   "eligible": 138,
-  "completed_fbs_games": 804,
+  "completed_fbs_games": 807,
   "conflicting_games_excluded": 0,
   "profile_coverage": {
     "available": 138,
@@ -2186,13 +2186,13 @@
         },
         "recent": {
           "raw": -10.291667,
-          "percentile": 16.304348,
-          "points": 0.815217
+          "percentile": 17.753623,
+          "points": 0.887681
         }
       },
-      "rating": 21.195652,
-      "rank": 124,
-      "movement": -5
+      "rating": 21.268116,
+      "rank": 125,
+      "movement": -6
     },
     "113": {
       "games": 10,
@@ -2259,16 +2259,16 @@
         },
         "efficiency": {
           "raw": 0.073393,
-          "percentile": 80.797101,
-          "points": 12.119565
+          "percentile": 81.521739,
+          "points": 12.228261
         },
         "recent": {
           "raw": 2.444444,
-          "percentile": 61.956522,
-          "points": 3.097826
+          "percentile": 62.681159,
+          "points": 3.134058
         }
       },
-      "rating": 71.666667,
+      "rating": 71.811594,
       "rank": 28,
       "movement": 4
     },
@@ -2282,12 +2282,12 @@
       "baseline_margin": -9.727272727272727,
       "components": {
         "schedule": {
-          "raw": 0.509574,
-          "percentile": 55.434783,
-          "points": 16.630435
+          "raw": 0.512571,
+          "percentile": 57.971014,
+          "points": 17.391304
         },
         "margin": {
-          "raw": -4.597227,
+          "raw": -4.591784,
           "percentile": 30.072464,
           "points": 9.021739
         },
@@ -2307,9 +2307,9 @@
           "points": 3.586957
         }
       },
-      "rating": 36.322464,
-      "rank": 100,
-      "movement": 1
+      "rating": 37.083333,
+      "rank": 99,
+      "movement": 2
     },
     "127": {
       "games": 12,
@@ -2321,12 +2321,12 @@
       "baseline_margin": -6.583333333333333,
       "components": {
         "schedule": {
-          "raw": 0.569444,
-          "percentile": 92.391304,
-          "points": 27.717391
+          "raw": 0.572115,
+          "percentile": 93.115942,
+          "points": 27.934783
         },
         "margin": {
-          "raw": -2.343858,
+          "raw": -2.254481,
           "percentile": 42.391304,
           "points": 12.717391
         },
@@ -2346,7 +2346,7 @@
           "points": 1.721014
         }
       },
-      "rating": 53.115942,
+      "rating": 53.333333,
       "rank": 62,
       "movement": 0
     },
@@ -2360,14 +2360,14 @@
       "baseline_margin": -3.0833333333333335,
       "components": {
         "schedule": {
-          "raw": 0.534722,
-          "percentile": 71.376812,
-          "points": 21.413043
+          "raw": 0.539683,
+          "percentile": 79.347826,
+          "points": 23.804348
         },
         "margin": {
-          "raw": -1.051966,
-          "percentile": 48.913043,
-          "points": 14.673913
+          "raw": -0.960244,
+          "percentile": 50.362319,
+          "points": 15.108696
         },
         "results": {
           "raw": 0.5,
@@ -2376,8 +2376,8 @@
         },
         "efficiency": {
           "raw": 0.021914,
-          "percentile": 59.057971,
-          "points": 8.858696
+          "percentile": 58.333333,
+          "points": 8.75
         },
         "recent": {
           "raw": -19.222222,
@@ -2385,9 +2385,9 @@
           "points": 0.235507
         }
       },
-      "rating": 55.181159,
-      "rank": 56,
-      "movement": 1
+      "rating": 57.898551,
+      "rank": 49,
+      "movement": 8
     },
     "135": {
       "games": 12,
@@ -2399,14 +2399,14 @@
       "baseline_margin": -8.083333333333334,
       "components": {
         "schedule": {
-          "raw": 0.530907,
-          "percentile": 68.478261,
-          "points": 20.543478
+          "raw": 0.533654,
+          "percentile": 71.376812,
+          "points": 21.413043
         },
         "margin": {
-          "raw": -6.250183,
-          "percentile": 19.202899,
-          "points": 5.76087
+          "raw": -6.236532,
+          "percentile": 18.478261,
+          "points": 5.543478
         },
         "results": {
           "raw": 0.428571,
@@ -2420,13 +2420,13 @@
         },
         "recent": {
           "raw": -6.777778,
-          "percentile": 30.797101,
-          "points": 1.539855
+          "percentile": 31.521739,
+          "points": 1.576087
         }
       },
-      "rating": 37.934783,
-      "rank": 97,
-      "movement": -1
+      "rating": 38.623188,
+      "rank": 95,
+      "movement": 1
     },
     "142": {
       "games": 11,
@@ -2438,14 +2438,14 @@
       "baseline_margin": 3.1818181818181817,
       "components": {
         "schedule": {
-          "raw": 0.525291,
-          "percentile": 64.130435,
-          "points": 19.23913
+          "raw": 0.520629,
+          "percentile": 61.231884,
+          "points": 18.369565
         },
         "margin": {
-          "raw": 3.442651,
-          "percentile": 71.376812,
-          "points": 21.413043
+          "raw": 3.406544,
+          "percentile": 69.927536,
+          "points": 20.978261
         },
         "results": {
           "raw": 0.538462,
@@ -2463,9 +2463,9 @@
           "points": 0.706522
         }
       },
-      "rating": 56.775362,
-      "rank": 53,
-      "movement": 0
+      "rating": 55.471014,
+      "rank": 56,
+      "movement": -3
     },
     "145": {
       "games": 11,
@@ -2477,14 +2477,14 @@
       "baseline_margin": 7.909090909090909,
       "components": {
         "schedule": {
-          "raw": 0.56317,
+          "raw": 0.560839,
           "percentile": 89.492754,
           "points": 26.847826
         },
         "margin": {
-          "raw": 8.014325,
-          "percentile": 82.971014,
-          "points": 24.891304
+          "raw": 7.952316,
+          "percentile": 83.695652,
+          "points": 25.108696
         },
         "results": {
           "raw": 0.615385,
@@ -2502,7 +2502,7 @@
           "points": 0.416667
         }
       },
-      "rating": 77.282609,
+      "rating": 77.5,
       "rank": 21,
       "movement": 0
     },
@@ -2517,13 +2517,13 @@
       "components": {
         "schedule": {
           "raw": 0.53663,
-          "percentile": 72.101449,
-          "points": 21.630435
+          "percentile": 72.826087,
+          "points": 21.847826
         },
         "margin": {
           "raw": 3.349255,
-          "percentile": 69.202899,
-          "points": 20.76087
+          "percentile": 68.478261,
+          "points": 20.543478
         },
         "results": {
           "raw": 0.5,
@@ -2571,16 +2571,16 @@
         },
         "efficiency": {
           "raw": -0.003354,
-          "percentile": 48.913043,
-          "points": 7.336957
+          "percentile": 48.188406,
+          "points": 7.228261
         },
         "recent": {
           "raw": -7.777778,
-          "percentile": 27.173913,
-          "points": 1.358696
+          "percentile": 27.898551,
+          "points": 1.394928
         }
       },
-      "rating": 31.086957,
+      "rating": 31.014493,
       "rank": 108,
       "movement": -2
     },
@@ -2594,14 +2594,14 @@
       "baseline_margin": -6.818181818181818,
       "components": {
         "schedule": {
-          "raw": 0.482517,
-          "percentile": 36.594203,
-          "points": 10.978261
+          "raw": 0.477855,
+          "percentile": 35.144928,
+          "points": 10.543478
         },
         "margin": {
-          "raw": -5.115385,
-          "percentile": 24.275362,
-          "points": 7.282609
+          "raw": -5.304553,
+          "percentile": 22.826087,
+          "points": 6.847826
         },
         "results": {
           "raw": 0.384615,
@@ -2610,18 +2610,18 @@
         },
         "efficiency": {
           "raw": 0.069665,
-          "percentile": 78.623188,
-          "points": 11.793478
+          "percentile": 79.347826,
+          "points": 11.902174
         },
         "recent": {
           "raw": 2.041667,
-          "percentile": 60.507246,
-          "points": 3.025362
+          "percentile": 61.231884,
+          "points": 3.061594
         }
       },
-      "rating": 38.949275,
-      "rank": 94,
-      "movement": -4
+      "rating": 38.224638,
+      "rank": 97,
+      "movement": -7
     },
     "153": {
       "games": 12,
@@ -2633,14 +2633,14 @@
       "baseline_margin": -0.3333333333333333,
       "components": {
         "schedule": {
-          "raw": 0.538233,
-          "percentile": 75.724638,
-          "points": 22.717391
+          "raw": 0.534493,
+          "percentile": 72.101449,
+          "points": 21.630435
         },
         "margin": {
-          "raw": 1.812063,
-          "percentile": 60.507246,
-          "points": 18.152174
+          "raw": 1.637338,
+          "percentile": 59.782609,
+          "points": 17.934783
         },
         "results": {
           "raw": 0.428571,
@@ -2649,18 +2649,18 @@
         },
         "efficiency": {
           "raw": 0.009842,
-          "percentile": 52.536232,
-          "points": 7.880435
+          "percentile": 51.811594,
+          "points": 7.771739
         },
         "recent": {
           "raw": -3.888889,
-          "percentile": 40.217391,
-          "points": 2.01087
+          "percentile": 41.666667,
+          "points": 2.083333
         }
       },
-      "rating": 58.514493,
-      "rank": 49,
-      "movement": -5
+      "rating": 57.173913,
+      "rank": 52,
+      "movement": -8
     },
     "154": {
       "games": 12,
@@ -2672,12 +2672,12 @@
       "baseline_margin": 21.666666666666668,
       "components": {
         "schedule": {
-          "raw": 0.504274,
-          "percentile": 52.536232,
-          "points": 15.76087
+          "raw": 0.5,
+          "percentile": 50.362319,
+          "points": 15.108696
         },
         "margin": {
-          "raw": 13.296337,
+          "raw": 13.11978,
           "percentile": 97.463768,
           "points": 29.23913
         },
@@ -2693,13 +2693,13 @@
         },
         "recent": {
           "raw": -0.666667,
-          "percentile": 49.637681,
-          "points": 2.481884
+          "percentile": 50.362319,
+          "points": 2.518116
         }
       },
-      "rating": 81.73913,
-      "rank": 13,
-      "movement": -3
+      "rating": 81.123188,
+      "rank": 16,
+      "movement": -6
     },
     "158": {
       "games": 11,
@@ -2711,14 +2711,14 @@
       "baseline_margin": 9.636363636363637,
       "components": {
         "schedule": {
-          "raw": 0.527639,
-          "percentile": 66.304348,
-          "points": 19.891304
+          "raw": 0.530553,
+          "percentile": 68.478261,
+          "points": 20.543478
         },
         "margin": {
-          "raw": 7.067268,
-          "percentile": 81.521739,
-          "points": 24.456522
+          "raw": 7.153218,
+          "percentile": 82.246377,
+          "points": 24.673913
         },
         "results": {
           "raw": 0.538462,
@@ -2732,13 +2732,13 @@
         },
         "recent": {
           "raw": -7.041667,
-          "percentile": 28.623188,
-          "points": 1.431159
+          "percentile": 29.347826,
+          "points": 1.467391
         }
       },
-      "rating": 71.956522,
-      "rank": 26,
-      "movement": 0
+      "rating": 72.862319,
+      "rank": 27,
+      "movement": -1
     },
     "16": {
       "games": 11,
@@ -2789,12 +2789,12 @@
       "baseline_margin": -13.181818181818182,
       "components": {
         "schedule": {
-          "raw": 0.494846,
-          "percentile": 45.289855,
-          "points": 13.586957
+          "raw": 0.497344,
+          "percentile": 48.188406,
+          "points": 14.456522
         },
         "margin": {
-          "raw": -9.232836,
+          "raw": -9.228074,
           "percentile": 10.507246,
           "points": 3.152174
         },
@@ -2810,13 +2810,13 @@
         },
         "recent": {
           "raw": 3.041667,
-          "percentile": 64.130435,
-          "points": 3.206522
+          "percentile": 64.855072,
+          "points": 3.242754
         }
       },
-      "rating": 22.355072,
-      "rank": 121,
-      "movement": 1
+      "rating": 23.26087,
+      "rank": 119,
+      "movement": 3
     },
     "166": {
       "games": 11,
@@ -2844,16 +2844,16 @@
         },
         "efficiency": {
           "raw": 0.026219,
-          "percentile": 61.956522,
-          "points": 9.293478
+          "percentile": 61.231884,
+          "points": 9.184783
         },
         "recent": {
           "raw": -0.291667,
-          "percentile": 51.811594,
-          "points": 2.59058
+          "percentile": 52.536232,
+          "points": 2.626812
         }
       },
-      "rating": 17.391304,
+      "rating": 17.318841,
       "rank": 129,
       "movement": 0
     },
@@ -2868,8 +2868,8 @@
       "components": {
         "schedule": {
           "raw": 0.550719,
-          "percentile": 84.42029,
-          "points": 25.326087
+          "percentile": 85.144928,
+          "points": 25.543478
         },
         "margin": {
           "raw": 11.665293,
@@ -2883,18 +2883,18 @@
         },
         "efficiency": {
           "raw": 0.059531,
-          "percentile": 77.173913,
-          "points": 11.576087
+          "percentile": 77.898551,
+          "points": 11.684783
         },
         "recent": {
           "raw": 0.933333,
-          "percentile": 57.608696,
-          "points": 2.880435
+          "percentile": 58.333333,
+          "points": 2.916667
         }
       },
-      "rating": 87.644928,
-      "rank": 8,
-      "movement": 0
+      "rating": 88.007246,
+      "rank": 6,
+      "movement": 2
     },
     "183": {
       "games": 11,
@@ -2906,12 +2906,12 @@
       "baseline_margin": -6.545454545454546,
       "components": {
         "schedule": {
-          "raw": 0.497669,
-          "percentile": 47.463768,
-          "points": 14.23913
+          "raw": 0.49359,
+          "percentile": 43.115942,
+          "points": 12.934783
         },
         "margin": {
-          "raw": -4.316719,
+          "raw": -4.50157,
           "percentile": 30.797101,
           "points": 9.23913
         },
@@ -2922,18 +2922,18 @@
         },
         "efficiency": {
           "raw": 0.004494,
-          "percentile": 50.362319,
-          "points": 7.554348
+          "percentile": 49.637681,
+          "points": 7.445652
         },
         "recent": {
           "raw": -8.833333,
-          "percentile": 22.826087,
-          "points": 1.141304
+          "percentile": 24.275362,
+          "points": 1.213768
         }
       },
-      "rating": 38.043478,
-      "rank": 96,
-      "movement": -4
+      "rating": 36.702899,
+      "rank": 100,
+      "movement": -8
     },
     "189": {
       "games": 11,
@@ -2966,13 +2966,13 @@
         },
         "recent": {
           "raw": 0.958333,
-          "percentile": 58.333333,
-          "points": 2.916667
+          "percentile": 59.057971,
+          "points": 2.952899
         }
       },
-      "rating": 22.608696,
-      "rank": 120,
-      "movement": 1
+      "rating": 22.644928,
+      "rank": 121,
+      "movement": 0
     },
     "193": {
       "games": 12,
@@ -2990,13 +2990,13 @@
         },
         "margin": {
           "raw": 0.842308,
-          "percentile": 55.434783,
-          "points": 16.630435
+          "percentile": 56.15942,
+          "points": 16.847826
         },
         "results": {
           "raw": 0.642857,
-          "percentile": 77.536232,
-          "points": 15.507246
+          "percentile": 77.173913,
+          "points": 15.434783
         },
         "efficiency": {
           "raw": -0.059434,
@@ -3009,9 +3009,9 @@
           "points": 4.655797
         }
       },
-      "rating": 44.347826,
-      "rank": 77,
-      "movement": -1
+      "rating": 44.492754,
+      "rank": 78,
+      "movement": -2
     },
     "194": {
       "games": 12,
@@ -3023,19 +3023,19 @@
       "baseline_margin": 17.25,
       "components": {
         "schedule": {
-          "raw": 0.55554,
-          "percentile": 86.594203,
-          "points": 25.978261
+          "raw": 0.558211,
+          "percentile": 88.043478,
+          "points": 26.413043
         },
         "margin": {
-          "raw": 11.306258,
+          "raw": 11.39014,
           "percentile": 93.84058,
           "points": 28.152174
         },
         "results": {
           "raw": 0.642857,
-          "percentile": 77.536232,
-          "points": 15.507246
+          "percentile": 77.173913,
+          "points": 15.434783
         },
         "efficiency": {
           "raw": 0.054644,
@@ -3044,13 +3044,13 @@
         },
         "recent": {
           "raw": 0.0,
-          "percentile": 53.26087,
-          "points": 2.663043
+          "percentile": 53.985507,
+          "points": 2.699275
         }
       },
-      "rating": 83.442029,
-      "rank": 9,
-      "movement": 0
+      "rating": 83.84058,
+      "rank": 10,
+      "movement": -1
     },
     "195": {
       "games": 11,
@@ -3078,18 +3078,18 @@
         },
         "efficiency": {
           "raw": 0.032799,
-          "percentile": 67.028986,
-          "points": 10.054348
+          "percentile": 66.304348,
+          "points": 9.945652
         },
         "recent": {
           "raw": -7.958333,
-          "percentile": 26.449275,
-          "points": 1.322464
+          "percentile": 27.173913,
+          "points": 1.358696
         }
       },
-      "rating": 42.536232,
-      "rank": 81,
-      "movement": -1
+      "rating": 42.463768,
+      "rank": 80,
+      "movement": 0
     },
     "197": {
       "games": 12,
@@ -3101,19 +3101,19 @@
       "baseline_margin": 7.833333333333333,
       "components": {
         "schedule": {
-          "raw": 0.509844,
-          "percentile": 56.15942,
-          "points": 16.847826
+          "raw": 0.507708,
+          "percentile": 53.985507,
+          "points": 16.195652
         },
         "margin": {
-          "raw": 5.594823,
+          "raw": 5.548303,
           "percentile": 77.898551,
           "points": 23.369565
         },
         "results": {
           "raw": 0.642857,
-          "percentile": 77.536232,
-          "points": 15.507246
+          "percentile": 77.173913,
+          "points": 15.434783
         },
         "efficiency": {
           "raw": -0.032454,
@@ -3126,48 +3126,48 @@
           "points": 3.278986
         }
       },
-      "rating": 64.275362,
-      "rank": 37,
-      "movement": 11
+      "rating": 63.550725,
+      "rank": 40,
+      "movement": 8
     },
     "2": {
-      "games": 11,
-      "efficiency_games": 11,
-      "wins": 7,
+      "games": 12,
+      "efficiency_games": 12,
+      "wins": 8,
       "losses": 4,
       "ties": 0,
-      "baseline_win_pct": 0.6363636363636364,
-      "baseline_margin": 1.9090909090909092,
+      "baseline_win_pct": 0.6666666666666666,
+      "baseline_margin": 5.416666666666667,
       "components": {
         "schedule": {
-          "raw": 0.542541,
-          "percentile": 79.347826,
-          "points": 23.804348
+          "raw": 0.548611,
+          "percentile": 83.695652,
+          "points": 25.108696
         },
         "margin": {
-          "raw": 2.91405,
-          "percentile": 66.304348,
-          "points": 19.891304
+          "raw": 5.134066,
+          "percentile": 76.449275,
+          "points": 22.934783
         },
         "results": {
-          "raw": 0.615385,
-          "percentile": 72.101449,
-          "points": 14.42029
+          "raw": 0.642857,
+          "percentile": 77.173913,
+          "points": 15.434783
         },
         "efficiency": {
-          "raw": 0.014839,
-          "percentile": 53.26087,
-          "points": 7.98913
+          "raw": 0.043587,
+          "percentile": 69.202899,
+          "points": 10.380435
         },
         "recent": {
-          "raw": 15.916667,
-          "percentile": 96.73913,
-          "points": 4.836957
+          "raw": 23.555556,
+          "percentile": 99.637681,
+          "points": 4.981884
         }
       },
-      "rating": 70.942029,
-      "rank": 30,
-      "movement": 0
+      "rating": 78.84058,
+      "rank": 18,
+      "movement": 12
     },
     "2005": {
       "games": 12,
@@ -3185,8 +3185,8 @@
         },
         "margin": {
           "raw": 5.454408,
-          "percentile": 76.449275,
-          "points": 22.934783
+          "percentile": 77.173913,
+          "points": 23.152174
         },
         "results": {
           "raw": 0.714286,
@@ -3204,9 +3204,9 @@
           "points": 3.351449
         }
       },
-      "rating": 76.594203,
-      "rank": 22,
-      "movement": 0
+      "rating": 76.811594,
+      "rank": 23,
+      "movement": -1
     },
     "2006": {
       "games": 11,
@@ -3257,19 +3257,19 @@
       "baseline_margin": 4.75,
       "components": {
         "schedule": {
-          "raw": 0.563309,
-          "percentile": 90.217391,
-          "points": 27.065217
+          "raw": 0.55957,
+          "percentile": 88.768116,
+          "points": 26.630435
         },
         "margin": {
-          "raw": 3.673327,
-          "percentile": 72.101449,
-          "points": 21.630435
+          "raw": 3.647686,
+          "percentile": 71.376812,
+          "points": 21.413043
         },
         "results": {
           "raw": 0.642857,
-          "percentile": 77.536232,
-          "points": 15.507246
+          "percentile": 77.173913,
+          "points": 15.434783
         },
         "efficiency": {
           "raw": 0.149621,
@@ -3278,13 +3278,13 @@
         },
         "recent": {
           "raw": 10.0,
-          "percentile": 85.144928,
-          "points": 4.257246
+          "percentile": 85.869565,
+          "points": 4.293478
         }
       },
-      "rating": 82.862319,
-      "rank": 10,
-      "movement": 2
+      "rating": 82.173913,
+      "rank": 12,
+      "movement": 0
     },
     "202": {
       "games": 12,
@@ -3302,13 +3302,13 @@
         },
         "margin": {
           "raw": 2.749621,
-          "percentile": 64.855072,
-          "points": 19.456522
+          "percentile": 65.57971,
+          "points": 19.673913
         },
         "results": {
           "raw": 0.571429,
-          "percentile": 63.043478,
-          "points": 12.608696
+          "percentile": 63.405797,
+          "points": 12.681159
         },
         "efficiency": {
           "raw": -0.049517,
@@ -3321,9 +3321,9 @@
           "points": 3.460145
         }
       },
-      "rating": 41.992754,
-      "rank": 83,
-      "movement": 3
+      "rating": 42.282609,
+      "rank": 82,
+      "movement": 4
     },
     "2026": {
       "games": 12,
@@ -3341,28 +3341,28 @@
         },
         "margin": {
           "raw": -3.075482,
-          "percentile": 38.768116,
-          "points": 11.630435
+          "percentile": 39.492754,
+          "points": 11.847826
         },
         "results": {
           "raw": 0.571429,
-          "percentile": 63.043478,
-          "points": 12.608696
+          "percentile": 63.405797,
+          "points": 12.681159
         },
         "efficiency": {
           "raw": 0.006316,
-          "percentile": 51.086957,
-          "points": 7.663043
+          "percentile": 50.362319,
+          "points": 7.554348
         },
         "recent": {
           "raw": 10.777778,
-          "percentile": 87.318841,
-          "points": 4.365942
+          "percentile": 88.043478,
+          "points": 4.402174
         }
       },
-      "rating": 39.202899,
-      "rank": 90,
-      "movement": 3
+      "rating": 39.42029,
+      "rank": 91,
+      "movement": 2
     },
     "2032": {
       "games": 11,
@@ -3395,13 +3395,13 @@
         },
         "recent": {
           "raw": -2.625,
-          "percentile": 44.565217,
-          "points": 2.228261
+          "percentile": 46.014493,
+          "points": 2.300725
         }
       },
-      "rating": 21.304348,
-      "rank": 123,
-      "movement": 0
+      "rating": 21.376812,
+      "rank": 124,
+      "movement": -1
     },
     "204": {
       "games": 12,
@@ -3413,14 +3413,14 @@
       "baseline_margin": 6.666666666666667,
       "components": {
         "schedule": {
-          "raw": 0.480082,
-          "percentile": 34.42029,
-          "points": 10.326087
+          "raw": 0.475809,
+          "percentile": 33.695652,
+          "points": 10.108696
         },
         "margin": {
-          "raw": 2.84591,
-          "percentile": 65.57971,
-          "points": 19.673913
+          "raw": 2.726862,
+          "percentile": 64.855072,
+          "points": 19.456522
         },
         "results": {
           "raw": 0.5,
@@ -3429,18 +3429,18 @@
         },
         "efficiency": {
           "raw": -0.002976,
-          "percentile": 49.637681,
-          "points": 7.445652
+          "percentile": 48.913043,
+          "points": 7.336957
         },
         "recent": {
           "raw": 2.888889,
-          "percentile": 63.405797,
-          "points": 3.17029
+          "percentile": 64.130435,
+          "points": 3.206522
         }
       },
-      "rating": 50.615942,
-      "rank": 64,
-      "movement": 0
+      "rating": 50.108696,
+      "rank": 67,
+      "movement": -3
     },
     "2050": {
       "games": 11,
@@ -3473,11 +3473,11 @@
         },
         "recent": {
           "raw": 0.208333,
-          "percentile": 54.710145,
-          "points": 2.735507
+          "percentile": 55.434783,
+          "points": 2.771739
         }
       },
-      "rating": 16.34058,
+      "rating": 16.376812,
       "rank": 131,
       "movement": 1
     },
@@ -3491,19 +3491,19 @@
       "baseline_margin": 1,
       "components": {
         "schedule": {
-          "raw": 0.489878,
-          "percentile": 40.217391,
-          "points": 12.065217
+          "raw": 0.492625,
+          "percentile": 42.391304,
+          "points": 12.717391
         },
         "margin": {
-          "raw": 1.413297,
+          "raw": 1.426947,
           "percentile": 59.057971,
           "points": 17.717391
         },
         "results": {
           "raw": 0.571429,
-          "percentile": 63.043478,
-          "points": 12.608696
+          "percentile": 63.405797,
+          "points": 12.681159
         },
         "efficiency": {
           "raw": -0.020906,
@@ -3512,13 +3512,13 @@
         },
         "recent": {
           "raw": -3.777778,
-          "percentile": 41.666667,
-          "points": 2.083333
+          "percentile": 43.115942,
+          "points": 2.155797
         }
       },
-      "rating": 50.398551,
-      "rank": 66,
-      "movement": -1
+      "rating": 51.195652,
+      "rank": 64,
+      "movement": 1
     },
     "21": {
       "games": 13,
@@ -3531,13 +3531,13 @@
       "components": {
         "schedule": {
           "raw": 0.536989,
-          "percentile": 73.550725,
-          "points": 22.065217
+          "percentile": 74.275362,
+          "points": 22.282609
         },
         "margin": {
           "raw": -5.144048,
-          "percentile": 23.550725,
-          "points": 7.065217
+          "percentile": 24.275362,
+          "points": 7.282609
         },
         "results": {
           "raw": 0.4,
@@ -3551,13 +3551,13 @@
         },
         "recent": {
           "raw": -6.9,
-          "percentile": 30.072464,
-          "points": 1.503623
+          "percentile": 30.797101,
+          "points": 1.539855
         }
       },
-      "rating": 39.094203,
-      "rank": 91,
-      "movement": 3
+      "rating": 39.565217,
+      "rank": 90,
+      "movement": 4
     },
     "2116": {
       "games": 12,
@@ -3569,14 +3569,14 @@
       "baseline_margin": -0.8333333333333334,
       "components": {
         "schedule": {
-          "raw": 0.481303,
-          "percentile": 35.144928,
-          "points": 10.543478
+          "raw": 0.47703,
+          "percentile": 34.42029,
+          "points": 10.326087
         },
         "margin": {
-          "raw": -0.895604,
-          "percentile": 50.362319,
-          "points": 15.108696
+          "raw": -1.015751,
+          "percentile": 48.913043,
+          "points": 14.673913
         },
         "results": {
           "raw": 0.5,
@@ -3594,9 +3594,9 @@
           "points": 4.800725
         }
       },
-      "rating": 42.681159,
-      "rank": 80,
-      "movement": 2
+      "rating": 42.028986,
+      "rank": 84,
+      "movement": -2
     },
     "2117": {
       "games": 12,
@@ -3609,8 +3609,8 @@
       "components": {
         "schedule": {
           "raw": 0.500076,
-          "percentile": 50.362319,
-          "points": 15.108696
+          "percentile": 51.086957,
+          "points": 15.326087
         },
         "margin": {
           "raw": -2.593871,
@@ -3629,52 +3629,52 @@
         },
         "recent": {
           "raw": -10.333333,
-          "percentile": 15.57971,
-          "points": 0.778986
+          "percentile": 17.028986,
+          "points": 0.851449
         }
       },
-      "rating": 42.173913,
-      "rank": 82,
-      "movement": -1
+      "rating": 42.463768,
+      "rank": 80,
+      "movement": 1
     },
     "213": {
-      "games": 12,
-      "efficiency_games": 12,
-      "wins": 7,
+      "games": 13,
+      "efficiency_games": 13,
+      "wins": 8,
       "losses": 5,
       "ties": 0,
-      "baseline_win_pct": 0.5833333333333334,
-      "baseline_margin": 9.5,
+      "baseline_win_pct": 0.6153846153846154,
+      "baseline_margin": 9.307692307692308,
       "components": {
         "schedule": {
-          "raw": 0.471688,
-          "percentile": 30.797101,
-          "points": 9.23913
+          "raw": 0.482742,
+          "percentile": 36.594203,
+          "points": 10.978261
         },
         "margin": {
-          "raw": 4.581685,
+          "raw": 4.674794,
           "percentile": 75.0,
           "points": 22.5
         },
         "results": {
-          "raw": 0.571429,
-          "percentile": 63.043478,
-          "points": 12.608696
+          "raw": 0.6,
+          "percentile": 69.565217,
+          "points": 13.913043
         },
         "efficiency": {
-          "raw": 0.084847,
+          "raw": 0.082353,
           "percentile": 84.42029,
           "points": 12.663043
         },
         "recent": {
-          "raw": 3.222222,
-          "percentile": 64.855072,
-          "points": 3.242754
+          "raw": -5.966667,
+          "percentile": 35.144928,
+          "points": 1.757246
         }
       },
-      "rating": 60.253623,
-      "rank": 45,
-      "movement": 1
+      "rating": 61.811594,
+      "rank": 43,
+      "movement": 3
     },
     "2132": {
       "games": 12,
@@ -3686,12 +3686,12 @@
       "baseline_margin": -6.916666666666667,
       "components": {
         "schedule": {
-          "raw": 0.594857,
-          "percentile": 96.014493,
-          "points": 28.804348
+          "raw": 0.590583,
+          "percentile": 95.289855,
+          "points": 28.586957
         },
         "margin": {
-          "raw": -3.356068,
+          "raw": -3.477314,
           "percentile": 35.144928,
           "points": 10.543478
         },
@@ -3707,11 +3707,11 @@
         },
         "recent": {
           "raw": -5.0,
-          "percentile": 37.318841,
-          "points": 1.865942
+          "percentile": 38.768116,
+          "points": 1.938406
         }
       },
-      "rating": 54.347826,
+      "rating": 54.202899,
       "rank": 59,
       "movement": 0
     },
@@ -3725,12 +3725,12 @@
       "baseline_margin": -7.363636363636363,
       "components": {
         "schedule": {
-          "raw": 0.450716,
+          "raw": 0.453713,
           "percentile": 18.478261,
           "points": 5.543478
         },
         "margin": {
-          "raw": -6.422998,
+          "raw": -6.411774,
           "percentile": 17.753623,
           "points": 5.326087
         },
@@ -3746,13 +3746,13 @@
         },
         "recent": {
           "raw": -1.791667,
-          "percentile": 48.188406,
-          "points": 2.40942
+          "percentile": 48.913043,
+          "points": 2.445652
         }
       },
-      "rating": 20.688406,
-      "rank": 125,
-      "movement": 1
+      "rating": 20.724638,
+      "rank": 126,
+      "movement": 0
     },
     "2199": {
       "games": 11,
@@ -3785,11 +3785,11 @@
         },
         "recent": {
           "raw": -3.875,
-          "percentile": 40.942029,
-          "points": 2.047101
+          "percentile": 42.391304,
+          "points": 2.119565
         }
       },
-      "rating": 15.036232,
+      "rating": 15.108696,
       "rank": 134,
       "movement": 0
     },
@@ -3803,14 +3803,14 @@
       "baseline_margin": -2.1666666666666665,
       "components": {
         "schedule": {
-          "raw": 0.476801,
-          "percentile": 33.695652,
-          "points": 10.108696
+          "raw": 0.473062,
+          "percentile": 30.797101,
+          "points": 9.23913
         },
         "margin": {
-          "raw": -3.067179,
-          "percentile": 39.492754,
-          "points": 11.847826
+          "raw": -3.232381,
+          "percentile": 38.043478,
+          "points": 11.413043
         },
         "results": {
           "raw": 0.428571,
@@ -3828,9 +3828,9 @@
           "points": 0.09058
         }
       },
-      "rating": 33.224638,
-      "rank": 105,
-      "movement": 0
+      "rating": 31.92029,
+      "rank": 106,
+      "movement": -1
     },
     "2226": {
       "games": 12,
@@ -3843,8 +3843,8 @@
       "components": {
         "schedule": {
           "raw": 0.493971,
-          "percentile": 43.84058,
-          "points": 13.152174
+          "percentile": 44.565217,
+          "points": 13.369565
         },
         "margin": {
           "raw": 0.431404,
@@ -3853,13 +3853,13 @@
         },
         "results": {
           "raw": 0.571429,
-          "percentile": 63.043478,
-          "points": 12.608696
+          "percentile": 63.405797,
+          "points": 12.681159
         },
         "efficiency": {
           "raw": 0.072681,
-          "percentile": 80.072464,
-          "points": 12.01087
+          "percentile": 80.797101,
+          "points": 12.119565
         },
         "recent": {
           "raw": 8.222222,
@@ -3867,9 +3867,9 @@
           "points": 4.112319
         }
       },
-      "rating": 57.862319,
-      "rank": 50,
-      "movement": -1
+      "rating": 58.26087,
+      "rank": 48,
+      "movement": 1
     },
     "2229": {
       "games": 11,
@@ -3882,8 +3882,8 @@
       "components": {
         "schedule": {
           "raw": 0.44622,
-          "percentile": 17.028986,
-          "points": 5.108696
+          "percentile": 17.753623,
+          "points": 5.326087
         },
         "margin": {
           "raw": -2.715071,
@@ -3897,16 +3897,16 @@
         },
         "efficiency": {
           "raw": 0.019597,
-          "percentile": 58.333333,
-          "points": 8.75
+          "percentile": 57.608696,
+          "points": 8.641304
         },
         "recent": {
           "raw": -0.458333,
-          "percentile": 51.086957,
-          "points": 2.554348
+          "percentile": 51.811594,
+          "points": 2.59058
         }
       },
-      "rating": 34.565217,
+      "rating": 34.710145,
       "rank": 103,
       "movement": 1
     },
@@ -3936,18 +3936,18 @@
         },
         "efficiency": {
           "raw": 0.092293,
-          "percentile": 85.869565,
-          "points": 12.880435
+          "percentile": 86.594203,
+          "points": 12.98913
         },
         "recent": {
           "raw": -9.291667,
-          "percentile": 19.927536,
-          "points": 0.996377
+          "percentile": 21.376812,
+          "points": 1.068841
         }
       },
-      "rating": 41.92029,
-      "rank": 84,
-      "movement": 0
+      "rating": 42.101449,
+      "rank": 83,
+      "movement": 1
     },
     "228": {
       "games": 12,
@@ -3970,8 +3970,8 @@
         },
         "results": {
           "raw": 0.571429,
-          "percentile": 63.043478,
-          "points": 12.608696
+          "percentile": 63.405797,
+          "points": 12.681159
         },
         "efficiency": {
           "raw": -0.016129,
@@ -3980,13 +3980,13 @@
         },
         "recent": {
           "raw": -0.777778,
-          "percentile": 48.913043,
-          "points": 2.445652
+          "percentile": 49.637681,
+          "points": 2.481884
         }
       },
-      "rating": 46.521739,
-      "rank": 74,
-      "movement": -6
+      "rating": 46.630435,
+      "rank": 73,
+      "movement": -5
     },
     "2294": {
       "games": 12,
@@ -3999,8 +3999,8 @@
       "components": {
         "schedule": {
           "raw": 0.526709,
-          "percentile": 65.57971,
-          "points": 19.673913
+          "percentile": 64.855072,
+          "points": 19.456522
         },
         "margin": {
           "raw": 10.13956,
@@ -4014,8 +4014,8 @@
         },
         "efficiency": {
           "raw": 0.090361,
-          "percentile": 85.144928,
-          "points": 12.771739
+          "percentile": 85.869565,
+          "points": 12.880435
         },
         "recent": {
           "raw": 3.777778,
@@ -4023,9 +4023,9 @@
           "points": 3.315217
         }
       },
-      "rating": 81.811594,
-      "rank": 12,
-      "movement": 1
+      "rating": 81.702899,
+      "rank": 14,
+      "movement": -1
     },
     "23": {
       "games": 12,
@@ -4038,8 +4038,8 @@
       "components": {
         "schedule": {
           "raw": 0.500992,
-          "percentile": 51.811594,
-          "points": 15.543478
+          "percentile": 52.536232,
+          "points": 15.76087
         },
         "margin": {
           "raw": -3.662173,
@@ -4058,11 +4058,11 @@
         },
         "recent": {
           "raw": -7.666667,
-          "percentile": 27.898551,
-          "points": 1.394928
+          "percentile": 28.623188,
+          "points": 1.431159
         }
       },
-      "rating": 36.15942,
+      "rating": 36.413043,
       "rank": 101,
       "movement": 1
     },
@@ -4077,8 +4077,8 @@
       "components": {
         "schedule": {
           "raw": 0.517483,
-          "percentile": 60.507246,
-          "points": 18.152174
+          "percentile": 59.782609,
+          "points": 17.934783
         },
         "margin": {
           "raw": 0.009419,
@@ -4097,13 +4097,13 @@
         },
         "recent": {
           "raw": 10.083333,
-          "percentile": 85.869565,
-          "points": 4.293478
+          "percentile": 86.594203,
+          "points": 4.32971
         }
       },
-      "rating": 48.224638,
-      "rank": 70,
-      "movement": 0
+      "rating": 48.043478,
+      "rank": 69,
+      "movement": 1
     },
     "2306": {
       "games": 11,
@@ -4115,14 +4115,14 @@
       "baseline_margin": -5.636363636363637,
       "components": {
         "schedule": {
-          "raw": 0.446387,
-          "percentile": 17.753623,
-          "points": 5.326087
+          "raw": 0.441725,
+          "percentile": 15.57971,
+          "points": 4.673913
         },
         "margin": {
-          "raw": -4.986578,
-          "percentile": 25.724638,
-          "points": 7.717391
+          "raw": -5.111774,
+          "percentile": 25.0,
+          "points": 7.5
         },
         "results": {
           "raw": 0.307692,
@@ -4131,18 +4131,18 @@
         },
         "efficiency": {
           "raw": 0.025526,
-          "percentile": 61.231884,
-          "points": 9.184783
+          "percentile": 60.507246,
+          "points": 9.076087
         },
         "recent": {
           "raw": -9.541667,
-          "percentile": 18.478261,
-          "points": 0.923913
+          "percentile": 19.927536,
+          "points": 0.996377
         }
       },
-      "rating": 26.702899,
-      "rank": 113,
-      "movement": 2
+      "rating": 25.797101,
+      "rank": 115,
+      "movement": 0
     },
     "2309": {
       "games": 11,
@@ -4233,23 +4233,23 @@
       "components": {
         "schedule": {
           "raw": 0.471154,
-          "percentile": 30.072464,
-          "points": 9.021739
+          "percentile": 29.347826,
+          "points": 8.804348
         },
         "margin": {
           "raw": 3.052015,
-          "percentile": 67.028986,
-          "points": 20.108696
+          "percentile": 66.304348,
+          "points": 19.891304
         },
         "results": {
           "raw": 0.642857,
-          "percentile": 77.536232,
-          "points": 15.507246
+          "percentile": 77.173913,
+          "points": 15.434783
         },
         "efficiency": {
           "raw": 0.032404,
-          "percentile": 66.304348,
-          "points": 9.945652
+          "percentile": 65.57971,
+          "points": 9.836957
         },
         "recent": {
           "raw": -16.333333,
@@ -4257,9 +4257,9 @@
           "points": 0.344203
         }
       },
-      "rating": 54.927536,
-      "rank": 57,
-      "movement": 3
+      "rating": 54.311594,
+      "rank": 58,
+      "movement": 2
     },
     "235": {
       "games": 11,
@@ -4272,8 +4272,8 @@
       "components": {
         "schedule": {
           "raw": 0.470696,
-          "percentile": 29.347826,
-          "points": 8.804348
+          "percentile": 28.623188,
+          "points": 8.586957
         },
         "margin": {
           "raw": 5.017818,
@@ -4287,18 +4287,18 @@
         },
         "efficiency": {
           "raw": 0.093153,
-          "percentile": 86.594203,
-          "points": 12.98913
+          "percentile": 87.318841,
+          "points": 13.097826
         },
         "recent": {
           "raw": -8.875,
-          "percentile": 22.101449,
-          "points": 1.105072
+          "percentile": 23.550725,
+          "points": 1.177536
         }
       },
-      "rating": 60.036232,
-      "rank": 47,
-      "movement": -2
+      "rating": 60.0,
+      "rank": 45,
+      "movement": 0
     },
     "238": {
       "games": 11,
@@ -4310,14 +4310,14 @@
       "baseline_margin": -10.272727272727273,
       "components": {
         "schedule": {
-          "raw": 0.555361,
+          "raw": 0.554196,
           "percentile": 85.869565,
           "points": 25.76087
         },
         "margin": {
-          "raw": -6.256279,
-          "percentile": 18.478261,
-          "points": 5.543478
+          "raw": -6.139717,
+          "percentile": 19.927536,
+          "points": 5.978261
         },
         "results": {
           "raw": 0.307692,
@@ -4331,13 +4331,13 @@
         },
         "recent": {
           "raw": -3.25,
-          "percentile": 43.115942,
-          "points": 2.155797
+          "percentile": 44.565217,
+          "points": 2.228261
         }
       },
-      "rating": 38.695652,
-      "rank": 95,
-      "movement": 1
+      "rating": 39.202899,
+      "rank": 93,
+      "movement": 3
     },
     "239": {
       "games": 11,
@@ -4349,12 +4349,12 @@
       "baseline_margin": 5.363636363636363,
       "components": {
         "schedule": {
-          "raw": 0.538711,
-          "percentile": 76.811594,
-          "points": 23.043478
+          "raw": 0.536963,
+          "percentile": 73.550725,
+          "points": 22.065217
         },
         "margin": {
-          "raw": 4.352381,
+          "raw": 4.359445,
           "percentile": 74.275362,
           "points": 22.282609
         },
@@ -4365,8 +4365,8 @@
         },
         "efficiency": {
           "raw": 0.022022,
-          "percentile": 59.782609,
-          "points": 8.967391
+          "percentile": 59.057971,
+          "points": 8.858696
         },
         "recent": {
           "raw": -21.458333,
@@ -4374,7 +4374,7 @@
           "points": 0.163043
         }
       },
-      "rating": 63.224638,
+      "rating": 62.137681,
       "rank": 42,
       "movement": -1
     },
@@ -4404,16 +4404,16 @@
         },
         "efficiency": {
           "raw": 0.119013,
-          "percentile": 91.666667,
-          "points": 13.75
+          "percentile": 92.391304,
+          "points": 13.858696
         },
         "recent": {
           "raw": -5.8,
-          "percentile": 35.869565,
-          "points": 1.793478
+          "percentile": 36.594203,
+          "points": 1.82971
         }
       },
-      "rating": 93.514493,
+      "rating": 93.65942,
       "rank": 1,
       "movement": 0
     },
@@ -4433,8 +4433,8 @@
         },
         "margin": {
           "raw": -5.249402,
-          "percentile": 22.826087,
-          "points": 6.847826
+          "percentile": 23.550725,
+          "points": 7.065217
         },
         "results": {
           "raw": 0.5,
@@ -4448,13 +4448,13 @@
         },
         "recent": {
           "raw": 0.666667,
-          "percentile": 56.15942,
-          "points": 2.807971
+          "percentile": 56.884058,
+          "points": 2.844203
         }
       },
-      "rating": 23.405797,
-      "rank": 119,
-      "movement": 1
+      "rating": 23.65942,
+      "rank": 118,
+      "movement": 2
     },
     "24": {
       "games": 12,
@@ -4466,19 +4466,19 @@
       "baseline_margin": -10.833333333333334,
       "components": {
         "schedule": {
-          "raw": 0.540904,
-          "percentile": 77.898551,
-          "points": 23.369565
+          "raw": 0.537164,
+          "percentile": 75.0,
+          "points": 22.5
         },
         "margin": {
-          "raw": -3.131282,
-          "percentile": 38.043478,
-          "points": 11.413043
+          "raw": -3.296484,
+          "percentile": 37.318841,
+          "points": 11.195652
         },
         "results": {
           "raw": 0.571429,
-          "percentile": 63.043478,
-          "points": 12.608696
+          "percentile": 63.405797,
+          "points": 12.681159
         },
         "efficiency": {
           "raw": -0.164634,
@@ -4487,11 +4487,11 @@
         },
         "recent": {
           "raw": 22.0,
-          "percentile": 99.637681,
-          "points": 4.981884
+          "percentile": 98.913043,
+          "points": 4.945652
         }
       },
-      "rating": 52.753623,
+      "rating": 51.702899,
       "rank": 63,
       "movement": -5
     },
@@ -4506,8 +4506,8 @@
       "components": {
         "schedule": {
           "raw": 0.538711,
-          "percentile": 76.811594,
-          "points": 23.043478
+          "percentile": 77.898551,
+          "points": 23.369565
         },
         "margin": {
           "raw": -8.728179,
@@ -4530,9 +4530,9 @@
           "points": 4.184783
         }
       },
-      "rating": 31.847826,
-      "rank": 106,
-      "movement": 2
+      "rating": 32.173913,
+      "rank": 105,
+      "movement": 3
     },
     "2426": {
       "games": 11,
@@ -4570,8 +4570,8 @@
         }
       },
       "rating": 53.623188,
-      "rank": 61,
-      "movement": 2
+      "rank": 60,
+      "movement": 3
     },
     "2429": {
       "games": 11,
@@ -4584,8 +4584,8 @@
       "components": {
         "schedule": {
           "raw": 0.490676,
-          "percentile": 41.666667,
-          "points": 12.5
+          "percentile": 40.942029,
+          "points": 12.282609
         },
         "margin": {
           "raw": -11.499189,
@@ -4608,7 +4608,7 @@
           "points": 3.75
         }
       },
-      "rating": 19.021739,
+      "rating": 18.804348,
       "rank": 128,
       "movement": -1
     },
@@ -4643,11 +4643,11 @@
         },
         "recent": {
           "raw": 2.833333,
-          "percentile": 62.681159,
-          "points": 3.134058
+          "percentile": 63.405797,
+          "points": 3.17029
         }
       },
-      "rating": 17.065217,
+      "rating": 17.101449,
       "rank": 130,
       "movement": 0
     },
@@ -4662,18 +4662,18 @@
       "components": {
         "schedule": {
           "raw": 0.49049,
-          "percentile": 40.942029,
-          "points": 12.282609
+          "percentile": 40.217391,
+          "points": 12.065217
         },
         "margin": {
           "raw": 3.15119,
-          "percentile": 67.753623,
-          "points": 20.326087
+          "percentile": 67.028986,
+          "points": 20.108696
         },
         "results": {
           "raw": 0.666667,
-          "percentile": 80.797101,
-          "points": 16.15942
+          "percentile": 81.521739,
+          "points": 16.304348
         },
         "efficiency": {
           "raw": 0.04507,
@@ -4686,7 +4686,7 @@
           "points": 4.619565
         }
       },
-      "rating": 63.985507,
+      "rating": 63.695652,
       "rank": 39,
       "movement": 1
     },
@@ -4716,8 +4716,8 @@
         },
         "efficiency": {
           "raw": 0.030864,
-          "percentile": 65.57971,
-          "points": 9.836957
+          "percentile": 64.855072,
+          "points": 9.728261
         },
         "recent": {
           "raw": 5.375,
@@ -4725,7 +4725,7 @@
           "points": 3.713768
         }
       },
-      "rating": 47.101449,
+      "rating": 46.992754,
       "rank": 72,
       "movement": -1
     },
@@ -4740,13 +4740,13 @@
       "components": {
         "schedule": {
           "raw": 0.497176,
-          "percentile": 46.73913,
-          "points": 14.021739
+          "percentile": 47.463768,
+          "points": 14.23913
         },
         "margin": {
           "raw": 8.026129,
-          "percentile": 83.695652,
-          "points": 25.108696
+          "percentile": 84.42029,
+          "points": 25.326087
         },
         "results": {
           "raw": 0.714286,
@@ -4755,18 +4755,18 @@
         },
         "efficiency": {
           "raw": 0.026669,
-          "percentile": 63.405797,
-          "points": 9.51087
+          "percentile": 62.681159,
+          "points": 9.402174
         },
         "recent": {
           "raw": -9.555556,
-          "percentile": 17.753623,
-          "points": 0.887681
+          "percentile": 19.202899,
+          "points": 0.960145
         }
       },
-      "rating": 66.630435,
-      "rank": 35,
-      "movement": 0
+      "rating": 67.028986,
+      "rank": 34,
+      "movement": 1
     },
     "245": {
       "games": 11,
@@ -4778,12 +4778,12 @@
       "baseline_margin": -1.8181818181818181,
       "components": {
         "schedule": {
-          "raw": 0.536946,
-          "percentile": 72.826087,
-          "points": 21.847826
+          "raw": 0.532867,
+          "percentile": 69.927536,
+          "points": 20.978261
         },
         "margin": {
-          "raw": -1.518691,
+          "raw": -1.545379,
           "percentile": 46.014493,
           "points": 13.804348
         },
@@ -4794,8 +4794,8 @@
         },
         "efficiency": {
           "raw": 0.038539,
-          "percentile": 67.753623,
-          "points": 10.163043
+          "percentile": 67.028986,
+          "points": 10.054348
         },
         "recent": {
           "raw": -15.958333,
@@ -4803,9 +4803,9 @@
           "points": 0.380435
         }
       },
-      "rating": 49.746377,
-      "rank": 67,
-      "movement": 2
+      "rating": 48.768116,
+      "rank": 68,
+      "movement": 1
     },
     "2459": {
       "games": 11,
@@ -4847,82 +4847,82 @@
       "movement": 2
     },
     "248": {
-      "games": 11,
-      "efficiency_games": 11,
+      "games": 12,
+      "efficiency_games": 12,
       "wins": 8,
-      "losses": 3,
-      "ties": 0,
-      "baseline_win_pct": 0.7272727272727273,
-      "baseline_margin": 4.7272727272727275,
-      "components": {
-        "schedule": {
-          "raw": 0.560523,
-          "percentile": 88.768116,
-          "points": 26.630435
-        },
-        "margin": {
-          "raw": 5.579618,
-          "percentile": 77.173913,
-          "points": 23.152174
-        },
-        "results": {
-          "raw": 0.692308,
-          "percentile": 82.246377,
-          "points": 16.449275
-        },
-        "efficiency": {
-          "raw": 0.081319,
-          "percentile": 82.246377,
-          "points": 12.336957
-        },
-        "recent": {
-          "raw": -8.333333,
-          "percentile": 23.550725,
-          "points": 1.177536
-        }
-      },
-      "rating": 79.746377,
-      "rank": 18,
-      "movement": 0
-    },
-    "2483": {
-      "games": 11,
-      "efficiency_games": 11,
-      "wins": 7,
       "losses": 4,
       "ties": 0,
-      "baseline_win_pct": 0.6363636363636364,
-      "baseline_margin": 7.2727272727272725,
+      "baseline_win_pct": 0.6666666666666666,
+      "baseline_margin": 2.5,
       "components": {
         "schedule": {
-          "raw": 0.615967,
+          "raw": 0.565095,
+          "percentile": 90.942029,
+          "points": 27.282609
+        },
+        "margin": {
+          "raw": 4.07431,
+          "percentile": 73.550725,
+          "points": 22.065217
+        },
+        "results": {
+          "raw": 0.642857,
+          "percentile": 77.173913,
+          "points": 15.434783
+        },
+        "efficiency": {
+          "raw": 0.05529,
+          "percentile": 75.724638,
+          "points": 11.358696
+        },
+        "recent": {
+          "raw": -10.444444,
+          "percentile": 15.942029,
+          "points": 0.797101
+        }
+      },
+      "rating": 76.938406,
+      "rank": 22,
+      "movement": -4
+    },
+    "2483": {
+      "games": 12,
+      "efficiency_games": 12,
+      "wins": 8,
+      "losses": 4,
+      "ties": 0,
+      "baseline_win_pct": 0.6666666666666666,
+      "baseline_margin": 8.5,
+      "components": {
+        "schedule": {
+          "raw": 0.622329,
           "percentile": 98.913043,
           "points": 29.673913
         },
         "margin": {
-          "raw": 8.644244,
-          "percentile": 85.869565,
-          "points": 25.76087
+          "raw": 9.782247,
+          "percentile": 88.768116,
+          "points": 26.630435
         },
         "results": {
-          "raw": 0.615385,
-          "percentile": 72.101449,
-          "points": 14.42029
+          "raw": 0.642857,
+          "percentile": 77.173913,
+          "points": 15.434783
         },
         "efficiency": {
-          "raw": -0.003807,
-          "percentile": 48.188406,
-          "points": 7.228261
+          "raw": 0.016926,
+          "percentile": 55.434783,
+          "points": 8.315217
         },
         "recent": {
-          "raw": 12.333333,
-          "percentile": 90.217391,
-          "points": 4.51087
+          "raw": 9.333333,
+          "percentile": 84.42029,
+          "points": 4.221014
         }
       },
-      "rating": 81.594203,
-      "rank": 15,
-      "movement": 2
+      "rating": 84.275362,
+      "rank": 9,
+      "movement": 8
     },
     "249": {
       "games": 13,
@@ -4940,13 +4940,13 @@
         },
         "margin": {
           "raw": 3.771039,
-          "percentile": 72.826087,
-          "points": 21.847826
+          "percentile": 72.101449,
+          "points": 21.630435
         },
         "results": {
           "raw": 0.6,
-          "percentile": 68.478261,
-          "points": 13.695652
+          "percentile": 69.565217,
+          "points": 13.913043
         },
         "efficiency": {
           "raw": 0.054882,
@@ -4974,8 +4974,8 @@
       "components": {
         "schedule": {
           "raw": 0.537712,
-          "percentile": 74.275362,
-          "points": 22.282609
+          "percentile": 76.449275,
+          "points": 22.934783
         },
         "margin": {
           "raw": -9.546546,
@@ -4998,9 +4998,9 @@
           "points": 3.967391
         }
       },
-      "rating": 37.681159,
-      "rank": 98,
-      "movement": -8
+      "rating": 38.333333,
+      "rank": 96,
+      "movement": -6
     },
     "2509": {
       "games": 11,
@@ -5012,14 +5012,14 @@
       "baseline_margin": -11.909090909090908,
       "components": {
         "schedule": {
-          "raw": 0.625208,
+          "raw": 0.628205,
           "percentile": 99.637681,
           "points": 29.891304
         },
         "margin": {
-          "raw": -4.645081,
-          "percentile": 28.623188,
-          "points": 8.586957
+          "raw": -4.635217,
+          "percentile": 29.347826,
+          "points": 8.804348
         },
         "results": {
           "raw": 0.230769,
@@ -5037,7 +5037,7 @@
           "points": 0.199275
         }
       },
-      "rating": 41.630435,
+      "rating": 41.847826,
       "rank": 85,
       "movement": 0
     },
@@ -5057,8 +5057,8 @@
         },
         "margin": {
           "raw": 12.588386,
-          "percentile": 96.014493,
-          "points": 28.804348
+          "percentile": 96.73913,
+          "points": 29.021739
         },
         "results": {
           "raw": 0.75,
@@ -5067,16 +5067,16 @@
         },
         "efficiency": {
           "raw": 0.057277,
-          "percentile": 75.724638,
-          "points": 11.358696
+          "percentile": 76.449275,
+          "points": 11.467391
         },
         "recent": {
           "raw": -5.30303,
-          "percentile": 36.594203,
-          "points": 1.82971
+          "percentile": 38.043478,
+          "points": 1.902174
         }
       },
-      "rating": 90.217391,
+      "rating": 90.615942,
       "rank": 3,
       "movement": 0
     },
@@ -5091,13 +5091,13 @@
       "components": {
         "schedule": {
           "raw": 0.565476,
-          "percentile": 90.942029,
-          "points": 27.282609
+          "percentile": 91.666667,
+          "points": 27.5
         },
         "margin": {
           "raw": 9.25536,
-          "percentile": 88.768116,
-          "points": 26.630435
+          "percentile": 88.043478,
+          "points": 26.413043
         },
         "results": {
           "raw": 0.785714,
@@ -5106,8 +5106,8 @@
         },
         "efficiency": {
           "raw": 0.081748,
-          "percentile": 82.971014,
-          "points": 12.445652
+          "percentile": 83.695652,
+          "points": 12.554348
         },
         "recent": {
           "raw": 6.0,
@@ -5115,9 +5115,9 @@
           "points": 3.822464
         }
       },
-      "rating": 89.166667,
-      "rank": 5,
-      "movement": -1
+      "rating": 89.275362,
+      "rank": 4,
+      "movement": 0
     },
     "2534": {
       "games": 11,
@@ -5168,14 +5168,14 @@
       "baseline_margin": 15.583333333333334,
       "components": {
         "schedule": {
-          "raw": 0.544109,
-          "percentile": 80.072464,
-          "points": 24.021739
+          "raw": 0.539301,
+          "percentile": 78.623188,
+          "points": 23.586957
         },
         "margin": {
-          "raw": 12.708181,
-          "percentile": 96.73913,
-          "points": 29.021739
+          "raw": 12.581441,
+          "percentile": 96.014493,
+          "points": 28.804348
         },
         "results": {
           "raw": 0.928571,
@@ -5189,13 +5189,13 @@
         },
         "recent": {
           "raw": 0.777778,
-          "percentile": 56.884058,
-          "points": 2.844203
+          "percentile": 57.608696,
+          "points": 2.880435
         }
       },
-      "rating": 89.782609,
-      "rank": 4,
-      "movement": 1
+      "rating": 89.166667,
+      "rank": 5,
+      "movement": 0
     },
     "256": {
       "games": 12,
@@ -5208,13 +5208,13 @@
       "components": {
         "schedule": {
           "raw": 0.472146,
-          "percentile": 31.521739,
-          "points": 9.456522
+          "percentile": 30.072464,
+          "points": 9.021739
         },
         "margin": {
           "raw": 9.043053,
-          "percentile": 88.043478,
-          "points": 26.413043
+          "percentile": 87.318841,
+          "points": 26.195652
         },
         "results": {
           "raw": 0.714286,
@@ -5228,11 +5228,11 @@
         },
         "recent": {
           "raw": -8,
-          "percentile": 25.724638,
-          "points": 1.286232
+          "percentile": 26.449275,
+          "points": 1.322464
         }
       },
-      "rating": 65.181159,
+      "rating": 64.565217,
       "rank": 36,
       "movement": 0
     },
@@ -5246,14 +5246,14 @@
       "baseline_margin": 1.5454545454545454,
       "components": {
         "schedule": {
-          "raw": 0.513403,
-          "percentile": 58.333333,
-          "points": 17.5
+          "raw": 0.509324,
+          "percentile": 54.710145,
+          "points": 16.413043
         },
         "margin": {
-          "raw": 1.840659,
-          "percentile": 61.231884,
-          "points": 18.369565
+          "raw": 1.656593,
+          "percentile": 60.507246,
+          "points": 18.152174
         },
         "results": {
           "raw": 0.538462,
@@ -5262,8 +5262,8 @@
         },
         "efficiency": {
           "raw": 0.062517,
-          "percentile": 77.898551,
-          "points": 11.684783
+          "percentile": 78.623188,
+          "points": 11.793478
         },
         "recent": {
           "raw": -25.416667,
@@ -5271,9 +5271,9 @@
           "points": 0.054348
         }
       },
-      "rating": 58.84058,
-      "rank": 48,
-      "movement": -1
+      "rating": 57.644928,
+      "rank": 50,
+      "movement": -3
     },
     "2572": {
       "games": 11,
@@ -5285,12 +5285,12 @@
       "baseline_margin": -11.818181818181818,
       "components": {
         "schedule": {
-          "raw": 0.470196,
-          "percentile": 28.623188,
-          "points": 8.586957
+          "raw": 0.47311,
+          "percentile": 31.521739,
+          "points": 9.456522
         },
         "margin": {
-          "raw": -9.84877,
+          "raw": -9.699634,
           "percentile": 8.333333,
           "points": 2.5
         },
@@ -5310,9 +5310,9 @@
           "points": 3.894928
         }
       },
-      "rating": 20.543478,
-      "rank": 126,
-      "movement": -1
+      "rating": 21.413043,
+      "rank": 123,
+      "movement": 2
     },
     "2579": {
       "games": 12,
@@ -5324,12 +5324,12 @@
       "baseline_margin": 1.0833333333333333,
       "components": {
         "schedule": {
-          "raw": 0.541132,
-          "percentile": 78.623188,
-          "points": 23.586957
+          "raw": 0.537393,
+          "percentile": 75.724638,
+          "points": 22.717391
         },
         "margin": {
-          "raw": -0.303297,
+          "raw": -0.331502,
           "percentile": 51.086957,
           "points": 15.326087
         },
@@ -5340,16 +5340,16 @@
         },
         "efficiency": {
           "raw": 0.041916,
-          "percentile": 68.478261,
-          "points": 10.271739
+          "percentile": 67.753623,
+          "points": 10.163043
         },
         "recent": {
           "raw": -9.222222,
-          "percentile": 20.652174,
-          "points": 1.032609
+          "percentile": 22.101449,
+          "points": 1.105072
         }
       },
-      "rating": 60.217391,
+      "rating": 59.311594,
       "rank": 46,
       "movement": 3
     },
@@ -5384,13 +5384,13 @@
         },
         "recent": {
           "raw": 11.111111,
-          "percentile": 88.768116,
-          "points": 4.438406
+          "percentile": 89.492754,
+          "points": 4.474638
         }
       },
-      "rating": 44.601449,
-      "rank": 75,
-      "movement": 0
+      "rating": 44.637681,
+      "rank": 77,
+      "movement": -2
     },
     "259": {
       "games": 12,
@@ -5403,8 +5403,8 @@
       "components": {
         "schedule": {
           "raw": 0.443681,
-          "percentile": 15.57971,
-          "points": 4.673913
+          "percentile": 16.304348,
+          "points": 4.891304
         },
         "margin": {
           "raw": -5.394042,
@@ -5427,9 +5427,9 @@
           "points": 0.307971
         }
       },
-      "rating": 26.485507,
-      "rank": 114,
-      "movement": -1
+      "rating": 26.702899,
+      "rank": 113,
+      "movement": 0
     },
     "26": {
       "games": 13,
@@ -5441,14 +5441,14 @@
       "baseline_margin": 10.461538461538462,
       "components": {
         "schedule": {
-          "raw": 0.494717,
-          "percentile": 44.565217,
-          "points": 13.369565
+          "raw": 0.496689,
+          "percentile": 46.73913,
+          "points": 14.021739
         },
         "margin": {
-          "raw": 6.807532,
-          "percentile": 80.797101,
-          "points": 24.23913
+          "raw": 6.881021,
+          "percentile": 81.521739,
+          "points": 24.456522
         },
         "results": {
           "raw": 0.733333,
@@ -5457,8 +5457,8 @@
         },
         "efficiency": {
           "raw": 0.103505,
-          "percentile": 88.768116,
-          "points": 13.315217
+          "percentile": 89.492754,
+          "points": 13.423913
         },
         "recent": {
           "raw": -29.333333,
@@ -5466,9 +5466,9 @@
           "points": 0.018116
         }
       },
-      "rating": 69.130435,
-      "rank": 33,
-      "movement": 0
+      "rating": 70.108696,
+      "rank": 32,
+      "movement": 1
     },
     "2623": {
       "games": 11,
@@ -5501,11 +5501,11 @@
         },
         "recent": {
           "raw": 1.041667,
-          "percentile": 59.057971,
-          "points": 2.952899
+          "percentile": 59.782609,
+          "points": 2.98913
         }
       },
-      "rating": 12.862319,
+      "rating": 12.898551,
       "rank": 136,
       "movement": 0
     },
@@ -5520,8 +5520,8 @@
       "components": {
         "schedule": {
           "raw": 0.532884,
-          "percentile": 69.927536,
-          "points": 20.978261
+          "percentile": 70.652174,
+          "points": 21.195652
         },
         "margin": {
           "raw": 0.736813,
@@ -5535,8 +5535,8 @@
         },
         "efficiency": {
           "raw": 0.082472,
-          "percentile": 83.695652,
-          "points": 12.554348
+          "percentile": 85.144928,
+          "points": 12.771739
         },
         "recent": {
           "raw": -12.666667,
@@ -5544,7 +5544,7 @@
           "points": 0.634058
         }
       },
-      "rating": 56.449275,
+      "rating": 56.884058,
       "rank": 54,
       "movement": 0
     },
@@ -5558,12 +5558,12 @@
       "baseline_margin": 12.583333333333334,
       "components": {
         "schedule": {
-          "raw": 0.530128,
-          "percentile": 67.753623,
-          "points": 20.326087
+          "raw": 0.527991,
+          "percentile": 66.304348,
+          "points": 19.891304
         },
         "margin": {
-          "raw": 10.813919,
+          "raw": 10.900366,
           "percentile": 93.115942,
           "points": 27.934783
         },
@@ -5579,11 +5579,11 @@
         },
         "recent": {
           "raw": -4.222222,
-          "percentile": 38.405797,
-          "points": 1.92029
+          "percentile": 39.855072,
+          "points": 1.992754
         }
       },
-      "rating": 78.315217,
+      "rating": 77.952899,
       "rank": 20,
       "movement": 0
     },
@@ -5598,13 +5598,13 @@
       "components": {
         "schedule": {
           "raw": 0.538166,
-          "percentile": 75.0,
-          "points": 22.5
+          "percentile": 77.173913,
+          "points": 23.152174
         },
         "margin": {
           "raw": 0.993793,
-          "percentile": 56.884058,
-          "points": 17.065217
+          "percentile": 57.608696,
+          "points": 17.282609
         },
         "results": {
           "raw": 0.733333,
@@ -5613,18 +5613,18 @@
         },
         "efficiency": {
           "raw": 0.027371,
-          "percentile": 64.130435,
-          "points": 9.619565
+          "percentile": 63.405797,
+          "points": 9.51087
         },
         "recent": {
           "raw": -8.066667,
-          "percentile": 25.0,
-          "points": 1.25
+          "percentile": 25.724638,
+          "points": 1.286232
         }
       },
-      "rating": 68.623188,
-      "rank": 34,
-      "movement": 0
+      "rating": 69.42029,
+      "rank": 33,
+      "movement": 1
     },
     "2638": {
       "games": 11,
@@ -5675,19 +5675,19 @@
       "baseline_margin": 3.5,
       "components": {
         "schedule": {
-          "raw": 0.522207,
-          "percentile": 61.956522,
-          "points": 18.586957
+          "raw": 0.527091,
+          "percentile": 65.57971,
+          "points": 19.673913
         },
         "margin": {
-          "raw": 3.376996,
-          "percentile": 69.927536,
-          "points": 20.978261
+          "raw": 3.459634,
+          "percentile": 70.652174,
+          "points": 21.195652
         },
         "results": {
           "raw": 0.642857,
-          "percentile": 77.536232,
-          "points": 15.507246
+          "percentile": 77.173913,
+          "points": 15.434783
         },
         "efficiency": {
           "raw": 0.043733,
@@ -5700,9 +5700,9 @@
           "points": 3.967391
         }
       },
-      "rating": 69.528986,
-      "rank": 32,
-      "movement": -1
+      "rating": 70.76087,
+      "rank": 30,
+      "movement": 1
     },
     "2641": {
       "games": 13,
@@ -5714,12 +5714,12 @@
       "baseline_margin": 11.615384615384615,
       "components": {
         "schedule": {
-          "raw": 0.549098,
-          "percentile": 83.695652,
-          "points": 25.108696
+          "raw": 0.54466,
+          "percentile": 80.797101,
+          "points": 24.23913
         },
         "margin": {
-          "raw": 10.57832,
+          "raw": 10.461561,
           "percentile": 91.666667,
           "points": 27.5
         },
@@ -5739,7 +5739,7 @@
           "points": 1.612319
         }
       },
-      "rating": 79.202899,
+      "rating": 78.333333,
       "rank": 19,
       "movement": 0
     },
@@ -5759,8 +5759,8 @@
         },
         "margin": {
           "raw": 3.234661,
-          "percentile": 68.478261,
-          "points": 20.543478
+          "percentile": 67.753623,
+          "points": 20.326087
         },
         "results": {
           "raw": 0.733333,
@@ -5769,18 +5769,18 @@
         },
         "efficiency": {
           "raw": 0.107619,
-          "percentile": 90.217391,
-          "points": 13.532609
+          "percentile": 90.942029,
+          "points": 13.641304
         },
         "recent": {
           "raw": -10.233333,
-          "percentile": 17.028986,
-          "points": 0.851449
+          "percentile": 18.478261,
+          "points": 0.923913
         }
       },
-      "rating": 57.137681,
-      "rank": 51,
-      "movement": 0
+      "rating": 57.101449,
+      "rank": 53,
+      "movement": -2
     },
     "265": {
       "games": 11,
@@ -5813,11 +5813,11 @@
         },
         "recent": {
           "raw": 16.625,
-          "percentile": 97.463768,
-          "points": 4.873188
+          "percentile": 96.73913,
+          "points": 4.836957
         }
       },
-      "rating": 24.891304,
+      "rating": 24.855072,
       "rank": 116,
       "movement": 0
     },
@@ -5832,13 +5832,13 @@
       "components": {
         "schedule": {
           "raw": 0.455877,
-          "percentile": 20.652174,
-          "points": 6.195652
+          "percentile": 19.927536,
+          "points": 5.978261
         },
         "margin": {
           "raw": -8.907248,
-          "percentile": 11.231884,
-          "points": 3.369565
+          "percentile": 11.956522,
+          "points": 3.586957
         },
         "results": {
           "raw": 0.307692,
@@ -5876,8 +5876,8 @@
         },
         "margin": {
           "raw": -4.965865,
-          "percentile": 26.449275,
-          "points": 7.934783
+          "percentile": 25.724638,
+          "points": 7.717391
         },
         "results": {
           "raw": 0.466667,
@@ -5891,11 +5891,11 @@
         },
         "recent": {
           "raw": 0.133333,
-          "percentile": 53.985507,
-          "points": 2.699275
+          "percentile": 54.710145,
+          "points": 2.735507
         }
       },
-      "rating": 30.652174,
+      "rating": 30.471014,
       "rank": 109,
       "movement": 1
     },
@@ -5910,8 +5910,8 @@
       "components": {
         "schedule": {
           "raw": 0.454518,
-          "percentile": 19.927536,
-          "points": 5.978261
+          "percentile": 19.202899,
+          "points": 5.76087
         },
         "margin": {
           "raw": 0.351258,
@@ -5920,13 +5920,13 @@
         },
         "results": {
           "raw": 0.571429,
-          "percentile": 63.043478,
-          "points": 12.608696
+          "percentile": 63.405797,
+          "points": 12.681159
         },
         "efficiency": {
           "raw": 0.076123,
-          "percentile": 81.521739,
-          "points": 12.228261
+          "percentile": 82.971014,
+          "points": 12.445652
         },
         "recent": {
           "raw": -14.222222,
@@ -5934,9 +5934,9 @@
           "points": 0.48913
         }
       },
-      "rating": 47.065217,
-      "rank": 73,
-      "movement": -1
+      "rating": 47.137681,
+      "rank": 70,
+      "movement": 2
     },
     "275": {
       "games": 11,
@@ -5948,14 +5948,14 @@
       "baseline_margin": 8.909090909090908,
       "components": {
         "schedule": {
-          "raw": 0.520646,
-          "percentile": 61.231884,
-          "points": 18.369565
+          "raw": 0.523144,
+          "percentile": 61.956522,
+          "points": 18.586957
         },
         "margin": {
-          "raw": 6.369178,
-          "percentile": 79.347826,
-          "points": 23.804348
+          "raw": 6.37292,
+          "percentile": 80.072464,
+          "points": 24.021739
         },
         "results": {
           "raw": 0.615385,
@@ -5964,18 +5964,18 @@
         },
         "efficiency": {
           "raw": 0.071642,
-          "percentile": 79.347826,
-          "points": 11.902174
+          "percentile": 80.072464,
+          "points": 12.01087
         },
         "recent": {
           "raw": 12,
-          "percentile": 89.492754,
-          "points": 4.474638
+          "percentile": 90.217391,
+          "points": 4.51087
         }
       },
-      "rating": 72.971014,
-      "rank": 25,
-      "movement": 0
+      "rating": 73.550725,
+      "rank": 26,
+      "movement": -1
     },
     "2751": {
       "games": 12,
@@ -5998,8 +5998,8 @@
         },
         "results": {
           "raw": 0.571429,
-          "percentile": 63.043478,
-          "points": 12.608696
+          "percentile": 63.405797,
+          "points": 12.681159
         },
         "efficiency": {
           "raw": -0.142669,
@@ -6008,13 +6008,13 @@
         },
         "recent": {
           "raw": -2.666667,
-          "percentile": 43.84058,
-          "points": 2.192029
+          "percentile": 45.289855,
+          "points": 2.264493
         }
       },
-      "rating": 37.572464,
-      "rank": 99,
-      "movement": 1
+      "rating": 37.717391,
+      "rank": 98,
+      "movement": 2
     },
     "276": {
       "games": 12,
@@ -6026,32 +6026,32 @@
       "baseline_margin": -5.25,
       "components": {
         "schedule": {
-          "raw": 0.454212,
-          "percentile": 19.202899,
-          "points": 5.76087
+          "raw": 0.45696,
+          "percentile": 20.652174,
+          "points": 6.195652
         },
         "margin": {
-          "raw": -3.781563,
+          "raw": -3.767912,
           "percentile": 32.246377,
           "points": 9.673913
         },
         "results": {
           "raw": 0.571429,
-          "percentile": 63.043478,
-          "points": 12.608696
+          "percentile": 63.405797,
+          "points": 12.681159
         },
         "efficiency": {
           "raw": 0.015037,
-          "percentile": 53.985507,
-          "points": 8.097826
+          "percentile": 52.536232,
+          "points": 7.880435
         },
         "recent": {
           "raw": 16.666667,
-          "percentile": 98.188406,
-          "points": 4.90942
+          "percentile": 97.463768,
+          "points": 4.873188
         }
       },
-      "rating": 41.050725,
+      "rating": 41.304348,
       "rank": 86,
       "movement": 1
     },
@@ -6065,14 +6065,14 @@
       "baseline_margin": -6.454545454545454,
       "components": {
         "schedule": {
-          "raw": 0.548035,
-          "percentile": 82.971014,
-          "points": 24.891304
+          "raw": 0.543373,
+          "percentile": 80.072464,
+          "points": 24.021739
         },
         "margin": {
-          "raw": -3.351047,
-          "percentile": 35.869565,
-          "points": 10.76087
+          "raw": -3.482522,
+          "percentile": 34.42029,
+          "points": 10.326087
         },
         "results": {
           "raw": 0.384615,
@@ -6090,9 +6090,9 @@
           "points": 0.561594
         }
       },
-      "rating": 48.442029,
-      "rank": 69,
-      "movement": 5
+      "rating": 47.137681,
+      "rank": 70,
+      "movement": 4
     },
     "278": {
       "games": 13,
@@ -6110,8 +6110,8 @@
         },
         "margin": {
           "raw": 1.696841,
-          "percentile": 59.782609,
-          "points": 17.934783
+          "percentile": 61.231884,
+          "points": 18.369565
         },
         "results": {
           "raw": 0.533333,
@@ -6120,18 +6120,18 @@
         },
         "efficiency": {
           "raw": 0.058973,
-          "percentile": 76.449275,
-          "points": 11.467391
+          "percentile": 77.173913,
+          "points": 11.576087
         },
         "recent": {
           "raw": -2.366667,
-          "percentile": 46.014493,
-          "points": 2.300725
+          "percentile": 47.463768,
+          "points": 2.373188
         }
       },
-      "rating": 44.130435,
-      "rank": 78,
-      "movement": -1
+      "rating": 44.746377,
+      "rank": 76,
+      "movement": 1
     },
     "290": {
       "games": 13,
@@ -6143,24 +6143,24 @@
       "baseline_margin": 12,
       "components": {
         "schedule": {
-          "raw": 0.56847,
-          "percentile": 91.666667,
-          "points": 27.5
+          "raw": 0.564525,
+          "percentile": 90.217391,
+          "points": 27.065217
         },
         "margin": {
-          "raw": 8.956822,
-          "percentile": 87.318841,
-          "points": 26.195652
+          "raw": 8.845559,
+          "percentile": 85.869565,
+          "points": 25.76087
         },
         "results": {
           "raw": 0.666667,
-          "percentile": 80.797101,
-          "points": 16.15942
+          "percentile": 81.521739,
+          "points": 16.304348
         },
         "efficiency": {
           "raw": 0.103839,
-          "percentile": 89.492754,
-          "points": 13.423913
+          "percentile": 90.217391,
+          "points": 13.532609
         },
         "recent": {
           "raw": 13.2,
@@ -6168,9 +6168,9 @@
           "points": 4.728261
         }
       },
-      "rating": 88.007246,
-      "rank": 6,
-      "movement": 0
+      "rating": 87.391304,
+      "rank": 8,
+      "movement": -2
     },
     "295": {
       "games": 11,
@@ -6183,8 +6183,8 @@
       "components": {
         "schedule": {
           "raw": 0.491425,
-          "percentile": 42.391304,
-          "points": 12.717391
+          "percentile": 41.666667,
+          "points": 12.5
         },
         "margin": {
           "raw": -9.892465,
@@ -6198,16 +6198,16 @@
         },
         "efficiency": {
           "raw": 0.016198,
-          "percentile": 54.710145,
-          "points": 8.206522
+          "percentile": 53.26087,
+          "points": 7.98913
         },
         "recent": {
           "raw": 11,
-          "percentile": 88.043478,
-          "points": 4.402174
+          "percentile": 88.768116,
+          "points": 4.438406
         }
       },
-      "rating": 29.202899,
+      "rating": 28.804348,
       "rank": 112,
       "movement": -5
     },
@@ -6221,12 +6221,12 @@
       "baseline_margin": 9.083333333333334,
       "components": {
         "schedule": {
-          "raw": 0.581273,
+          "raw": 0.586233,
           "percentile": 94.565217,
           "points": 28.369565
         },
         "margin": {
-          "raw": 8.923663,
+          "raw": 9.010134,
           "percentile": 86.594203,
           "points": 25.978261
         },
@@ -6237,16 +6237,16 @@
         },
         "efficiency": {
           "raw": 0.094878,
-          "percentile": 88.043478,
-          "points": 13.206522
+          "percentile": 88.768116,
+          "points": 13.315217
         },
         "recent": {
           "raw": 2.333333,
-          "percentile": 61.231884,
-          "points": 3.061594
+          "percentile": 61.956522,
+          "points": 3.097826
         }
       },
-      "rating": 87.717391,
+      "rating": 87.862319,
       "rank": 7,
       "movement": 0
     },
@@ -6266,8 +6266,8 @@
         },
         "margin": {
           "raw": 3.398974,
-          "percentile": 70.652174,
-          "points": 21.195652
+          "percentile": 69.202899,
+          "points": 20.76087
         },
         "results": {
           "raw": 0.714286,
@@ -6276,18 +6276,18 @@
         },
         "efficiency": {
           "raw": 0.026452,
-          "percentile": 62.681159,
-          "points": 9.402174
+          "percentile": 61.956522,
+          "points": 9.293478
         },
         "recent": {
           "raw": 0.333333,
-          "percentile": 55.434783,
-          "points": 2.771739
+          "percentile": 56.15942,
+          "points": 2.807971
         }
       },
-      "rating": 54.057971,
-      "rank": 60,
-      "movement": 0
+      "rating": 53.550725,
+      "rank": 61,
+      "movement": -1
     },
     "324": {
       "games": 11,
@@ -6305,8 +6305,8 @@
         },
         "margin": {
           "raw": -4.672449,
-          "percentile": 27.898551,
-          "points": 8.369565
+          "percentile": 28.623188,
+          "points": 8.586957
         },
         "results": {
           "raw": 0.307692,
@@ -6320,11 +6320,11 @@
         },
         "recent": {
           "raw": -6.916667,
-          "percentile": 29.347826,
-          "points": 1.467391
+          "percentile": 30.072464,
+          "points": 1.503623
         }
       },
-      "rating": 31.268116,
+      "rating": 31.521739,
       "rank": 107,
       "movement": 2
     },
@@ -6344,13 +6344,13 @@
         },
         "margin": {
           "raw": 5.740668,
-          "percentile": 78.623188,
-          "points": 23.586957
+          "percentile": 79.347826,
+          "points": 23.804348
         },
         "results": {
           "raw": 0.571429,
-          "percentile": 63.043478,
-          "points": 12.608696
+          "percentile": 63.405797,
+          "points": 12.681159
         },
         "efficiency": {
           "raw": 0.133805,
@@ -6363,9 +6363,9 @@
           "points": 4.692029
         }
       },
-      "rating": 73.768116,
-      "rank": 24,
-      "movement": -1
+      "rating": 74.057971,
+      "rank": 25,
+      "movement": -2
     },
     "328": {
       "games": 11,
@@ -6378,8 +6378,8 @@
       "components": {
         "schedule": {
           "raw": 0.512987,
-          "percentile": 57.608696,
-          "points": 17.282609
+          "percentile": 59.057971,
+          "points": 17.717391
         },
         "margin": {
           "raw": -1.987493,
@@ -6398,13 +6398,13 @@
         },
         "recent": {
           "raw": -4,
-          "percentile": 39.492754,
-          "points": 1.974638
+          "percentile": 40.942029,
+          "points": 2.047101
         }
       },
-      "rating": 44.492754,
-      "rank": 76,
-      "movement": 2
+      "rating": 45.0,
+      "rank": 75,
+      "movement": 3
     },
     "333": {
       "games": 12,
@@ -6416,12 +6416,12 @@
       "baseline_margin": 14.333333333333334,
       "components": {
         "schedule": {
-          "raw": 0.534188,
-          "percentile": 70.652174,
-          "points": 21.195652
+          "raw": 0.532585,
+          "percentile": 69.202899,
+          "points": 20.76087
         },
         "margin": {
-          "raw": 11.462271,
+          "raw": 11.554945,
           "percentile": 94.565217,
           "points": 28.369565
         },
@@ -6432,16 +6432,16 @@
         },
         "efficiency": {
           "raw": 0.108333,
-          "percentile": 90.942029,
-          "points": 13.641304
+          "percentile": 91.666667,
+          "points": 13.75
         },
         "recent": {
           "raw": -9.111111,
-          "percentile": 21.376812,
-          "points": 1.068841
+          "percentile": 22.826087,
+          "points": 1.141304
         }
       },
-      "rating": 81.376812,
+      "rating": 81.123188,
       "rank": 16,
       "movement": -2
     },
@@ -6456,8 +6456,8 @@
       "components": {
         "schedule": {
           "raw": 0.444826,
-          "percentile": 16.304348,
-          "points": 4.891304
+          "percentile": 17.028986,
+          "points": 5.108696
         },
         "margin": {
           "raw": -2.74569,
@@ -6480,9 +6480,9 @@
           "points": 4.039855
         }
       },
-      "rating": 34.565217,
-      "rank": 103,
-      "movement": 0
+      "rating": 34.782609,
+      "rank": 102,
+      "movement": 1
     },
     "344": {
       "games": 11,
@@ -6494,14 +6494,14 @@
       "baseline_margin": -6.363636363636363,
       "components": {
         "schedule": {
-          "raw": 0.526457,
-          "percentile": 64.855072,
-          "points": 19.456522
+          "raw": 0.529371,
+          "percentile": 67.753623,
+          "points": 20.326087
         },
         "margin": {
-          "raw": -5.088844,
-          "percentile": 25.0,
-          "points": 7.5
+          "raw": -4.939708,
+          "percentile": 26.449275,
+          "points": 7.934783
         },
         "results": {
           "raw": 0.384615,
@@ -6519,9 +6519,9 @@
           "points": 0.452899
         }
       },
-      "rating": 38.985507,
-      "rank": 93,
-      "movement": 5
+      "rating": 40.289855,
+      "rank": 88,
+      "movement": 10
     },
     "349": {
       "games": 12,
@@ -6544,8 +6544,8 @@
         },
         "results": {
           "raw": 0.571429,
-          "percentile": 63.043478,
-          "points": 12.608696
+          "percentile": 63.405797,
+          "points": 12.681159
         },
         "efficiency": {
           "raw": -0.074479,
@@ -6558,7 +6558,7 @@
           "points": 4.547101
         }
       },
-      "rating": 50.57971,
+      "rating": 50.652174,
       "rank": 65,
       "movement": 2
     },
@@ -6572,12 +6572,12 @@
       "baseline_margin": -0.5833333333333334,
       "components": {
         "schedule": {
-          "raw": 0.516255,
-          "percentile": 59.057971,
-          "points": 17.717391
+          "raw": 0.518391,
+          "percentile": 60.507246,
+          "points": 18.152174
         },
         "margin": {
-          "raw": 1.221954,
+          "raw": 1.297045,
           "percentile": 58.333333,
           "points": 17.5
         },
@@ -6588,18 +6588,18 @@
         },
         "efficiency": {
           "raw": 0.030155,
-          "percentile": 64.855072,
-          "points": 9.728261
+          "percentile": 64.130435,
+          "points": 9.619565
         },
         "recent": {
           "raw": -3.666667,
-          "percentile": 42.391304,
-          "points": 2.119565
+          "percentile": 43.84058,
+          "points": 2.192029
         }
       },
-      "rating": 57.065217,
-      "rank": 52,
-      "movement": 0
+      "rating": 57.463768,
+      "rank": 51,
+      "movement": 1
     },
     "36": {
       "games": 11,
@@ -6612,8 +6612,8 @@
       "components": {
         "schedule": {
           "raw": 0.545038,
-          "percentile": 80.797101,
-          "points": 24.23913
+          "percentile": 81.521739,
+          "points": 24.456522
         },
         "margin": {
           "raw": -10.87797,
@@ -6632,13 +6632,13 @@
         },
         "recent": {
           "raw": -5.916667,
-          "percentile": 35.144928,
-          "points": 1.757246
+          "percentile": 35.869565,
+          "points": 1.793478
         }
       },
-      "rating": 29.927536,
-      "rank": 111,
-      "movement": 1
+      "rating": 30.181159,
+      "rank": 110,
+      "movement": 2
     },
     "38": {
       "games": 11,
@@ -6650,14 +6650,14 @@
       "baseline_margin": -7.818181818181818,
       "components": {
         "schedule": {
-          "raw": 0.531718,
-          "percentile": 69.202899,
-          "points": 20.76087
+          "raw": 0.526474,
+          "percentile": 64.130435,
+          "points": 19.23913
         },
         "margin": {
-          "raw": -4.64393,
-          "percentile": 29.347826,
-          "points": 8.804348
+          "raw": -4.780508,
+          "percentile": 27.898551,
+          "points": 8.369565
         },
         "results": {
           "raw": 0.384615,
@@ -6666,18 +6666,18 @@
         },
         "efficiency": {
           "raw": 0.008414,
-          "percentile": 51.811594,
-          "points": 7.771739
+          "percentile": 51.086957,
+          "points": 7.663043
         },
         "recent": {
           "raw": 19.458333,
-          "percentile": 98.913043,
-          "points": 4.945652
+          "percentile": 98.188406,
+          "points": 4.90942
         }
       },
-      "rating": 48.152174,
-      "rank": 71,
-      "movement": 2
+      "rating": 46.050725,
+      "rank": 74,
+      "movement": -1
     },
     "41": {
       "games": 12,
@@ -6695,26 +6695,26 @@
         },
         "margin": {
           "raw": 3.813004,
-          "percentile": 73.550725,
-          "points": 22.065217
+          "percentile": 72.826087,
+          "points": 21.847826
         },
         "results": {
           "raw": 0.571429,
-          "percentile": 63.043478,
-          "points": 12.608696
+          "percentile": 63.405797,
+          "points": 12.681159
         },
         "efficiency": {
           "raw": 0.043129,
-          "percentile": 69.202899,
-          "points": 10.380435
+          "percentile": 68.478261,
+          "points": 10.271739
         },
         "recent": {
           "raw": 9.888889,
-          "percentile": 84.42029,
-          "points": 4.221014
+          "percentile": 85.144928,
+          "points": 4.257246
         }
       },
-      "rating": 56.123188,
+      "rating": 55.905797,
       "rank": 55,
       "movement": 0
     },
@@ -6734,8 +6734,8 @@
         },
         "margin": {
           "raw": -3.418266,
-          "percentile": 34.42029,
-          "points": 10.326087
+          "percentile": 35.869565,
+          "points": 10.76087
         },
         "results": {
           "raw": 0.428571,
@@ -6753,9 +6753,9 @@
           "points": 1.684783
         }
       },
-      "rating": 26.231884,
-      "rank": 115,
-      "movement": -1
+      "rating": 26.666667,
+      "rank": 114,
+      "movement": 0
     },
     "5": {
       "games": 11,
@@ -6783,8 +6783,8 @@
         },
         "efficiency": {
           "raw": 0.016781,
-          "percentile": 55.434783,
-          "points": 8.315217
+          "percentile": 53.985507,
+          "points": 8.097826
         },
         "recent": {
           "raw": 7.625,
@@ -6792,7 +6792,7 @@
           "points": 4.076087
         }
       },
-      "rating": 40.507246,
+      "rating": 40.289855,
       "rank": 88,
       "movement": -5
     },
@@ -6806,12 +6806,12 @@
       "baseline_margin": -3.090909090909091,
       "components": {
         "schedule": {
-          "raw": 0.51665,
-          "percentile": 59.782609,
-          "points": 17.934783
+          "raw": 0.512571,
+          "percentile": 57.971014,
+          "points": 17.391304
         },
         "margin": {
-          "raw": -1.994008,
+          "raw": -2.17258,
           "percentile": 43.115942,
           "points": 12.934783
         },
@@ -6827,11 +6827,11 @@
         },
         "recent": {
           "raw": -8.208333,
-          "percentile": 24.275362,
-          "points": 1.213768
+          "percentile": 25.0,
+          "points": 1.25
         }
       },
-      "rating": 43.007246,
+      "rating": 42.5,
       "rank": 79,
       "movement": 0
     },
@@ -6851,13 +6851,13 @@
         },
         "margin": {
           "raw": 2.660279,
-          "percentile": 64.130435,
-          "points": 19.23913
+          "percentile": 63.405797,
+          "points": 19.021739
         },
         "results": {
           "raw": 0.666667,
-          "percentile": 80.797101,
-          "points": 16.15942
+          "percentile": 81.521739,
+          "points": 16.304348
         },
         "efficiency": {
           "raw": -0.020408,
@@ -6866,11 +6866,11 @@
         },
         "recent": {
           "raw": -0.033333,
-          "percentile": 52.536232,
-          "points": 2.626812
+          "percentile": 53.26087,
+          "points": 2.663043
         }
       },
-      "rating": 54.927536,
+      "rating": 54.891304,
       "rank": 57,
       "movement": -1
     },
@@ -6884,14 +6884,14 @@
       "baseline_margin": 2.272727272727273,
       "components": {
         "schedule": {
-          "raw": 0.598951,
+          "raw": 0.59662,
           "percentile": 96.73913,
           "points": 29.021739
         },
         "margin": {
-          "raw": 2.604494,
-          "percentile": 63.405797,
-          "points": 19.021739
+          "raw": 2.707319,
+          "percentile": 64.130435,
+          "points": 19.23913
         },
         "results": {
           "raw": 0.615385,
@@ -6909,9 +6909,9 @@
           "points": 4.583333
         }
       },
-      "rating": 73.949275,
-      "rank": 23,
-      "movement": 1
+      "rating": 74.166667,
+      "rank": 24,
+      "movement": 0
     },
     "58": {
       "games": 11,
@@ -6929,8 +6929,8 @@
         },
         "margin": {
           "raw": 0.886996,
-          "percentile": 56.15942,
-          "points": 16.847826
+          "percentile": 56.884058,
+          "points": 17.065217
         },
         "results": {
           "raw": 0.538462,
@@ -6948,7 +6948,7 @@
           "points": 0.525362
         }
       },
-      "rating": 40.724638,
+      "rating": 40.942029,
       "rank": 87,
       "movement": 1
     },
@@ -6962,14 +6962,14 @@
       "baseline_margin": -16.181818181818183,
       "components": {
         "schedule": {
-          "raw": 0.554196,
-          "percentile": 85.144928,
-          "points": 25.543478
+          "raw": 0.550117,
+          "percentile": 84.42029,
+          "points": 25.326087
         },
         "margin": {
-          "raw": -8.820644,
-          "percentile": 11.956522,
-          "points": 3.586957
+          "raw": -8.998038,
+          "percentile": 11.231884,
+          "points": 3.369565
         },
         "results": {
           "raw": 0.230769,
@@ -6983,13 +6983,13 @@
         },
         "recent": {
           "raw": 1.833333,
-          "percentile": 59.782609,
-          "points": 2.98913
+          "percentile": 60.507246,
+          "points": 3.025362
         }
       },
-      "rating": 34.855072,
-      "rank": 102,
-      "movement": -3
+      "rating": 34.456522,
+      "rank": 104,
+      "movement": -5
     },
     "6": {
       "games": 12,
@@ -7001,12 +7001,12 @@
       "baseline_margin": -2.4166666666666665,
       "components": {
         "schedule": {
-          "raw": 0.497787,
-          "percentile": 48.188406,
-          "points": 14.456522
+          "raw": 0.494048,
+          "percentile": 45.289855,
+          "points": 13.586957
         },
         "margin": {
-          "raw": -3.583639,
+          "raw": -3.603419,
           "percentile": 33.695652,
           "points": 10.108696
         },
@@ -7022,13 +7022,13 @@
         },
         "recent": {
           "raw": -4.222222,
-          "percentile": 38.405797,
-          "points": 1.92029
+          "percentile": 39.855072,
+          "points": 1.992754
         }
       },
-      "rating": 40.126812,
-      "rank": 89,
-      "movement": 0
+      "rating": 39.32971,
+      "rank": 92,
+      "movement": -3
     },
     "61": {
       "games": 12,
@@ -7040,12 +7040,12 @@
       "baseline_margin": 26.583333333333332,
       "components": {
         "schedule": {
-          "raw": 0.545833,
-          "percentile": 81.521739,
-          "points": 24.456522
+          "raw": 0.548504,
+          "percentile": 82.971014,
+          "points": 24.891304
         },
         "margin": {
-          "raw": 18.059158,
+          "raw": 18.189194,
           "percentile": 99.637681,
           "points": 29.891304
         },
@@ -7065,7 +7065,7 @@
           "points": 3.423913
         }
       },
-      "rating": 92.246377,
+      "rating": 92.681159,
       "rank": 2,
       "movement": 0
     },
@@ -7085,8 +7085,8 @@
         },
         "margin": {
           "raw": -6.17265,
-          "percentile": 19.927536,
-          "points": 5.978261
+          "percentile": 19.202899,
+          "points": 5.76087
         },
         "results": {
           "raw": 0.357143,
@@ -7095,18 +7095,18 @@
         },
         "efficiency": {
           "raw": 0.025016,
-          "percentile": 60.507246,
-          "points": 9.076087
+          "percentile": 59.782609,
+          "points": 8.967391
         },
         "recent": {
           "raw": -0.555556,
-          "percentile": 50.362319,
-          "points": 2.518116
+          "percentile": 51.086957,
+          "points": 2.554348
         }
       },
-      "rating": 23.478261,
-      "rank": 118,
-      "movement": 0
+      "rating": 23.188406,
+      "rank": 120,
+      "movement": -2
     },
     "66": {
       "games": 11,
@@ -7119,8 +7119,8 @@
       "components": {
         "schedule": {
           "raw": 0.56993,
-          "percentile": 93.115942,
-          "points": 27.934783
+          "percentile": 92.391304,
+          "points": 27.717391
         },
         "margin": {
           "raw": 0.503532,
@@ -7139,13 +7139,13 @@
         },
         "recent": {
           "raw": 10.625,
-          "percentile": 86.594203,
-          "points": 4.32971
+          "percentile": 87.318841,
+          "points": 4.365942
         }
       },
-      "rating": 61.73913,
-      "rank": 43,
-      "movement": 0
+      "rating": 61.557971,
+      "rank": 44,
+      "movement": -1
     },
     "68": {
       "games": 13,
@@ -7157,14 +7157,14 @@
       "baseline_margin": 9.153846153846153,
       "components": {
         "schedule": {
-          "raw": 0.491437,
-          "percentile": 43.115942,
-          "points": 12.934783
+          "raw": 0.493902,
+          "percentile": 43.84058,
+          "points": 13.152174
         },
         "margin": {
-          "raw": 7.344955,
-          "percentile": 82.246377,
-          "points": 24.673913
+          "raw": 7.421534,
+          "percentile": 82.971014,
+          "points": 24.891304
         },
         "results": {
           "raw": 0.733333,
@@ -7178,11 +7178,11 @@
         },
         "recent": {
           "raw": -9.3,
-          "percentile": 19.202899,
-          "points": 0.960145
+          "percentile": 20.652174,
+          "points": 1.032609
         }
       },
-      "rating": 71.050725,
+      "rating": 71.557971,
       "rank": 29,
       "movement": 0
     },
@@ -7196,34 +7196,34 @@
       "baseline_margin": 8.083333333333334,
       "components": {
         "schedule": {
-          "raw": 0.505037,
-          "percentile": 53.985507,
-          "points": 16.195652
+          "raw": 0.509997,
+          "percentile": 55.434783,
+          "points": 16.630435
         },
         "margin": {
-          "raw": 6.561172,
-          "percentile": 80.072464,
-          "points": 24.021739
+          "raw": 6.641319,
+          "percentile": 80.797101,
+          "points": 24.23913
         },
         "results": {
           "raw": 0.571429,
-          "percentile": 63.043478,
-          "points": 12.608696
+          "percentile": 63.405797,
+          "points": 12.681159
         },
         "efficiency": {
           "raw": 0.016871,
-          "percentile": 56.15942,
-          "points": 8.423913
+          "percentile": 54.710145,
+          "points": 8.206522
         },
         "recent": {
           "raw": -2.222222,
-          "percentile": 46.73913,
-          "points": 2.336957
+          "percentile": 48.188406,
+          "points": 2.40942
         }
       },
-      "rating": 63.586957,
-      "rank": 40,
-      "movement": -1
+      "rating": 64.166667,
+      "rank": 37,
+      "movement": 2
     },
     "8": {
       "games": 11,
@@ -7235,14 +7235,14 @@
       "baseline_margin": -10.272727272727273,
       "components": {
         "schedule": {
-          "raw": 0.592308,
-          "percentile": 95.289855,
-          "points": 28.586957
+          "raw": 0.595221,
+          "percentile": 96.014493,
+          "points": 28.804348
         },
         "margin": {
-          "raw": -3.249755,
-          "percentile": 37.318841,
-          "points": 11.195652
+          "raw": -3.11043,
+          "percentile": 38.768116,
+          "points": 11.630435
         },
         "results": {
           "raw": 0.307692,
@@ -7260,9 +7260,9 @@
           "points": 3.586957
         }
       },
-      "rating": 49.692029,
-      "rank": 68,
-      "movement": -2
+      "rating": 50.344203,
+      "rank": 66,
+      "movement": 0
     },
     "84": {
       "games": 13,
@@ -7275,8 +7275,8 @@
       "components": {
         "schedule": {
           "raw": 0.556143,
-          "percentile": 87.318841,
-          "points": 26.195652
+          "percentile": 86.594203,
+          "points": 25.978261
         },
         "margin": {
           "raw": 10.312179,
@@ -7290,16 +7290,16 @@
         },
         "efficiency": {
           "raw": 0.018768,
-          "percentile": 56.884058,
-          "points": 8.532609
+          "percentile": 56.15942,
+          "points": 8.423913
         },
         "recent": {
           "raw": -2.4,
-          "percentile": 45.289855,
-          "points": 2.264493
+          "percentile": 46.73913,
+          "points": 2.336957
         }
       },
-      "rating": 82.463768,
+      "rating": 82.210145,
       "rank": 11,
       "movement": 0
     },
@@ -7314,8 +7314,8 @@
       "components": {
         "schedule": {
           "raw": 0.500382,
-          "percentile": 51.086957,
-          "points": 15.326087
+          "percentile": 51.811594,
+          "points": 15.543478
         },
         "margin": {
           "raw": 16.255043,
@@ -7329,8 +7329,8 @@
         },
         "efficiency": {
           "raw": 0.093656,
-          "percentile": 87.318841,
-          "points": 13.097826
+          "percentile": 88.043478,
+          "points": 13.206522
         },
         "recent": {
           "raw": 7.333333,
@@ -7338,9 +7338,9 @@
           "points": 3.967391
         }
       },
-      "rating": 81.702899,
-      "rank": 14,
-      "movement": 1
+      "rating": 82.028986,
+      "rank": 13,
+      "movement": 2
     },
     "9": {
       "games": 12,
@@ -7353,8 +7353,8 @@
       "components": {
         "schedule": {
           "raw": 0.506639,
-          "percentile": 54.710145,
-          "points": 16.413043
+          "percentile": 53.26087,
+          "points": 15.978261
         },
         "margin": {
           "raw": -3.890672,
@@ -7373,91 +7373,91 @@
         },
         "recent": {
           "raw": -10.444444,
-          "percentile": 14.855072,
-          "points": 0.742754
+          "percentile": 15.942029,
+          "points": 0.797101
         }
       },
-      "rating": 39.094203,
-      "rank": 91,
-      "movement": 4
+      "rating": 38.713768,
+      "rank": 94,
+      "movement": 1
     },
     "96": {
-      "games": 11,
-      "efficiency_games": 11,
+      "games": 12,
+      "efficiency_games": 12,
       "wins": 7,
-      "losses": 4,
+      "losses": 5,
       "ties": 0,
-      "baseline_win_pct": 0.6363636363636364,
-      "baseline_margin": -1.1818181818181819,
+      "baseline_win_pct": 0.5833333333333334,
+      "baseline_margin": -1.6666666666666667,
       "components": {
         "schedule": {
-          "raw": 0.559441,
-          "percentile": 88.043478,
-          "points": 26.413043
+          "raw": 0.556166,
+          "percentile": 87.318841,
+          "points": 26.195652
         },
         "margin": {
-          "raw": 1.156986,
-          "percentile": 57.608696,
-          "points": 17.282609
+          "raw": 0.805519,
+          "percentile": 55.434783,
+          "points": 16.630435
         },
         "results": {
-          "raw": 0.615385,
-          "percentile": 72.101449,
-          "points": 14.42029
+          "raw": 0.571429,
+          "percentile": 63.405797,
+          "points": 12.681159
         },
         "efficiency": {
-          "raw": -0.108766,
+          "raw": -0.108514,
           "percentile": 12.681159,
           "points": 1.902174
         },
         "recent": {
-          "raw": -6.625,
-          "percentile": 31.521739,
-          "points": 1.576087
+          "raw": -5.777778,
+          "percentile": 37.318841,
+          "points": 1.865942
         }
       },
-      "rating": 61.594203,
-      "rank": 44,
-      "movement": -2
+      "rating": 59.275362,
+      "rank": 47,
+      "movement": -5
     },
     "97": {
-      "games": 11,
-      "efficiency_games": 11,
+      "games": 12,
+      "efficiency_games": 12,
       "wins": 7,
-      "losses": 4,
+      "losses": 5,
       "ties": 0,
-      "baseline_win_pct": 0.6363636363636364,
-      "baseline_margin": 10.818181818181818,
+      "baseline_win_pct": 0.5833333333333334,
+      "baseline_margin": 6.25,
       "components": {
         "schedule": {
-          "raw": 0.504662,
-          "percentile": 53.26087,
-          "points": 15.978261
+          "raw": 0.51015,
+          "percentile": 56.15942,
+          "points": 16.847826
         },
         "margin": {
-          "raw": 8.043956,
-          "percentile": 84.42029,
-          "points": 25.326087
+          "raw": 5.670696,
+          "percentile": 78.623188,
+          "points": 23.586957
         },
         "results": {
-          "raw": 0.615385,
-          "percentile": 72.101449,
-          "points": 14.42029
+          "raw": 0.571429,
+          "percentile": 63.405797,
+          "points": 12.681159
         },
         "efficiency": {
-          "raw": 0.120415,
-          "percentile": 92.391304,
-          "points": 13.858696
+          "raw": 0.076042,
+          "percentile": 82.246377,
+          "points": 12.336957
         },
         "recent": {
-          "raw": -2,
-          "percentile": 47.463768,
-          "points": 2.373188
+          "raw": -11,
+          "percentile": 14.855072,
+          "points": 0.742754
         }
       },
-      "rating": 71.956522,
-      "rank": 26,
-      "movement": 1
+      "rating": 66.195652,
+      "rank": 35,
+      "movement": -8
     },
     "98": {
       "games": 11,
@@ -7485,8 +7485,8 @@
         },
         "efficiency": {
           "raw": 0.019403,
-          "percentile": 57.608696,
-          "points": 8.641304
+          "percentile": 56.884058,
+          "points": 8.532609
         },
         "recent": {
           "raw": 4.416667,
@@ -7494,7 +7494,7 @@
           "points": 3.532609
         }
       },
-      "rating": 30.289855,
+      "rating": 30.181159,
       "rank": 110,
       "movement": 0
     },
@@ -7508,12 +7508,12 @@
       "baseline_margin": 11.454545454545455,
       "components": {
         "schedule": {
-          "raw": 0.576573,
+          "raw": 0.574825,
           "percentile": 93.84058,
           "points": 28.152174
         },
         "margin": {
-          "raw": 9.708301,
+          "raw": 9.807987,
           "percentile": 89.492754,
           "points": 26.847826
         },
@@ -7534,8 +7534,8 @@
         }
       },
       "rating": 81.34058,
-      "rank": 17,
-      "movement": -1
+      "rank": 15,
+      "movement": 1
     }
   },
   "movement_reference": "2026-12-29T00:00:00+00:00",
