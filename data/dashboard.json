@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T06:09:28+00:00",
+  "updated_at": "2027-01-02T13:41:33+00:00",
   "status": "ok",
   "season": 2026,
   "week": 1,
@@ -1905,10 +1905,10 @@
     },
     {
       "id": "401874395",
-      "date": "2027-01-03T00:30Z",
+      "date": "2027-01-03T00:50Z",
       "week": 1,
       "time_tbd": false,
-      "status": "1/2 - 7:30 PM EST",
+      "status": "1/2 - 7:50 PM EST",
       "scheduled": true,
       "away_id": "66",
       "home_id": "99",
